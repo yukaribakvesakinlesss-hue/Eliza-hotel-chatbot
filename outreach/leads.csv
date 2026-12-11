@@ -1,0 +1,61 @@
+date,hotel,city,country,lang,email,website,whatsapp_on_site,chatbot_on_site,status,gmail_draft_id
+2026-11-26,Alaçatı Taş Otel,Alaçatı,TR,tr,info@tasotel.com,https://tasotel.com,yes,no,draft,r1123617103609991326
+2026-11-26,Alavya,Alaçatı,TR,tr,info@alavya.com,https://alavya.com,yes,no,draft,r-6285797165096633434
+2026-11-26,Biber Evi,Behramkale (Assos),TR,tr,info@biberevi.com,https://biberevi.com,no,no,draft,r-5228270965616356477
+2026-11-26,Sultan Cave Suites,Göreme,TR,tr,info@sultancavesuites.com,https://sultancavesuites.com,yes,no,draft,r313646663101415434
+2026-11-26,Hotel Amira,İstanbul,TR,tr,info@hotelamira.com,https://hotelamira.com,yes,no,draft,r7871383743855625198
+2026-11-26,Villa Mahal,Kalkan,TR,tr,info@villamahal.com,https://villamahal.com,yes,no,draft,r1840794673343000118
+2026-11-26,Mitos Suites,Naxos,GR,en,info@mitossuites.gr,https://mitossuites.gr,yes,no,draft,r1145972948691606740
+2026-11-26,Hotel Grotta,Naxos,GR,en,info@hotelgrotta.gr,https://hotelgrotta.gr,no,no,draft,r-5949569379882428646
+2026-11-26,Boavista Guest House,Porto,PT,en,info@boavistaguesthouse.com,https://en.boavistaguesthouse.com,yes,no,draft,r-3267408642925186466
+2026-11-26,Hotel Empress Zoe,İstanbul,TR,en,info@emzoe.com,https://emzoe.com,no,no,draft,r7849304675960905574
+2026-11-28,Taşkonaklar,Uçhisar,TR,tr,info@taskonaklar.com,https://taskonaklar.com,yes,no,draft,r216851501359613561
+2026-11-28,Hotel Nena,İstanbul,TR,tr,info@hotelnena.com,https://hotelnena.com,no,no,draft,r-3241079795272404756
+2026-11-28,Kelebek Cave Hotel,Göreme,TR,tr,ali@kelebekhotel.com,https://kelebekhotel.com,yes,no,draft,r-3898984147185654719
+2026-11-28,Nişanyan Otel,Şirince,TR,tr,nisanyanhouse@gmail.com,https://nisanyan.com,yes,no,draft,r1375784049205658858
+2026-11-28,Kayakapı Premium Caves,Ürgüp,TR,tr,contact@kayakapi.com,https://kayakapi.com,yes,no,draft,r-8473607214818760520
+2026-11-28,Aroma Suites,Santorini,GR,en,info@aromasuites.com,https://aromasuites.com,yes,no,draft,r4816115545407834231
+2026-11-28,Kavos Naxos,Naxos,GR,en,info@kavos-naxos.com,https://kavos-naxos.com,yes,no,draft,r-2406917172099636872
+2026-11-28,Casa Delfino,Chania,GR,en,info@casadelfino.com,https://casadelfino.com,no,no,draft,r-3857976125640660798
+2026-11-28,Casa Balthazar,Lisbon,PT,en,reservas@casabalthazarlisbon.com,https://casabalthazarlisbon.com,no,no,draft,r-8508634177741651411
+2026-11-28,Dear Lisbon Houses,Lisbon,PT,en,reservations@dearlisbon.com,https://dearlisbon.com,no,no,draft,r2350248376576474524
+2026-11-29,Assos Alarga,Behramkale (Assos),TR,tr,info@assosalarga.com,https://assosalarga.com,no,no,draft,r7440435997718694639
+2026-11-29,Gamirasu,Ürgüp,TR,tr,info@gamirasu.com,https://gamirasu.com,no,no,draft,r2907534634289370178
+2026-11-29,Kaş Aphrodite Otel,Kaş,TR,tr,info@kasotel.com,https://kasotel.com,no,no,draft,r7851376389103305873
+2026-11-29,Kısmet Cave House,Göreme,TR,tr,info@kismetcavehouse.com,https://kismetcavehouse.com,yes,no,draft,r3709466777380699243
+2026-11-29,Hotel Ibrahim Pasha,İstanbul,TR,tr,contact@ibrahimpasha.com,https://ibrahimpasha.com,no,no,draft,r5316541882851228245
+2026-11-29,Villa Olga,Lefkada,GR,en,villaolga.lefkada@gmail.com,https://villaolga.gr,no,no,draft,r5577083235859552964
+2026-11-29,Paros Agnanti,Paros,GR,en,info@parosagnanti.gr,https://parosagnanti.gr,no,no,draft,r2451673160452443523
+2026-11-29,Paros Bay Hotel,Paros,GR,en,info@parosbay.com,https://parosbay.com,yes,no,draft,r8216762292623425502
+2026-11-29,Meltemi Village,Santorini,GR,en,info@meltemihotels.com,https://meltemivillage.gr,no,no,draft,r5235154322613023554
+2026-11-29,Aressana Hotel & Suites,Santorini,GR,en,info@aressana.gr,https://aressana.gr,yes,no,draft,r-7849021972748349783
+2026-11-30,Kale Konak Cave Hotel,Uçhisar,TR,tr,info@kalekonak.com,https://kalekonak.com,yes,no,draft,r-274976207206776712
+2026-11-30,Hezen Cave Hotel,Kapadokya,TR,tr,info@hezenhotel.com,https://hezenhotel.com,no,no,draft,r-4123935534339662922
+2026-11-30,Ariana Sustainable Luxury Lodge,Uçhisar,TR,tr,info@arianalodge.com,https://arianalodge.com,yes,no,draft,r-1059463552708645805
+2026-11-30,Anatolian Houses,Göreme,TR,tr,info@anatolianhouses.com.tr,https://anatolianhouses.com.tr,yes,no,draft,r5114885035140149013
+2026-11-30,Sacred House,Kapadokya,TR,tr,info@sacredhouse.com.tr,https://sacredhouse.com.tr,yes,no,draft,r-7981785534637619890
+2026-11-30,Kyma Suites,Corfu,GR,en,info@kymasuites.gr,https://kymasuites.gr,no,no,draft,r495894010377059667
+2026-11-30,Chateau Zevgoli & Hotel Apollon,Naxos,GR,en,info@naxostownhotels.com,https://naxostownhotels.com,no,no,draft,r6664036371229953336
+2026-11-30,Pension Marianna,Nafplio,GR,en,info@pensionmarianna.gr,https://pensionmarianna.gr,no,no,draft,r6271585463398634991
+2026-11-30,Hotel Ippoliti,Nafplio,GR,en,ippolitihotel@gmail.com,https://ippoliti.gr,no,no,draft,r-3451439444407207671
+2026-11-30,Ionian Blue,Lefkada,GR,en,info@ionianblue.gr,https://ionianblue.gr,no,no,draft,r536415935719167021
+2026-12-01,Kybele Hotel,İstanbul,TR,tr,info@kybelehotel.com,https://kybelehotel.com,yes,no,draft,r-2609883737763091229
+2026-12-01,Hanedan Hotel,İstanbul,TR,tr,info@hanedanhotel.com,https://hanedanhotel.com,yes,no,draft,r-4252556439231008230
+2026-12-01,Ottoman Cave Suites,Kapadokya,TR,tr,info@ottomancavesuites.com,https://ottomancavesuites.com,yes,no,draft,r-1347979562156625451
+2026-12-01,Cappadocia Cave House,Ürgüp,TR,tr,info@cappadociacavehouse.com,https://cappadociacavehouse.com,yes,no,draft,r7975630777606730747
+2026-12-01,Museum Hotel,Uçhisar,TR,tr,info@museumhotel.com.tr,https://museumhotel.com.tr,yes,no,draft,r-1698604466895005234
+2026-12-01,Amfitriti Palazzo,Nafplio,GR,en,info@amfitriti-pension.gr,https://amfitriti-pension.gr,no,no,draft,r-2697017409617677200
+2026-12-01,Hotel Kalypso,Lefkada,GR,en,hkalypso@otenet.gr,https://kalypsohotel.gr,no,no,draft,r-4449268470235997561
+2026-12-01,Perivoli Country Hotel,Nafplio,GR,en,info@hotelperivoli.com,https://hotelperivoli.gr,no,no,draft,r-946737560950175154
+2026-12-01,Spetses Hotel,Spetses,GR,en,info@spetseshotel.gr,https://spetses-hotel.gr,yes,no,draft,r6255233414883150077
+2026-12-01,Amphora Hotel,Chania,GR,en,amphora@amphora.gr,https://amphora.gr,no,no,draft,r7946117495353871140
+2026-12-11,Cappadocia Estates,Mustafapaşa,TR,tr,info@cappadociaestates.com,https://cappadociaestates.com,no,no,draft,r3631715930256314469
+2026-12-11,Sinasos Evleri,Mustafapaşa,TR,tr,info@sinasosevleri.com,https://sinasosevleri.com,yes,no,draft,r8988691781612280609
+2026-12-11,3 Oda Kaş,Kaş,TR,tr,info@3odakas.com,https://3odakas.com,yes,no,draft,r8250583711581792672
+2026-12-11,KaşKöy Hotel,Kaş,TR,tr,kaskoyhotel@gmail.com,https://kaskoyhotel.com,no,no,draft,r2468773588419053979
+2026-12-11,Blue Sand Hotel,Folegandros,GR,en,info@bluesand.gr,https://www.bluesand.gr,no,no,draft,r3543801971781803948
+2026-12-11,Alexandros Village,Milos,GR,en,alexmil1@otenet.gr,https://www.alexandrosvillage.gr,no,no,draft,r8645593444639789338
+2026-12-11,Civitas Milos,Milos,GR,en,info@civitasmilos.gr,https://civitasmilos.gr,yes,no,draft,r738824642029841396
+2026-12-11,Sintra1012,Sintra,PT,en,info@sintra1012.com,https://www.sintra1012.com,no,no,draft,r7270561785902088168
+2026-12-11,Pino di Loto,Syros,GR,en,contact@pinodiloto.gr,https://www.pinodiloto.gr,yes,no,draft,r4170431155644812963
+2026-12-11,Brazzera Hotel,Syros,GR,en,hotelbrazzera@gmail.com,https://www.brazzera.gr,no,no,draft,r3204387878809342909
