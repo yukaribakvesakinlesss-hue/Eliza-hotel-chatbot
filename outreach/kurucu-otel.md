@@ -83,11 +83,15 @@ A3 otellere ilk temas WhatsApp/telefonla yapılmalı.
 
 Aynı fiyat herkese pahalı ya da ucuz gelir. Fiyat **oda sayısına** ve **sezona** göre belirlenir.
 
-| Kademe | Oda | Kurulum (tek seferlik) | Aylık (lisans + bakım) | Kanal modülü (Aşama 2) |
+| Kademe | Oda | Kurulum (tek seferlik) | Paket 1 · elle Booking (lisans + bakım) | Paket 2 · otomatik kanal (Paket 1 + 70 $) |
 |---|---|---|---|---|
-| Pansiyon | 1–8 | 50 $ | **39 $** (29 + 10) | +29 $ |
-| Butik | 9–20 | 100 $ | **69 $** (49 + 20) | +49 $ |
-| Orta | 21–40 | 150 $ | **99 $** (79 + 20) | +69 $ |
+| Pansiyon | 1–8 | 50 $ | **39 $** (29 + 10) | **109 $** |
+| Butik | 9–20 | 100 $ | **69 $** (49 + 20) | **139 $** |
+| Orta | 21–40 | 150 $ | **99 $** (79 + 20) | **169 $** |
+
+Paket 2 kârlılığı (5 Channex otelinde): Channex otel başına 130/5 + 7 = 33 $, diğer giderler ~20 $.
+Otel başına kâr: Pansiyon ~56 $, Butik ~86 $, Orta ~116 $. Channex'e 4–5 otel Paket 2'yi seçince geçilir;
+daha az otelde 130 $ sabit ücret kârı düşürür (3 otelde Pansiyon ~39 $).
 
 **Sezonluk otel kuralı:** Kışın kapanan otel (Bozcaada, Datça, Çıralı, Assos'ta çok yaygın) kapalı
 aylarda sadece **10 $/ay** "bekleme" ücreti öder, lisans dondurulur, veriler korunur. Böylece otel
