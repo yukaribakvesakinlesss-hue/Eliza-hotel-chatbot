@@ -91,6 +91,10 @@ Oda sayısına göre kademe yok; tek fiyat listesi, üç paket (sunumda tek sayf
 | **AXON PMS Otel Yönetim Paketi** (önerilen) | PMS'in tamamı + kişisel WhatsApp asistanı (7/24, misafirin dilinde) + e-posta otomatik cevap + tek gelen kutusu + CRM | 100 $ | 99 $ | 20 $ | **119 $** |
 | Premium | Otel Yönetim Paketi + Booking.com/Expedia otomatik kanal (Channex) | 100 $ | 169 $ | 20 $ | **189 $** |
 
+**Ek paket · Reklam (her pakete eklenebilir):** 149 $/ay yönetim + 100 $ kurulum; reklam bütçesi (Google/Meta) otelden.
+Google ve Instagram reklamıyla misafir doğrudan otelin sitesinden rezervasyon yapar; Booking/Expedia komisyonu ödenmez
+(ödeme altyapısı ücreti olabilir).
+
 Tahmini otel başına aylık maliyet: Başlangıç ~10 $, Otel Yönetim ~25 $ (WhatsApp + yapay zekâ ölçülmedi), Premium ~58 $ (5 Channex otelinde).
 Tahmini kâr: ~59 $, ~94 $, ~131 $. Piyasa: yerli PMS 23–35 $, yabancı PMS 15–110 $, PMS + kanal 109–220 $,
 yapay zekâlı WhatsApp asistanı tek başına 100–360 $.
