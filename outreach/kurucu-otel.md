@@ -83,15 +83,17 @@ A3 otellere ilk temas WhatsApp/telefonla yapılmalı.
 
 Aynı fiyat herkese pahalı ya da ucuz gelir. Fiyat **oda sayısına** ve **sezona** göre belirlenir.
 
-| Kademe | Oda | Kurulum (tek seferlik) | Paket 1 · elle Booking (lisans + bakım) | Paket 2 · otomatik kanal (Paket 1 + 70 $) |
-|---|---|---|---|---|
-| Pansiyon | 1–8 | 100 $ | **69 $** (49 + 20) | **139 $** |
-| Butik | 9–20 | 100 $ | **69 $** (49 + 20) | **139 $** |
-| Orta | 21–40 | 100 $ | **99 $** (79 + 20) | **169 $** |
+Oda sayısına göre kademe yok; tek fiyat listesi, üç paket (sunumda tek sayfa):
 
-Paket 2 kârlılığı (5 Channex otelinde): Channex otel başına 130/5 + 7 = 33 $, diğer giderler ~20 $.
-Otel başına kâr: Pansiyon ~86 $, Butik ~86 $, Orta ~116 $. Channex'e 4–5 otel Paket 2'yi seçince geçilir;
-daha az otelde 130 $ sabit ücret kârı düşürür (3 otelde Pansiyon ~69 $).
+| Paket | İçerik | Kurulum (bir kez) | Lisans | Bakım ve destek | Aylık toplam |
+|---|---|---|---|---|---|
+| Başlangıç | PMS: rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar (asistan yok) | 100 $ | 49 $ | 20 $ | **69 $** |
+| **AXON PMS Otel Yönetim Paketi** (önerilen) | PMS'in tamamı + kişisel WhatsApp asistanı (7/24, misafirin dilinde) + e-posta otomatik cevap + tek gelen kutusu + CRM | 100 $ | 99 $ | 20 $ | **119 $** |
+| Premium | Otel Yönetim Paketi + Booking.com/Expedia otomatik kanal (Channex) | 100 $ | 169 $ | 20 $ | **189 $** |
+
+Tahmini otel başına aylık maliyet: Başlangıç ~10 $, Otel Yönetim ~25 $ (WhatsApp + yapay zekâ ölçülmedi), Premium ~58 $ (5 Channex otelinde).
+Tahmini kâr: ~59 $, ~94 $, ~131 $. Piyasa: yerli PMS 23–35 $, yabancı PMS 15–110 $, PMS + kanal 109–220 $,
+yapay zekâlı WhatsApp asistanı tek başına 100–360 $.
 
 **Sezonluk otel kuralı:** Kışın kapanan otel (Bozcaada, Datça, Çıralı, Assos'ta çok yaygın) kapalı
 aylarda sadece **10 $/ay** "bekleme" ücreti öder, lisans dondurulur, veriler korunur. Böylece otel
