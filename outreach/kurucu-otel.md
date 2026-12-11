@@ -85,9 +85,9 @@ Aynı fiyat herkese pahalı ya da ucuz gelir. Fiyat **oda sayısına** ve **sezo
 
 | Kademe | Oda | Kurulum (tek seferlik) | Paket 1 · elle Booking (lisans + bakım) | Paket 2 · otomatik kanal (Paket 1 + 70 $) |
 |---|---|---|---|---|
-| Pansiyon | 1–8 | 50 $ | **69 $** (49 + 20) | **139 $** |
+| Pansiyon | 1–8 | 100 $ | **69 $** (49 + 20) | **139 $** |
 | Butik | 9–20 | 100 $ | **69 $** (49 + 20) | **139 $** |
-| Orta | 21–40 | 150 $ | **99 $** (79 + 20) | **169 $** |
+| Orta | 21–40 | 100 $ | **99 $** (79 + 20) | **169 $** |
 
 Paket 2 kârlılığı (5 Channex otelinde): Channex otel başına 130/5 + 7 = 33 $, diğer giderler ~20 $.
 Otel başına kâr: Pansiyon ~86 $, Butik ~86 $, Orta ~116 $. Channex'e 4–5 otel Paket 2'yi seçince geçilir;
@@ -108,7 +108,7 @@ Neden bu fiyatlar mantıklı:
 
 Dışarıya hiçbir yerde "ilk 5 otel", "kurucu otel" ya da "yeni başladık" izlenimi veren ifade kullanılmaz
 (e-posta, WhatsApp, sunum, telefon). Otel fiyatı pahalı bulursa telefonda şunlar teklif edilebilir:
-- Kurulum ücretinde indirim (en fazla yarı fiyat: Pansiyon 25 $, Butik 50 $, Orta 75 $).
+- Kurulum ücretinde indirim (kurulum her otelde 100 $; en fazla yarı fiyat, 50 $).
 - Aylık ücret 12 ay boyunca sabit (kur artışı yansıtılmaz).
 - Yıllık peşin ödemede 12 ay yerine 10 ay ücret.
 
