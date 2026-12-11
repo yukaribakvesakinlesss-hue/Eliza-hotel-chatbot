@@ -61,13 +61,50 @@ destek uzaktan ve İngilizce olacağı için kurucu otel aşamasına uygun deği
 Bir sonraki adım: kanal yöneticisi olmayan küçük Türk otelleri ve pansiyonlarından (Ayvalık,
 Bozcaada, Assos, Şirince, Kaş, Kapadokya, Datça) 20–30 yeni aday toplamak.
 
+## Genişletilmiş tarama (11 Aralık 2026)
+
+12 bölgede (Bozcaada, Cunda, Ayvalık, Şirince, Datça, Kaş, Akyaka, Kaleiçi, Safranbolu, Gökçeada,
+Çıralı, Selimiye/Bozburun, Assos, Kayaköy, Mustafapaşa, Gümüşlük) ~115 küçük otel adı toplandı.
+Kendi sitesi bulunan 32 otel tarandı.
+
+- **Uygun (A):** 13 yeni otel + eski listeden 6 = **19 aday** → `leads-kurucu.csv`
+- **Şimdilik değil:** Reseliva (Bezirhane, Pietra, Sinasos, Bouti, Kaleiçi Otel, Kekik), HotelRunner
+  (Ali Barış, Meymune Valide, Liman Gümüşlük), HMS (Şirin Ev, Kaşhan), SabeeApp (Cunda Rooms),
+  rezervasyonal (Miamai). Bunlar Aşama 2 (Channex) listesi.
+- **Elenen:** Siteleri ele geçirilmiş ya da başka firmaya ait çıkanlar (Dantel Pansiyon, Sun Shine, Yüksel, Akasya).
+
+Bulgu: Küçük Türk otellerinin önemli kısmı zaten Reseliva veya HotelRunner kullanıyor. Kanal
+yöneticisi olmayan oteller daha küçük, çoğu e-posta yerine WhatsApp ile çalışıyor. Bu yüzden
+A3 otellere ilk temas WhatsApp/telefonla yapılmalı.
+
+## Otele göre fiyat
+
+Aynı fiyat herkese pahalı ya da ucuz gelir. Fiyat **oda sayısına** ve **sezona** göre belirlenir.
+
+| Kademe | Oda | Kurulum (tek seferlik) | Aylık (lisans + bakım) | Kanal modülü (Aşama 2) |
+|---|---|---|---|---|
+| Pansiyon | 1–8 | 50 $ | **39 $** (29 + 10) | +29 $ |
+| Butik | 9–20 | 100 $ | **69 $** (49 + 20) | +49 $ |
+| Orta | 21–40 | 150 $ | **99 $** (79 + 20) | +69 $ |
+
+**Sezonluk otel kuralı:** Kışın kapanan otel (Bozcaada, Datça, Çıralı, Assos'ta çok yaygın) kapalı
+aylarda sadece **10 $/ay** "bekleme" ücreti öder, lisans dondurulur, veriler korunur. Böylece otel
+çalışmadığı aylar için para ödediğini düşünmez.
+
+**Yıllık peşin ödeme:** 12 ay yerine 10 ay ücreti.
+
+Neden bu fiyatlar mantıklı:
+- Sabit giderimiz ayda ~60 $. Karışık 5 otel (2 pansiyon + 3 butik) ayda ~285 $ getirir.
+- Otel başına ek maliyetimiz Aşama 1'de neredeyse sıfır. Aşama 2'de otel başına 7 $ (Channex).
+- 8 odalı bir pansiyon için 39 $, gecelik bir oda fiyatından az. Satışta bu karşılaştırma kullanılır.
+
 ## Kurucu otel teklifi (C)
 
 İlk 5 otele özel:
-- Kurulum ücreti yarı fiyat (100 $ yerine 50 $).
-- Aylık ücret (69 $: lisans 49 $ + bakım/destek 20 $) 12 ay boyunca sabit.
-- Booking.com ve Expedia bağlantısı devreye girdiğinde ilk 3 ay ücretsiz.
-- Karşılığında: düzenli geri bildirim ve memnun kalırsa referans.
+- Kurulum ücreti yarı fiyat (Pansiyon 25 $, Butik 50 $, Orta 75 $).
+- Aylık ücret 12 ay boyunca sabit (kur artışı yansıtılmaz).
+- Booking.com ve Expedia bağlantısı devreye girdiğinde kanal modülü ilk 3 ay ücretsiz.
+- Karşılığında: ayda bir 15 dakikalık geri bildirim görüşmesi ve memnun kalırsa referans.
 
 E-postada rakam ve "ücretsiz" kelimesi yazılmaz (spam filtresi ve ısındırma kuralları).
 Rakamlar telefonda veya demoda söylenir.
@@ -90,7 +127,7 @@ AXON Systems olarak küçük oteller için sade bir otel yönetim sistemi kurduk
 Kendi odalarınızla 15 dakikalık bir ekran paylaşımı yapabilir miyim? Bu hafta size uygun bir saat var mı?
 
 Saygılarımla,
-{Ad Soyad}
+Gülcan
 AXON Systems
 https://axonaisystems.com
 
@@ -114,4 +151,4 @@ Bu cevaplar hem satışı hem de Aşama 2 (Channex) fiyatını belirler.
 - Gönderen: venus@axonaisystems.com. Isındırma kuralları `warmup.md` ile aynı.
 - Önce tanıdıklara 3–5 normal mail, sonra günde en fazla 5 otel, 15–20 dakika arayla.
 - Hiçbir mail kullanıcı açıkça "gönder" demeden gönderilmez.
-- İmzadaki isim kullanıcıdan alınacak.
+- İmza: "Gülcan · AXON Systems".

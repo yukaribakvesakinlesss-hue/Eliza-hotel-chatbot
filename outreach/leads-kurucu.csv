@@ -1,0 +1,20 @@
+priority,hotel,area,rooms,tier,email,phone_whatsapp,website,evidence,status
+A1,Alaçatı Taş Otel,Alaçatı,teyit,Butik,info@tasotel.com,,https://tasotel.com,Kendi motoru yok; sadece Booking.com/Hotels.com linki; WhatsApp var,new
+A1,Martı Butik Otel,Bozcaada,9,Butik,info.martiotel@gmail.com,+90 532 496 19 38,http://www.martibutikotelbozcaada.com,Motor/kanal yöneticisi izi yok; WhatsApp var; 9 oda (Tatilbudur),new
+A1,Eski Datça Otel,Datça,9,Butik,,+90 533 078 50 13,http://eskidatcaotel.net,"Site başlığı ""9 Odalı Butik Otel""; motor yok; WhatsApp var; e-posta yok, WhatsApp ile ulaşılmalı",new
+A1,Garavilla,Datça,teyit,Butik,info@garavilladatca.com,+90 539 511 80 31,https://garavilladatca.com,Motor yok; WhatsApp var,new
+A1,Hanedan Konak,Safranbolu,teyit,Butik,hanedankonakotel@gmail.com,+90 532 613 84 21,https://www.hanedankonak.com,Motor yok; WhatsApp var,new
+A1,Adabella Pansiyon,Çıralı,teyit,Pansiyon,info@adabellapansiyon.com,+90 532 554 79 45,https://adabellapansiyon.com,Motor yok; WhatsApp var,new
+A2,Cunda Mavi Otel,Cunda,teyit,Butik,info@cundamavi.com,+90 530 896 85 93,http://cundamavi.com,Motor yok; WhatsApp görünmüyor,new
+A2,Portofino Akyaka,Akyaka,teyit,Butik,info@portofinoakyaka.com,+90 554 244 43 06,http://portofinoakyaka.com,Motor yok; WhatsApp var,new
+A2,Akyaka Nehir Butik Otel,Akyaka,14,Butik,nehirotelakyaka@gmail.com,+90 554 235 31 35,https://akyakanehirhotel.com.tr,Motor yok; 14 ünite (Expedia),new
+A2,Yorgancıoğlu Konak,Safranbolu,teyit,Butik,yorgancioglukonak@hotmail.com,,http://yorgancioglukonak.com,Motor yok; WhatsApp var,new
+A2,Assosyal Hotel,Assos,teyit,Butik,assosyalotel@gmail.com,+90 532 666 07 59,https://assosyalhotel.com,Motor yok; Booking.com linki var,new
+A2,Taşkonaklar,Uçhisar,teyit,Butik,info@taskonaklar.com,,https://taskonaklar.com,Motor yok; WhatsApp var,new
+A2,Nişanyan Otel,Şirince,teyit,Butik,nisanyanhouse@gmail.com,,https://nisanyan.com,Motor yok; WhatsApp var,new
+A2,Assos Alarga,Assos,teyit,Butik,info@assosalarga.com,,https://assosalarga.com,Motor yok,new
+A3,Taşkonak Eski Datça,Datça,teyit,Butik,,+90 553 314 34 48,https://taskonakeskidatca.com,Motor yok; WhatsApp var; e-posta yok,new
+A3,Kayaköy Otel,Kayaköy,teyit,Butik,,+90 530 789 06 88,https://kayakoyotel.com,Motor yok; WhatsApp var; e-posta yok,new
+A3,Datça Yağhane,Datça,7,Pansiyon,,,https://datcayaghane.com,Motor yok; 7 oda; sadece iletişim formu,new
+A3,Biber Evi,Assos,teyit,Butik,info@biberevi.com,,https://biberevi.com,Site okunamadı; telefonda teyit,new
+A3,Kelebek Cave Hotel,Göreme,teyit,Orta,ali@kelebekhotel.com,,https://kelebekhotel.com,Motor görünmüyor; kardeş otelleri var (grup olabilir),new
