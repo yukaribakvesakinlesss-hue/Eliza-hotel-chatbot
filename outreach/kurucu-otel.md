@@ -1,4 +1,6 @@
-# Kurucu otel kampanyası (Aşama 1, Channex'siz)
+# Otel kampanyası (Aşama 1, Channex'siz)
+
+> İç not: "kurucu otel" yalnızca bu dosyadaki iç çalışma adıdır; dışarıda kullanılmaz.
 
 Karar (10 Aralık 2026): Channex'e geçmeden önce 3–5 "kurucu otel" ile anlaşılır.
 Hedef: **kanal yöneticisi kullanmayan küçük oteller ve pansiyonlar.**
@@ -98,13 +100,13 @@ Neden bu fiyatlar mantıklı:
 - Otel başına ek maliyetimiz Aşama 1'de neredeyse sıfır. Aşama 2'de otel başına 7 $ (Channex).
 - 8 odalı bir pansiyon için 39 $, gecelik bir oda fiyatından az. Satışta bu karşılaştırma kullanılır.
 
-## Kurucu otel teklifi (C)
+## Görüşmede pazarlık payı (yalnızca gerekirse)
 
-İlk 5 otele özel:
-- Kurulum ücreti yarı fiyat (Pansiyon 25 $, Butik 50 $, Orta 75 $).
+Dışarıya hiçbir yerde "ilk 5 otel", "kurucu otel" ya da "yeni başladık" izlenimi veren ifade kullanılmaz
+(e-posta, WhatsApp, sunum, telefon). Otel fiyatı pahalı bulursa telefonda şunlar teklif edilebilir:
+- Kurulum ücretinde indirim (en fazla yarı fiyat: Pansiyon 25 $, Butik 50 $, Orta 75 $).
 - Aylık ücret 12 ay boyunca sabit (kur artışı yansıtılmaz).
-- Booking.com ve Expedia bağlantısı devreye girdiğinde kanal modülü ilk 3 ay ücretsiz.
-- Karşılığında: ayda bir 15 dakikalık geri bildirim görüşmesi ve memnun kalırsa referans.
+- Yıllık peşin ödemede 12 ay yerine 10 ay ücret.
 
 E-postada rakam ve "ücretsiz" kelimesi yazılmaz (spam filtresi ve ısındırma kuralları).
 Rakamlar telefonda veya demoda söylenir.
@@ -120,9 +122,7 @@ Merhaba {Otel adı} ekibi,
 
 Bir sorum var: telefondan, WhatsApp'tan ve Booking'den gelen rezervasyonları şu an nerede takip ediyorsunuz? Defter, Excel ya da birkaç ayrı ekran mı?
 
-AXON Systems olarak küçük oteller için sade bir otel yönetim sistemi kurduk. Tüm rezervasyonlar tek bir oda panosunda görünüyor, aynı oda iki kez satılamıyor, misafir çıkınca oda otomatik "temizlenecek" olarak kat görevlisine düşüyor. Odalarınızı ve fiyatlarınızı sisteme biz giriyoruz.
-
-Önümüzdeki aylarda ilk 5 otelle "kurucu otel" olarak çalışacağız. Bu otellere kurulumda ve ücrette özel koşullar sunuyoruz.
+AXON PMS, küçük ve butik oteller için sade bir otel yönetim sistemidir. Tüm rezervasyonlar tek bir oda panosunda görünüyor, aynı oda iki kez satılamıyor, misafir çıkınca oda otomatik "temizlenecek" olarak kat görevlisine düşüyor. Odalarınızı ve fiyatlarınızı sisteme biz giriyoruz.
 
 Kendi odalarınızla 15 dakikalık bir ekran paylaşımı yapabilir miyim? Bu hafta size uygun bir saat var mı?
 
