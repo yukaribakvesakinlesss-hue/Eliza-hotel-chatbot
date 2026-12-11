@@ -23,7 +23,7 @@ AXON Systems olarak otellere 7/24 çalışan bir yapay zekâ asistanı kuruyoruz
 - Tarih, kişi sayısı ve oda tercihini toplar, ekibinize fiyatlamaya hazır bir talep olarak iletir.
 - Bilmediği konuyu tahmin etmez, ekibinize devreder. Ekibiniz istediği an sohbeti devralabilir.
 
-İsterseniz oda, rezervasyon, housekeeping ve Booking.com/Expedia kanal senkronizasyonunu tek ekranda toplayan otel yönetim sistemimizi (PMS) de kullanabilirsiniz.
+İsterseniz rezervasyon, oda durumu ve housekeeping'i tek ekranda toplayan otel yönetim sistemimizi (AXON PMS) de kullanabilirsiniz.
 
 Sitemizde asistanı canlı deneyebilirsiniz: https://axon-systems-three.vercel.app
 PMS demosu (giriş gerektirmez): https://axon-pms-demo.vercel.app
@@ -52,7 +52,7 @@ At AXON Systems we set up a 24/7 AI assistant for hotels:
 - It collects dates, guests and room preference and hands your team an inquiry that is ready to quote.
 - It never guesses: anything it doesn't know goes to your team, who can take over the chat at any time.
 
-We also offer a hotel PMS that puts rooms, reservations, housekeeping and Booking.com/Expedia sync on one screen.
+We also offer a hotel PMS that puts reservations, room status and housekeeping on one screen.
 
 You can try the assistant live on our site: https://axon-systems-three.vercel.app
 PMS demo (no login needed): https://axon-pms-demo.vercel.app
