@@ -24,6 +24,7 @@ export function WebChat({ org, code }: { org: string; code: string }) {
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
   const lastId = useRef(0);
+  const idlePolls = useRef(0);
   const listRef = useRef<HTMLOListElement>(null);
 
   useEffect(() => {
@@ -42,20 +43,44 @@ export function WebChat({ org, code }: { org: string; code: string }) {
     if (r.status === 403) {
       setSession(null);
       write(key, '');
-      return;
+      return 0;
     }
     const fresh = (r.data?.messages as Message[] | undefined) ?? [];
     if (fresh.length) {
       lastId.current = fresh[fresh.length - 1]!.id;
       setMessages((m) => [...m, ...fresh.filter((x) => !m.some((y) => y.id === x.id))]);
     }
+    return fresh.length;
   }, [key]);
 
+  // Poll for new messages only while the tab is visible: every 3 s while the chat is active,
+  // every 15 s after about 2 minutes without new messages (keeps server usage low).
   useEffect(() => {
     if (!session) return;
-    void poll(session);
-    const id = setInterval(() => void poll(session), 3000);
-    return () => clearInterval(id);
+    let stopped = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const tick = async () => {
+      if (stopped) return;
+      if (document.visibilityState === 'visible') {
+        const n = await poll(session);
+        idlePolls.current = n ? 0 : idlePolls.current + 1;
+      }
+      if (!stopped) timer = setTimeout(() => void tick(), idlePolls.current < 40 ? 3000 : 15000);
+    };
+    const onVisible = () => {
+      if (document.visibilityState !== 'visible') return;
+      idlePolls.current = 0;
+      clearTimeout(timer);
+      void tick();
+    };
+    idlePolls.current = 0;
+    void tick();
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      stopped = true;
+      clearTimeout(timer);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
   }, [session, poll]);
 
   useEffect(() => {
@@ -89,6 +114,7 @@ export function WebChat({ org, code }: { org: string; code: string }) {
       return;
     }
     form.reset();
+    idlePolls.current = 0;
     await poll(s);
   };
 

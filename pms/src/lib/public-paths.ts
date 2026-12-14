@@ -5,5 +5,5 @@
  */
 export function isPublicPath(p: string, method = 'GET'): boolean {
   return p.startsWith('/chat/') || p.startsWith('/api/webchat') || p.startsWith('/api/webhooks/') || p.startsWith('/api/ota/webhook/')
-    || p === '/api/health' || (p === '/api/ota/sync' && method === 'GET');
+    || p === '/api/health' || p === '/robots.txt' || (p === '/api/ota/sync' && method === 'GET');
 }
