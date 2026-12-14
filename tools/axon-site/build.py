@@ -27,9 +27,7 @@ jsonld = {
          'email': EMAIL, 'telephone': PHONE, 'address': {'@type': 'PostalAddress', 'addressLocality': 'Istanbul', 'addressCountry': 'TR'},
          'description': 'AI automation for hotels: guest communication, reservation inquiries and multilingual support.'},
         {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'AXON Systems', 'publisher': {'@id': SITE + '/#org'}, 'inLanguage': ['en', 'tr']},
-        {'@type': 'Service', 'name': 'AXON Hotel AI', 'provider': {'@id': SITE + '/#org'}, 'serviceType': 'AI guest communication for hotels', 'areaServed': 'Worldwide',
-         'offers': {'@type': 'Offer', 'name': 'Start', 'priceSpecification': {'@type': 'UnitPriceSpecification', 'price': 300, 'priceCurrency': 'USD', 'unitText': 'MONTH',
-                    'description': 'Starting price per month. Setup fee and third-party costs are quoted separately.'}}}
+        {'@type': 'Service', 'name': 'AXON Hotel AI', 'provider': {'@id': SITE + '/#org'}, 'serviceType': 'AI guest communication for hotels', 'areaServed': 'Worldwide'}
     ]
 }
 
