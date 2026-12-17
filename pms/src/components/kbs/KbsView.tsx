@@ -12,9 +12,9 @@ const STATUS: Record<string, string> = {
 };
 
 function Doc({ row }: { row: KbsRow }) {
-  if (row.citizen === true) return <span className="tone tone-blue rounded-full px-2 text-[11.5px] font-semibold">T.C. · kimlik no</span>;
-  if (row.citizen === false) return <span className="tone tone-violet rounded-full px-2 text-[11.5px] font-semibold">Yabancı · pasaport no</span>;
-  return <span className="tone tone-amber rounded-full px-2 text-[11.5px] font-semibold">Uyruk sorulacak</span>;
+  if (row.citizen === true) return <span className="tone tone-blue whitespace-nowrap rounded-full px-2 text-[11.5px] font-semibold">T.C. · kimlik no</span>;
+  if (row.citizen === false) return <span className="tone tone-violet whitespace-nowrap rounded-full px-2 text-[11.5px] font-semibold">Yabancı · pasaport no</span>;
+  return <span className="tone tone-amber whitespace-nowrap rounded-full px-2 text-[11.5px] font-semibold">Uyruk sorulacak</span>;
 }
 
 function Table({ title, hint, rows, empty }: { title: string; hint: string; rows: KbsRow[]; empty: string }) {
