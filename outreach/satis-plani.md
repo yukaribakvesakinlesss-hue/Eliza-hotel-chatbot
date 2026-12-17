@@ -59,7 +59,7 @@ Her oteli 0–6 puanla değerlendir. **4 ve üstü öncelikli.**
 
 ## 6. Kontrol edilmesi gereken bir fırsat: KBS
 
-Türkiye'de otel ve pansiyon dahil her konaklama tesisi, misafirlerini Kimlik Bildirim Sistemi'ne (KBS) bildirmek zorunda. Bildirmeyene idari para cezası var. Otel programları KBS'ye doğrudan bildirim yapabiliyor. AXON PMS'e KBS bildirimi eklenirse, küçük oteller için çok güçlü bir satış sebebi olur. **Şu an sistemde yok; satışta söz verilmemeli.**
+Türkiye'de otel ve pansiyon dahil her konaklama tesisi, misafirlerini Kimlik Bildirim Sistemi'ne (KBS) bildirmek zorunda. Bildirmeyene idari para cezası var. Otel programları KBS'ye doğrudan bildirim yapabiliyor. **Durum (17 Aralık 2026):** AXON PMS'te "KBS listesi" ekranı var: günün gelen ve ayrılan misafirleri, oda sırasıyla, yazdırılabilir. Satışta bu söylenebilir. KBS'ye **otomatik bildirim yok**; bunun sözü verilmez.
 
 ## Kaynaklar
 - Mews, ilk müşteri: https://www.mews.com/en/press/mews-demonstrates-outstanding-growth-in-the-ten-years-since-first-customer
