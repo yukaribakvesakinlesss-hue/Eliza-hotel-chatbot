@@ -59,8 +59,8 @@ describe('screens per role', () => {
     expect(isHousekeepingRole('hk_supervisor')).toBe(true);
   });
   it('front desk sees rooms, reservations, inbox, guests and housekeeping; managers also reports', () => {
-    expect(hrefs('front_desk')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/channels', '/housekeeping']);
-    expect(hrefs('manager')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/channels', '/housekeeping', '/reports', '/audit']);
+    expect(hrefs('front_desk')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping']);
+    expect(hrefs('manager')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping', '/reports', '/audit']);
   });
 });
 
