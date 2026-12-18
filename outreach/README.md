@@ -18,9 +18,9 @@ Email texts: `templates.md`.
 ## Rules
 - **Before any email (draft or send) run** `python3 outreach/tools/mail_kontrol.py <address>`.
   Only LOW (DÜŞÜK) addresses get an email. MEDIUM/HIGH → WhatsApp or phone instead, never email.
-  Prefer the hotel's Gmail/Hotmail/Yahoo address, or its own domain only when the mail is hosted
-  by Google, Microsoft, Yandex or Zoho. Never pick a hotel only because it has a risky address.
-  Why: 3 of our first 9 sends failed (Cunda Mavi: no such user; Adabella: mailbox never set up on
+  In practice only the hotel's Gmail/Hotmail/Yahoo/Yandex address is LOW. Any address on the hotel's
+  own domain is at best MEDIUM, even on Google (FalconHome 18.12: Google-hosted, info@ never created). Never pick a hotel only because it has a risky address.
+  Why: 4 of our first 13 sends failed (FalconHome added 18.12) (Cunda Mavi: no such user; Adabella: mailbox never set up on
   Hostinger; Garavilla: no MX record). All three were the hotel's own small-host domain.
 - A bounced address is never mailed again; switch that hotel to phone/WhatsApp (status `bounced`).
 - One hotel per email, written to its own address; one honest sentence about that hotel.

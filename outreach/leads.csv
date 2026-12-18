@@ -94,16 +94,16 @@ date,hotel,city,country,lang,email,website,whatsapp_on_site,chatbot_on_site,stat
 2026-12-17,Akyaka Nehir Butik Otel,Akyaka,TR,tr,nehirotelakyaka@gmail.com,https://akyakanehirhotel.com.tr,no,no,sent,r-728860297910025662
 2026-12-17,Yorgancıoğlu Konakları,Safranbolu,TR,tr,yorgancioglukonak@hotmail.com,http://yorgancioglukonak.com,yes,no,sent,r4012705841437872128
 2026-12-17,Assosyal Otel,Assos,TR,tr,assosyalotel@gmail.com,https://assosyalhotel.com,no,no,sent,r-1752488879940191205
-2026-12-17,Taşkonak Eski Datça,Datça,TR,tr,taskonakeskidatca@gmail.com,https://taskonakeskidatca.com,yes,no,draft,r-5365772804445741598
-2026-12-17,Eflin Butik Otel,Gökçeada,TR,tr,eflinbutikotel@hotmail.com,https://www.gokceadaeflinbutikotel.com,yes,no,draft,r1288268138240167462
-2026-12-17,Cunda Milos,Cunda,TR,tr,miloscunda@gmail.com,https://cundamilos.com,yes,no,draft,r-3891183788902803656
-2026-12-17,Hotel FalconHome,Çamyuva,TR,tr,info@hotelfalconhome.com,https://hotelfalconhome.com,yes,no,draft,r4687332283738303815
+2026-12-17,Taşkonak Eski Datça,Datça,TR,tr,taskonakeskidatca@gmail.com,https://taskonakeskidatca.com,yes,no,sent,r-5365772804445741598
+2026-12-17,Eflin Butik Otel,Gökçeada,TR,tr,eflinbutikotel@hotmail.com,https://www.gokceadaeflinbutikotel.com,yes,no,sent,r1288268138240167462
+2026-12-17,Cunda Milos,Cunda,TR,tr,miloscunda@gmail.com,https://cundamilos.com,yes,no,sent,r-3891183788902803656
+2026-12-17,Hotel FalconHome,Çamyuva,TR,tr,info@hotelfalconhome.com,https://hotelfalconhome.com,yes,no,bounce,r4687332283738303815
 2026-12-17,Casa Roja Faralya,Faralya,TR,tr,info@casarojafaralya.com,https://casarojafaralya.com,yes,no,whatsapp,
 2026-12-17,Otel Kadıköy,İstanbul,TR,tr,info@otelkadikoy.com,https://otelkadikoy.com,yes,no,whatsapp,
-2026-12-18,Seaview Faralya,Faralya,TR,tr,reservation@seaviewfaralya.com,https://www.seaviewfaralya.com,yes,no,draft,r8390469784936376005
+2026-12-18,Seaview Faralya,Faralya,TR,tr,reservation@seaviewfaralya.com,https://www.seaviewfaralya.com,yes,no,riskli-mail,r8390469784936376005
 2026-12-18,Acar Pansiyon,Akyaka,TR,tr,acarapartakyaka@gmail.com,https://www.akyakaacarpansiyon.com,yes,no,draft,r-4091058230927779790
 2026-12-18,Deniz Yıldızı Pansiyon,Selimiye,TR,tr,denizyildizipansiyonselimiye@gmail.com,https://denizyildizipansiyon.com,yes,no,draft,r-9153554054687177152
-2026-12-18,Aria Butik Otel,Selimiye,TR,tr,info@ariabutikotel.com,https://www.ariaselimiye.com,yes,no,draft,r-9057392098345882242
+2026-12-18,Aria Butik Otel,Selimiye,TR,tr,info@ariabutikotel.com,https://www.ariaselimiye.com,yes,no,riskli-mail,r-9057392098345882242
 2026-12-18,Akyaka Gümüş Konak,Akyaka,TR,tr,info@akyakagumuskonak.com,https://akyakagumuskonak.com,yes,no,riskli-mail,r-6642746509379116030
 2026-12-18,Guesthouse Nostos,Kythira,GR,en,info@nostos-kythera.gr,https://www.nostos-kythera.gr,no,no,riskli-mail,r-1865018178280745406
 2026-12-18,Xenonas Fos ke Choros,Kythira,GR,en,info@agreekisland.com,https://agreekisland.com,yes,no,riskli-mail,r-5625880584594213298

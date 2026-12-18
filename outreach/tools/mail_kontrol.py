@@ -6,7 +6,7 @@ Kullanım: python3 outreach/tools/mail_kontrol.py adres1 adres2 ...
 Posta kutusunu doğrudan yoklayamayız (25 numaralı bağlantı noktası kapalı), bu yüzden
 DNS işaretlerine bakar:
 - Gmail / Hotmail / Yahoo / Yandex gibi ücretsiz posta: sunucu tarafı sorunsuzdur -> düşük risk (adres yanlış yazılmışsa yine dönebilir).
-- Otelin kendi alan adı: MX yoksa, MX kendi sunucusuysa ("0 alanadi."), MX adı çözülmüyorsa,
+- Otelin kendi alan adı: en iyi ihtimalle ORTA (kutu açılmamış olabilir). Ayrıca MX yoksa, MX kendi sunucusuysa ("0 alanadi."), MX adı çözülmüyorsa,
   ya da alan adında SPF kaydı yoksa (yani o alan adından kimse mail göndermiyor) -> yüksek risk.
 """
 import json, sys, urllib.request
@@ -48,7 +48,9 @@ def check(addr):
         notes.append("DMARC var")
     if not known:
         risk += 1
-    level = "YÜKSEK" if risk >= 3 else ("ORTA" if risk >= 1 else "DÜŞÜK")
+    # Otelin kendi alan adı hiçbir zaman DÜŞÜK değildir: Google'da barınsa bile
+    # info@ kutusu açılmamış olabilir (FalconHome, 18.12: 550 5.1.1).
+    level = "YÜKSEK" if risk >= 3 else "ORTA"
     return level, notes
 
 
