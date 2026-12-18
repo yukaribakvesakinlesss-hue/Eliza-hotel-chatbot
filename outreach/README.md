@@ -16,6 +16,13 @@ Email texts: `templates.md`.
    (messages wait for a person).
 
 ## Rules
+- **Before any email (draft or send) run** `python3 outreach/tools/mail_kontrol.py <address>`.
+  Only LOW (DÜŞÜK) addresses get an email. MEDIUM/HIGH → WhatsApp or phone instead, never email.
+  Prefer the hotel's Gmail/Hotmail/Yahoo address, or its own domain only when the mail is hosted
+  by Google, Microsoft, Yandex or Zoho. Never pick a hotel only because it has a risky address.
+  Why: 3 of our first 9 sends failed (Cunda Mavi: no such user; Adabella: mailbox never set up on
+  Hostinger; Garavilla: no MX record). All three were the hotel's own small-host domain.
+- A bounced address is never mailed again; switch that hotel to phone/WhatsApp (status `bounced`).
 - One hotel per email, written to its own address; one honest sentence about that hotel.
 - Every email names the sender and offers opting out ("çıkar" / "unsubscribe").
   An opt-out reply → status `optout`, never contact again.
