@@ -33,6 +33,28 @@ function validate(b) {
   return { d, errors };
 }
 
+// Content spam filter: catches people/bots that pass the honeypot and the fill-time check,
+// e.g. "free listing in our travel catalogue, reply yes" pitches (18.12.2026, "Tourist").
+// Returns a short reason string, or '' when the request looks genuine.
+const SPAM_PHRASES = [
+  /add (?:your|ur) (?:business|hotel|property|listing)/i, /free (?:listing|of charge for you)/i, /no commission/i,
+  /travel (?:catalog(?:ue)?|directory)/i, /business directory/i, /(?:send|reply|answer|write)\s+["“']?yes["”']?/i,
+  /\bseo\b/i, /backlinks?/i, /guest post/i, /(?:rank|ranking) (?:your|on) (?:website|google)/i,
+  /web ?design services/i, /lead generation services/i, /\bcrypto/i, /bitcoin/i, /\bloan offer/i,
+  /ücretsiz (?:listele|kayıt|ilan)/i, /komisyonsuz/i, /"?evet"? (?:yaz|yanıtla|cevapla)/i
+];
+function spamReason(d) {
+  const text = [d.name, d.hotel, d.message].join('\n');
+  const phrase = SPAM_PHRASES.find((re) => re.test(text));
+  if (phrase) return 'phrase:' + phrase.source.slice(0, 40);
+  // North American fiction numbers: 555-0100 to 555-0199
+  const digits = d.whatsapp.replace(/\D/g, '');
+  if (/^1?\d{3}55501\d\d$/.test(digits)) return 'fake_phone';
+  const links = (d.message.match(/https?:\/\/|www\.|\b[a-z0-9-]+\.(?:com|net|org|io|co|info|biz)\b/gi) || []).length;
+  if (links >= 2) return 'links';
+  return '';
+}
+
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return send(res, 405, { error: 'method_not_allowed' }); }
   if (!sameOrigin(req)) return send(res, 403, { error: 'forbidden' });
@@ -48,6 +70,13 @@ module.exports = async function handler(req, res) {
 
   const { d, errors } = validate(b);
   if (Object.keys(errors).length) return send(res, 400, { error: 'validation', fields: errors });
+
+  // Spam: not saved, no email; the sender sees a normal success. Logged so a false positive can be recovered.
+  const spam = spamReason(d);
+  if (spam) {
+    console.warn('contact_spam_blocked', JSON.stringify({ reason: spam, hotel: d.hotel, email: d.email, name: d.name }).slice(0, 500));
+    return send(res, 200, { ok: true });
+  }
 
   // 1) Save the inquiry in the AXON CRM (if the store is connected)
   let saved = null;
@@ -112,3 +141,5 @@ async function notify(d, saved, site) {
     return { ok: true };
   } catch (e) { console.error('resend_error', e && e.message); return { ok: false, reason: 'network' }; }
 }
+
+module.exports.spamReason = spamReason;
