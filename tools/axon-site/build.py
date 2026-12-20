@@ -64,51 +64,106 @@ for name in ('page.html', 'privacy.html', 'panel.html'):
     open(os.path.join(OUT, out), 'w').write(page)
 assert '—' not in js
 
-# ---- Turkish SEO guide pages ----
+# ---- SEO guide pages (Turkish: seo/pages.py, English: seo/pages_en.py) ----
 import html, urllib.parse
 sys.path.insert(0, os.path.join(H, 'seo'))
 from pages import PAGES
+from pages_en import PAGES_EN
 tpl = open(os.path.join(H, 'seo', 'template.html')).read()
 esc = lambda t: html.escape(t, quote=True)
+UI = {
+ 'tr': dict(lang='tr', og_locale='tr_TR', hub='rehber', t_nav='Ana menü', t_home_label='AXON Systems, ana sayfa', t_demo_short='Ücretsiz demo alın',
+            t_crumbs='Konum', t_home='Ana sayfa', t_guide='Rehber', t_aside_h='Kendi odalarınızla 15 dakikalık demo',
+            t_aside_p='Rezervasyon, check-in / check-out, oda durumu, misafir hesabı ve KBS misafir listesi tek ekranda. Kurulumu ve eğitimi biz yapıyoruz.',
+            t_quote='AXON AI otelimizi sadece yönetmiyor; onu daha akıllıca işletmemize yardım ediyor. Rezervasyondan misafir yönetimine ve günlük operasyona kadar her şey daha bağlantılı, düzenli ve verimli.',
+            t_demo='Ücretsiz demo isteyin', t_wa="WhatsApp'tan yazın", t_privacy='Gizlilik', t_other_lang='<a href="/en/guides" class="hover:text-ink" hreflang="en">English</a>',
+            t_faq='Sık sorulan sorular', t_rel='İlgili rehberler',
+            price=('AXON PMS', 'ayda 79 $', 'Suite (PMS + asistan)', 'ayda 129 $', 'Kurulum', 'bir kez 100 $', 'Fiyatlara KDV dahil değildir.', 'Paketleri karşılaştırın'),
+            wa='Merhaba AXON, %s sayfasını okudum. AXON PMS demosu almak istiyorum.'),
+ 'en': dict(lang='en', og_locale='en_US', hub='en/guides', t_nav='Main menu', t_home_label='AXON Systems, home', t_demo_short='Get a free demo',
+            t_crumbs='Breadcrumb', t_home='Home', t_guide='Guides', t_aside_h='A 15-minute demo with your own rooms',
+            t_aside_p='Reservations, check-in and check-out, room status, housekeeping and guest bills on one screen. We do the setup and train your team.',
+            t_quote="AXON AI doesn't just manage our hotel; it helps us run it smarter. From reservations to guest management and daily operations, everything feels more connected, organized, and efficient.",
+            t_demo='Request a free demo', t_wa='Message us on WhatsApp', t_privacy='Privacy', t_other_lang='<a href="/rehber" class="hover:text-ink" hreflang="tr">Türkçe</a>',
+            t_faq='Frequently asked questions', t_rel='Related guides',
+            price=('AXON PMS', '79 $ / month', 'Suite (PMS + assistant)', '129 $ / month', 'Setup', '100 $ one-time', 'Prices exclude VAT.', 'Compare packages'),
+            wa='Hi AXON, I read your %s guide and would like an AXON PMS demo.'),
+}
+def price_box(u):
+    a, b, c, d, e, f, g, h = u['price']
+    cell = '<div class="rounded-xl border border-white/[0.08] px-4 py-3"><p class="text-[12.5px] text-mist/80">%s</p><p class="mt-1 font-display text-[17px] font-semibold text-ink">%s</p></div>'
+    return ('    <div class="mt-6 grid gap-3 sm:grid-cols-3">' + cell % (a, b) + cell % (c, d) + cell % (e, f) + '</div>\n'
+            '    <p class="mt-3 text-[13px] text-mist/80">%s <a href="/#pricing" class="text-gold hover:text-gold-soft">%s</a></p>' % (g, h))
 
+ALL = PAGES + PAGES_EN
+BY_SLUG = {p['slug']: p for p in ALL}
 def render(p, related_pages):
+    u = UI[p.get('lang', 'tr')]
     faq = p.get('faq', [])
     faq_html = ''.join('<details class="faq-i"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in faq)
-    faq_section = ('<section class="mt-14" aria-labelledby="sss"><h2 id="sss" class="font-display text-[24px] font-semibold text-ink">Sık sorulan sorular</h2>'
-                   '<div class="mt-5 grid gap-3">%s</div></section>' % faq_html) if faq else ''
+    faq_section = ('<section class="mt-14" aria-labelledby="sss"><h2 id="sss" class="font-display text-[24px] font-semibold text-ink">%s</h2>'
+                   '<div class="mt-5 grid gap-3">%s</div></section>' % (u['t_faq'], faq_html)) if faq else ''
     rel = ''.join('<li><a class="text-gold hover:text-gold-soft" href="/%s">%s</a></li>' % (r['slug'], esc(r['h1'])) for r in related_pages)
-    related_section = ('<section class="mt-14" aria-labelledby="ilgili"><h2 id="ilgili" class="font-display text-[20px] font-semibold text-ink">İlgili rehberler</h2>'
-                       '<ul class="mt-4 grid gap-2.5 text-[15px]">%s</ul></section>' % rel) if rel else ''
+    related_section = ('<section class="mt-14" aria-labelledby="ilgili"><h2 id="ilgili" class="font-display text-[20px] font-semibold text-ink">%s</h2>'
+                       '<ul class="mt-4 grid gap-2.5 text-[15px]">%s</ul></section>' % (u['t_rel'], rel)) if rel else ''
     url = SITE + '/' + p['slug']
+    hl = ''
+    if p.get('alt'):
+        other = BY_SLUG.get(p['alt']) or {'slug': p['alt'], 'lang': 'en' if u['lang'] == 'tr' else 'tr'}
+        hl = '<link rel="alternate" hreflang="%s" href="__SITE__/%s">\n<link rel="alternate" hreflang="%s" href="__SITE__/%s">' % (u['lang'], p['slug'], other.get('lang', 'tr'), other['slug'])
     graph = [
-        {'@type': 'Article', 'headline': p['h1'], 'description': p['description'], 'inLanguage': 'tr', 'url': url, 'mainEntityOfPage': url,
+        {'@type': 'Article', 'headline': p['h1'], 'description': p['description'], 'inLanguage': u['lang'], 'url': url, 'mainEntityOfPage': url,
          'author': {'@type': 'Organization', 'name': 'AXON Systems', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': 'AXON Systems', 'logo': {'@type': 'ImageObject', 'url': SITE + '/images/favicon.svg'}}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/'},
-            {'@type': 'ListItem', 'position': 2, 'name': 'Rehber', 'item': SITE + '/rehber'},
+            {'@type': 'ListItem', 'position': 1, 'name': u['t_home'], 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': u['t_guide'], 'item': SITE + '/' + u['hub']},
             {'@type': 'ListItem', 'position': 3, 'name': p['eyebrow'], 'item': url}]}]
     if faq:
         graph.append({'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})
-    wa = urllib.parse.quote('Merhaba AXON, %s sayfasını okudum. AXON PMS demosu almak istiyorum.' % p['eyebrow'])
-    out = (tpl.replace('{title}', esc(p['title'])).replace('{description}', esc(p['description'])).replace('{slug}', p['slug'])
+    if p.get('offers'):
+        graph.append({'@type': 'SoftwareApplication', 'name': 'AXON PMS', 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Web',
+                      'offers': [{'@type': 'Offer', 'name': n, 'price': pr, 'priceCurrency': 'USD'} for n, pr in (('AXON PMS', '79'), ('Suite', '129'))]})
+    wa = urllib.parse.quote(u['wa'] % p['eyebrow'])
+    out = tpl
+    for k in ('lang', 'og_locale', 'hub', 't_nav', 't_home_label', 't_demo_short', 't_crumbs', 't_home', 't_guide', 't_aside_h', 't_aside_p', 't_quote', 't_demo', 't_wa', 't_privacy', 't_other_lang'):
+        out = out.replace('{%s}' % k, u[k])
+    out = (out.replace('{hreflang}', hl).replace('{price_box}', price_box(u)).replace('{title}', esc(p['title'])).replace('{description}', esc(p['description'])).replace('{slug}', p['slug'])
               .replace('{eyebrow}', esc(p['eyebrow'])).replace('{h1}', esc(p['h1'])).replace('{lead}', esc(p['lead']))
               .replace('{body}', p['body']).replace('{faq_section}', faq_section).replace('{related_section}', related_section)
               .replace('{wa}', wa).replace('{jsonld}', json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/')))
     out = fill(out)
     assert '—' not in out and '__' not in out and '{' + 'body}' not in out, p['slug']
-    open(os.path.join(OUT, p['slug'] + '.html'), 'w').write(out)
+    assert not re.search(r'\{(t_|price_box|hreflang|lang|hub)', out), p['slug']
+    path = os.path.join(OUT, p['slug'] + '.html')
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, 'w').write(out)
 
+def related(p, pool):
+    want = [BY_SLUG[s] for s in p.get('related', []) if s in BY_SLUG]
+    rest = [r for r in pool if r is not p and r not in want]
+    return (want + rest)[:4]
 for p in PAGES:
-    render(p, [r for r in PAGES if r is not p][:4])
-hub_body = '<ul>' + ''.join('<li><a href="/%s">%s</a><br>%s</li>' % (p['slug'], esc(p['h1']), esc(p['description'])) for p in PAGES) + '</ul>'
-render({'slug': 'rehber', 'title': 'Küçük Otel ve Pansiyon Yönetimi Rehberi | AXON PMS',
-        'description': 'Pansiyon ve butik otel işletmecileri için rehberler: otel programı seçimi, rezervasyon takibi, çift rezervasyonu önleme ve KBS misafir listesi.',
-        'eyebrow': 'Rehber', 'h1': 'Küçük otel ve pansiyon yönetimi rehberi',
-        'lead': 'Pansiyon ve butik otel işletmecileri için kısa, pratik rehberler. Her biri günlük işte karşılaşılan bir soruna odaklanır.',
-        'body': hub_body}, [])
+    render(p, related(p, PAGES))
+for p in PAGES_EN:
+    render(p, related(p, PAGES_EN))
+
+def hub(pages, **kw):
+    body = kw.pop('intro') + '<ul>' + ''.join('<li><a href="/%s">%s</a><br>%s</li>' % (p['slug'], esc(p['h1']), esc(p['description'])) for p in pages) + '</ul>'
+    render(dict(kw, body=body), [])
+hub(PAGES, slug='rehber', alt='en/guides', title='Küçük Otel ve Pansiyon Yönetimi Rehberi | AXON PMS',
+    description='Pansiyon ve butik otel işletmecileri için rehberler: PMS nedir, otel programı seçimi ve fiyatları, rezervasyon takibi, çift rezervasyonu önleme ve KBS misafir listesi.',
+    eyebrow='Rehber', h1='Küçük otel ve pansiyon yönetimi rehberi',
+    lead='Pansiyon ve butik otel işletmecileri için kısa, pratik rehberler. Her biri günlük işte karşılaşılan bir soruna odaklanır.',
+    intro='<h2>Nereden başlamalı?</h2><p>Otel programı kullanmayı yeni düşünüyorsanız önce <a href="/pms-nedir">PMS nedir</a> rehberini okuyun. Excel ya da ücretsiz bir programla devam etmeyi düşünüyorsanız <a href="/ucretsiz-otel-programi">ücretsiz otel programı karşılaştırmasına</a>, bütçenizi planlıyorsanız <a href="/otel-programi-fiyatlari">otel programı fiyatları</a> rehberine bakın.</p><h2>Bütün rehberler</h2>')
+hub(PAGES_EN, slug='en/guides', alt='rehber', lang='en', title='Guides for Small Hotels and Guesthouses | AXON PMS',
+    description='Practical guides for small hotel, guesthouse and villa owners: what a PMS is, choosing hotel management software and preventing double bookings.',
+    eyebrow='Guides', h1='Guides for small hotels and guesthouses',
+    lead='Short, practical guides for owners of small hotels, guesthouses and villas. Each one deals with a problem you meet in daily operations.',
+    intro='<p>New to hotel software? Start with <a href="/en/what-is-a-pms">what a PMS is</a>, then read how to <a href="/en/hotel-management-software">choose hotel management software for a small property</a>.</p><h2>All guides</h2>')
 
 today = datetime.date.today().isoformat()
-urls = [('/', '1.0'), ('/rehber', '0.7')] + [('/' + p['slug'], '0.8') for p in PAGES] + [('/privacy', '0.3')]
+urls = ([('/', '1.0'), ('/rehber', '0.7'), ('/en/guides', '0.6')] + [('/' + p['slug'], '0.8') for p in PAGES]
+        + [('/' + p['slug'], '0.7') for p in PAGES_EN] + [('/privacy', '0.3')])
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sm += ''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n' % (SITE, u if u != '/' else '/', today, pr) for u, pr in urls)
 sm += '</urlset>\n'
