@@ -26,7 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('axonTheme')==='light')document.documentElement.classList.add('light');}catch(e){}</script>
-<link rel="stylesheet" href="assets/site.css?v=37ec518b">
+<script>try{if(!sessionStorage.getItem('axonFirst')){var q=new URLSearchParams(location.search),r='';try{var u=new URL(document.referrer);if(u.host!==location.host)r=u.host}catch(e){}sessionStorage.setItem('axonFirst',JSON.stringify({p:location.pathname,r:r,s:q.get('utm_source')||'',m:q.get('utm_medium')||'',c:q.get('utm_campaign')||''}))}}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css?v=f1440b7e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://axonaisystems.com/#org", "name": "AXON Systems", "url": "https://axonaisystems.com/", "logo": "https://axonaisystems.com/images/favicon.svg", "email": "venus@axonaisystems.com", "telephone": "+905540248698", "address": {"@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR"}, "description": "Hotel management system (PMS) and AI guest communication for boutique hotels and guesthouses."}, {"@type": "WebSite", "@id": "https://axonaisystems.com/#website", "url": "https://axonaisystems.com/", "name": "AXON Systems", "publisher": {"@id": "https://axonaisystems.com/#org"}, "inLanguage": ["en", "tr"]}, {"@type": "Service", "name": "AXON PMS", "provider": {"@id": "https://axonaisystems.com/#org"}, "serviceType": "Hotel property management system", "areaServed": "Worldwide"}, {"@type": "Service", "name": "AXON Hotel AI", "provider": {"@id": "https://axonaisystems.com/#org"}, "serviceType": "AI guest communication for hotels", "areaServed": "Worldwide"}]}</script>
 </head>
 <body class="bg-navy-950 font-sans text-mist antialiased selection:bg-gold/30 selection:text-ink">
@@ -824,6 +825,21 @@
         <div><p class="font-semibold text-gold" data-tr="3 · Kullanıma bağlı maliyetler">3 · Usage-based costs</p><p class="mt-2 text-[14.5px] leading-relaxed" data-tr="Meta'nın WhatsApp mesaj ücretleri ve SMS ücretleri mesaj hacminize bağlıdır. Teklifte ayrıca gösterilir; Suite ve Kurumsal'da sunucu ve yapay zekâ kullanım bedeli pakete dahildir.">WhatsApp messaging fees charged by Meta and SMS fees depend on your volume and are shown separately in the proposal. In Suite and Enterprise, server and AI usage are included.</p></div>
       </div>
     </div>
+    <nav class="reveal mt-6 rounded-2xl border border-white/[0.07] bg-navy-950/50 p-7 sm:p-9" aria-labelledby="guidesTitle">
+      <h3 id="guidesTitle" class="font-display text-[20px] font-semibold text-ink" data-tr="Karar vermeden önce okuyun">Read before you decide</h3>
+      <ul class="mt-5 grid gap-3 text-[15px] sm:grid-cols-2 lg:grid-cols-4" data-show-lang="en">
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/en/what-is-a-pms">What is a hotel PMS?</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/en/hotel-management-software">Choosing software for a small hotel</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/en/prevent-double-bookings">How to prevent double bookings</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/en/guides">All guides</a></li>
+      </ul>
+      <ul class="mt-5 grid hidden gap-3 text-[15px] sm:grid-cols-2 lg:grid-cols-4" data-show-lang="tr" lang="tr">
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/otel-programi-fiyatlari">Otel programı fiyatları</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/pms-nedir">PMS nedir?</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/ucretsiz-otel-programi">Ücretsiz program mı, Excel mi?</a></li>
+        <li><a class="text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft" href="/rehber">Bütün rehberler</a></li>
+      </ul>
+    </nav>
   </div>
 </section>
 
@@ -1040,7 +1056,7 @@
 </div>
 
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
-<script src="assets/app.js?v=e7f2134c" defer></script>
+<script src="assets/app.js?v=a6fce45d" defer></script>
 <script src="assets/systems.js?v=b727de6b" defer></script>
 <script src="assets/personal.js?v=8c0911a7" defer></script>
 <script type="module" src="assets/synapse.js?v=5e7b8c87"></script>

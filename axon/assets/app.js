@@ -59,6 +59,7 @@
       if (el.dataset.enAria == null) el.dataset.enAria = el.getAttribute('aria-label') || '';
       el.setAttribute('aria-label', l === 'tr' ? el.dataset.trAria : el.dataset.enAria);
     });
+    $$('[data-show-lang]').forEach(function (el) { el.classList.toggle('hidden', el.dataset.showLang !== l); });
     $$('.lang-b').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
     $$('.wa-link').forEach(function (a) { if (!a.dataset.fixed) a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(L('Hello AXON, I would like to learn more about AXON Hotel AI for our hotel.', 'Merhaba AXON, otelimiz için AXON Hotel AI hakkında bilgi almak istiyorum.')); });
     listeners.forEach(function (fn) { fn(); });
@@ -540,6 +541,8 @@
   });
 
   /* ================= Contact form → /api/contact ================= */
+  // First page of the visit, referring site (host only) and utm tags, saved by the inline head script.
+  function firstTouch() { try { return JSON.parse(sessionStorage.getItem('axonFirst') || 'null'); } catch (e) { return null; } }
   var form = $('#leadForm'), started = false, loadedAt = Date.now();
   form.addEventListener('focusin', function () { if (!started) { started = true; track('contact_form_start', {}); } });
   $$('.pkg-cta').forEach(function (a) { a.addEventListener('click', function () { $('#fPkg').value = a.getAttribute('data-pkg'); }); });
@@ -569,7 +572,7 @@
     e.preventDefault();
     var bad = Object.keys(RULES).filter(function (n) { return !check(n); });
     if (bad.length) { form.elements[bad[0]].focus(); return; }
-    var d = { name: form.elements.name.value.trim(), email: form.elements.email.value.trim(), hotel: form.elements.hotel.value.trim(), rooms: form.elements.rooms.value, challenge: form.elements.challenge.value, whatsapp: form.elements.whatsapp.value.trim(), package: form.elements['package'].value, message: form.elements.message.value.trim(), website: form.elements.website.value, ts: loadedAt, lang: lang };
+    var d = { name: form.elements.name.value.trim(), email: form.elements.email.value.trim(), hotel: form.elements.hotel.value.trim(), rooms: form.elements.rooms.value, challenge: form.elements.challenge.value, whatsapp: form.elements.whatsapp.value.trim(), package: form.elements['package'].value, message: form.elements.message.value.trim(), website: form.elements.website.value, ts: loadedAt, lang: lang, first: firstTouch() };
     var btn = $('#leadSubmit'); btn.disabled = true; btn.textContent = L('Sending…', 'Gönderiliyor…');
     fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j }; }); })

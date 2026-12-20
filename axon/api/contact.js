@@ -15,6 +15,20 @@ const PACKAGES = ['', 'Start', 'Pro', 'Suite', 'Enterprise', 'Personal', 'PMS'];
 const DEFAULT_TO = 'gulcanyesilbudak@icloud.com';
 const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,24}$/;
 
+// First page of the visit, referring site and utm tags (no personal data). Anything malformed is dropped.
+function attribution(f) {
+  if (!f || typeof f !== 'object') return null;
+  const pick = (v, re, n) => (typeof v === 'string' && re.test(v) ? v.slice(0, n) : '');
+  const a = {
+    landing: pick(f.p, /^\/[A-Za-z0-9/_.-]{0,119}$/, 120),
+    referrer: pick(f.r, /^[A-Za-z0-9.-]{1,100}$/, 100),
+    utm_source: pick(f.s, /^[A-Za-z0-9._ -]{1,60}$/, 60),
+    utm_medium: pick(f.m, /^[A-Za-z0-9._ -]{1,60}$/, 60),
+    utm_campaign: pick(f.c, /^[A-Za-z0-9._ -]{1,60}$/, 60)
+  };
+  return Object.values(a).some(Boolean) ? a : null;
+}
+
 function validate(b) {
   const errors = {};
   const s = (v) => (typeof v === 'string' ? v.trim() : '');
@@ -30,6 +44,7 @@ function validate(b) {
   if (d.whatsapp && !/^\+?[0-9 ()-]{7,20}$/.test(d.whatsapp)) errors.whatsapp = 'whatsapp';
   if (d.message.length > 2000) errors.message = 'message';
   if (!PACKAGES.includes(d.package)) d.package = '';
+  d.attribution = attribution(b.first);
   return { d, errors };
 }
 
@@ -104,6 +119,9 @@ async function notify(d, saved, site) {
   const to = process.env.CONTACT_TO_EMAIL || DEFAULT_TO;
   const rows = [['Name', d.name], ['Business email', d.email], ['Hotel', d.hotel], ['Rooms', d.rooms], ['Main challenge', d.challenge],
     ['WhatsApp', d.whatsapp || '-'], ['Package of interest', d.package || '-'], ['Page language', d.lang || '-'], ['Message', d.message || '-']];
+  const at = d.attribution || {};
+  rows.push(['Landing page', at.landing || '-'], ['Referrer', at.referrer || '(direct or unknown)'],
+    ['Campaign', [at.utm_source, at.utm_medium, at.utm_campaign].filter(Boolean).join(' / ') || '-']);
   if (saved) rows.push(['CRM', site + '/panel#' + saved.id]);
 
   if (!key) {
@@ -143,3 +161,4 @@ async function notify(d, saved, site) {
 }
 
 module.exports.spamReason = spamReason;
+module.exports.attribution = attribution;

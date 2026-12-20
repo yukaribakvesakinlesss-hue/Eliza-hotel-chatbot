@@ -63,6 +63,7 @@ async function createInquiry(data) {
     id: newId(), createdAt: now, updatedAt: now, status: 'new', source: data.source || 'website',
     contact: { name: data.name, email: data.email, whatsapp: data.whatsapp || '' },
     hotel: data.hotel, rooms: data.rooms, challenge: data.challenge, package: data.package || '', message: data.message || '', lang: data.lang || '',
+    attribution: data.attribution || null,
     notify: 'pending',
     history: [{ at: now, type: 'created', text: 'Inquiry received from the website form' }]
   };

@@ -22,6 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('axonTheme')==='light')document.documentElement.classList.add('light');}catch(e){}</script>
+<script>try{if(!sessionStorage.getItem('axonFirst')){var q=new URLSearchParams(location.search),r='';try{var u=new URL(document.referrer);if(u.host!==location.host)r=u.host}catch(e){}sessionStorage.setItem('axonFirst',JSON.stringify({p:location.pathname,r:r,s:q.get('utm_source')||'',m:q.get('utm_medium')||'',c:q.get('utm_campaign')||''}))}}catch(e){}</script>
 <link rel="stylesheet" href="/assets/site.css?v=__VER__">
 <script type="application/ld+json">{jsonld}</script>
 </head>
