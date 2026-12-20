@@ -1,5 +1,5 @@
 module.exports = {
-  content: [__dirname + '/page.html', __dirname + '/privacy.html', __dirname + '/panel.html', __dirname + '/app.js', __dirname + '/systems.js', __dirname + '/personal.js'],
+  content: [__dirname + '/page.html', __dirname + '/privacy.html', __dirname + '/panel.html', __dirname + '/app.js', __dirname + '/systems.js', __dirname + '/personal.js', __dirname + '/seo/*.html', __dirname + '/seo/*.py', __dirname + '/build.py'],
   theme: {
     extend: {
       colors: {

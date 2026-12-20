@@ -115,3 +115,27 @@ html.light .hero-glow { opacity: .5; }
   .nv-approve { @apply flex-none rounded-full border border-gold/40 px-3.5 py-1.5 text-[12.5px] font-semibold text-gold transition hover:bg-gold/10; }
   .nv-approve.done { @apply border-emerald-400/40 text-emerald-300; }
 }
+
+/* SEO guide pages (seo/template.html) */
+@layer components {
+  .prose-axon { @apply text-[16px] leading-relaxed; }
+  .prose-axon h2 { @apply mt-12 font-display text-[24px] font-semibold tracking-tight text-ink; }
+  .prose-axon h3 { @apply mt-8 font-display text-[19px] font-semibold text-ink; }
+  .prose-axon p { @apply mt-4; }
+  .prose-axon ul, .prose-axon ol { @apply mt-4 grid gap-2.5 pl-5; }
+  .prose-axon ul { @apply list-disc; }
+  .prose-axon ol { @apply list-decimal; }
+  .prose-axon li::marker { @apply text-gold; }
+  .prose-axon strong { @apply font-semibold text-ink; }
+  .prose-axon a { @apply text-gold underline decoration-gold/40 underline-offset-4 hover:text-gold-soft; }
+  .prose-axon table { @apply mt-5 block w-full overflow-x-auto text-[14px]; border-collapse: collapse; }
+  .prose-axon th, .prose-axon td { @apply border-b border-white/[0.08] px-3 py-2.5 text-left align-top; }
+  .prose-axon th { @apply font-semibold text-ink; }
+  .prose-axon td:first-child { @apply font-medium text-ink; }
+  .faq-i { @apply rounded-2xl border border-white/[0.07] bg-navy-800/70 px-5 py-4; }
+  .faq-i summary { @apply cursor-pointer list-none font-semibold text-ink; }
+  .faq-i summary::-webkit-details-marker { display: none; }
+  .faq-i summary::after { content: '+'; @apply float-right text-gold; }
+  .faq-i[open] summary::after { content: '\2212'; }
+  .faq-i p { @apply mt-3 text-[15px] leading-relaxed; }
+}

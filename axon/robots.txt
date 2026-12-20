@@ -4,4 +4,4 @@ Disallow: /api/
 Disallow: /drop
 Disallow: /panel
 
-Sitemap: https://axon-systems-three.vercel.app/sitemap.xml
+Sitemap: https://axonaisystems.com/sitemap.xml
