@@ -10,6 +10,13 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 
 ## Bölge A Pererenan
 
+### Casa Lob (kullanıcı burada kalıyor, öncelik 1)
+- Pererenan, Mengwi. İnternette kendi sitesi, Instagram'ı ve e-posta adresi bulunamadı; tek kayıt bir emlak ilanı (rumah123, daireler satılık). Büyük ihtimalle yatırımcılara satılan, kısa dönem kiraya verilen daire/villa kompleksi: yani bir işletmeci (management) birden çok sahibin dairesini yönetiyor. Bu, AXON PMS için çok uygun: oda/daire takvimi, temizlik, misafir mesajları ve sahiplere rapor.
+- Mail YOK (adres yok). Yüz yüze konuşulacak.
+- Resepsiyona sorulacaklar: 1) Kaç daire/oda var, kaç tanesini siz yönetiyorsunuz? 2) Rezervasyonları şu an nerede tutuyorsunuz (Airbnb, Booking, WhatsApp, Excel)? 3) Temizlik ve misafir mesajlarını kim takip ediyor? 4) Karar veren kim (yönetici/sahip), adı ve WhatsApp'ı?
+- Söylenecek (EN): "I'm staying here and I build hotel software for small properties. Who manages the bookings for all the units? I'd love to show them a 10-minute demo on my laptop, with your own rooms."
+- Demo: telefondan https://axon-pms-demo.vercel.app/rooms (sağ üstte dil İngilizce). İngilizce sunum PDF'i istenirse hemen hazırlanır.
+
 ### Uma Village Loft & Homestay (A)
 - Adres: Jalan Sempol No.26, Pererenan, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Uma%20Village%20Loft%20%26%20Homestay%2C%20Jalan%20Sempol%20No.26%2C%20Pererenan%2C%20Canggu%2C%20Bali
 - Oda: 10 · Rezervasyon motoru: Yok (WhatsApp + form)
