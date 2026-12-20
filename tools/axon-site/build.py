@@ -122,7 +122,7 @@ def render(p, related_pages):
         graph.append({'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})
     if p.get('offers'):
         graph.append({'@type': 'SoftwareApplication', 'name': 'AXON PMS', 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Web',
-                      'offers': [{'@type': 'Offer', 'name': n, 'price': pr, 'priceCurrency': 'USD'} for n, pr in (('AXON PMS', '79'), ('Suite', '129'))]})
+                      'offers': [{'@type': 'Offer', 'name': n, 'price': pr, 'priceCurrency': 'USD'} for n, pr in (('AXON PMS', '79'), ('Suite', '129'), ('Enterprise', '350'))]})
     wa = urllib.parse.quote(u['wa'] % p['eyebrow'])
     out = tpl
     for k in ('lang', 'og_locale', 'hub', 't_nav', 't_home_label', 't_demo_short', 't_crumbs', 't_home', 't_guide', 't_aside_h', 't_aside_p', 't_quote', 't_demo', 't_wa', 't_privacy', 't_other_lang'):

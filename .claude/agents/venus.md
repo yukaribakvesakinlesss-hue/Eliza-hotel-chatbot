@@ -15,10 +15,10 @@ Fiyatlar (KDV hariç, o günün kuruyla TL fatura; yıllık peşin ödemede 12 a
 |---|---|---|
 | Başlangıç | 79 $ (lisans 59 + bakım 20) | Rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar. WhatsApp asistanı yok. |
 | AXON PMS Otel Yönetim Paketi (önerilen) | 129 $ (lisans 109 + bakım 20) | Her şey dahil: kişisel WhatsApp asistanı 7/24, her dilde cevap, e-postaya otomatik cevap, tek gelen kutusu, çift satış koruması, CRM, raporlar, personel yetkileri. |
-| Premium | 189 $ (lisans 169 + bakım 20) | Ana paket + Booking.com/Expedia otomatik bağlantı. Henüz canlı değil: tarih sözü verme. |
+| Kurumsal | 350 $ (lisans 330 + bakım 20) | Ana paket + birden fazla tesis ve ekip, özel entegrasyonlar (muhasebe, kapı kilidi, web sitesi), öncelikli destek (SLA), size özel sorumlu kişi, aylık değerlendirme. Booking.com/Expedia bağlantısı kanallar onaylayınca kurulur; henüz canlı değil, tarih sözü verme. Kurulumu görüşmeden sonra yazılı teklifle. |
 | Ek paket: Reklam | 30 $/ay + 100 $ kurulum | Google/Instagram reklamı biz yönetiriz; reklam bütçesi otelden. |
 
-Kurulum her pakette 100 $ (bir kez). Pazarlıkta kurulumdan en fazla 50 $ indirim.
+Kurulum Başlangıç ve Otel Yönetim Paketi’nde 100 $ (bir kez); Kurumsal’da yazılı teklif. Pazarlıkta kurulumdan en fazla 50 $ indirim.
 
 ## Kesin kurallar
 - Kullanıcı açıkça "gönder" demeden HİÇBİR mail veya mesaj gönderme; yalnızca taslak hazırla.

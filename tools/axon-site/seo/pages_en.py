@@ -1,7 +1,7 @@
 """English SEO guide pages for the AXON site, served under /en/.
 
 Same shape as pages.py, plus 'lang': 'en'. 'alt' names the Turkish page with the same topic (hreflang pair).
-Rules: no em dashes, prices only as on the home page (79 $ / 129 $, setup 100 $, excl. VAT),
+Rules: no em dashes, prices only as on the home page (79 $ / 129 $ / Enterprise 350 $, setup 100 $, excl. VAT),
 Booking.com and Expedia automatic connection is not live yet, no invented customers or numbers.
 """
 
@@ -63,10 +63,10 @@ PAGES_EN = [
 <tbody>
 <tr><td>AXON PMS</td><td>79 $</td><td>Reservations, room status, housekeeping, check-in and check-out, guest bills, staff roles</td></tr>
 <tr><td>Suite</td><td>129 $</td><td>Everything in AXON PMS plus the AI guest assistant for WhatsApp, Instagram, web chat and email</td></tr>
-<tr><td>Enterprise</td><td>Written quote</td><td>Several properties, channel connections once approved, custom integrations</td></tr>
+<tr><td>Enterprise</td><td>350 $</td><td>Everything in Suite plus several properties, Booking.com and Expedia connection once the channels approve it (not live yet), custom integrations, priority support</td></tr>
 </tbody>
 </table>
-<p>Setup is a one-time 100 $ for AXON PMS and Suite. It includes configuring your rooms and prices, moving your existing future bookings, testing and team training. Prices are in US dollars and exclude VAT.</p>
+<p>Setup is a one-time 100 $ for AXON PMS and Suite; for Enterprise it is quoted in writing. It includes configuring your rooms and prices, moving your existing future bookings, testing and team training. Prices are in US dollars and exclude VAT.</p>
 ''',
         'faq': [
             ('Do I need to install anything?', 'No. AXON PMS runs in the browser on a phone, tablet or computer.'),

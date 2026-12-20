@@ -1,7 +1,7 @@
 """Turkish SEO guide pages for the AXON site.
 
 Each page is plain data; build.py renders them with seo/template.html into axon/<slug>.html.
-Rules: prices only as on the home page (AXON PMS 79 $, Suite 129 $ a month, setup 100 $ one-time, excl. VAT), no em dashes,
+Rules: prices only as on the home page (AXON PMS 79 $, Suite 129 $, Kurumsal 350 $ a month, setup 100 $ one-time, excl. VAT), no em dashes,
 KBS = guest list only (AXON PMS does not send the KBS report itself), Booking.com / Expedia automatic connection is not live yet.
 Optional keys: 'alt' (English page with the same topic, hreflang pair), 'related' (slugs shown first), 'offers' (price schema).
 Body HTML may use: h2, h3, p, ul/ol/li, table, strong, a. Classes come from template.html styles (.prose-axon).
@@ -145,7 +145,7 @@ PAGES = [
 <p>Booking.com ve Expedia ile otomatik, iki yönlü bağlantı için her kanalın iş ortağı onayı gerekir. AXON PMS'te Booking ve Expedia rezervasyonları aynı takvimde tutulur ve dolu oda ikinci kez satılamaz; ancak otomatik bağlantı <strong>henüz canlı değildir</strong>. Kanallar onaylayıp biz test ettikten sonra otelinizde açarız. O zamana kadar bu rezervasyonlar takvime elle girilir ve satılan oda kanalın kendi panelinden kapatılır. Bir programı seçerken "Booking bağlantısı var" sözünün bugün çalışan, onaylı bir bağlantı mı yoksa bir plan mı olduğunu mutlaka sorun.</p>
 
 <h2>Otel programı ne kadar tutar?</h2>
-<p>AXON PMS ayda 79 $, misafir asistanıyla birlikte Suite paketi ayda 129 $'dır; kurulum bir kez 100 $'dır ve fiyatlara KDV dahil değildir. Birden fazla tesis ya da özel entegrasyon için kısa bir görüşmeden sonra yazılı teklif hazırlıyoruz. Ayrıntılar için <a href="/otel-programi-fiyatlari">otel programı fiyatları</a> rehberine bakabilirsiniz.</p>
+<p>AXON PMS ayda 79 $, misafir asistanıyla birlikte Suite paketi ayda 129 $'dır; kurulum bir kez 100 $'dır ve fiyatlara KDV dahil değildir. Birden fazla tesis ve özel entegrasyonlar için Kurumsal paket ayda 350 $'dır. Ayrıntılar için <a href="/otel-programi-fiyatlari">otel programı fiyatları</a> rehberine bakabilirsiniz.</p>
 ''',
         'faq': [
             ('Otel programını yüklemem gerekiyor mu?', 'Hayır. AXON PMS tarayıcıdan çalışır; telefon, tablet ya da bilgisayardan açılır.'),
@@ -512,10 +512,10 @@ PAGES = [
 <tbody>
 <tr><td>AXON PMS</td><td>79 $</td><td>Rezervasyon takvimi, oda durumu, housekeeping, check-in / check-out, misafir hesabı, KBS misafir listesi, personel yetkileri</td></tr>
 <tr><td>Suite</td><td>129 $</td><td>AXON PMS'teki her şey ve misafirlere WhatsApp, Instagram, web sohbeti ve e-postadan 7/24, kendi dillerinde cevap veren asistan; sunucu ve yapay zekâ kullanımı dahil</td></tr>
-<tr><td>Kurumsal</td><td>Yazılı teklif</td><td>Birden fazla tesis, kanallar onaylayınca Booking ve Expedia bağlantısı, özel entegrasyonlar</td></tr>
+<tr><td>Kurumsal</td><td>350 $</td><td>Suite'teki her şey ve birden fazla tesis, kanallar onaylayınca Booking ve Expedia bağlantısı (henüz canlı değil), özel entegrasyonlar, öncelikli destek</td></tr>
 </tbody>
 </table>
-<p>Kurulum AXON PMS ve Suite için bir kez 100 $'dır. Kuruluma odaların ve fiyatların sisteme girilmesi, mevcut rezervasyonların aktarılması, test ve ekip eğitimi dahildir. Fiyatlar ABD doları cinsindendir ve KDV dahil değildir.</p>
+<p>Kurulum AXON PMS ve Suite için bir kez 100 $'dır; Kurumsal pakette tesis sayısına ve entegrasyonlara göre yazılı teklifle belirlenir. Kuruluma odaların ve fiyatların sisteme girilmesi, mevcut rezervasyonların aktarılması, test ve ekip eğitimi dahildir. Fiyatlar ABD doları cinsindendir ve KDV dahil değildir.</p>
 
 <h2>Bir hesap örneği</h2>
 <p>AXON PMS'in aylık ücreti 79 $, yani günde yaklaşık 2,6 $'dır. Kurulumla birlikte ilk yıl toplamı 79 x 12 + 100 = 1.048 $ eder (KDV hariç). Bu tutarı, programın her gün kazandırdığı zamanla ve önlediği tek bir çift rezervasyonun maliyetiyle karşılaştırarak değerlendirebilirsiniz.</p>
@@ -531,11 +531,11 @@ PAGES = [
 <p>Henüz bir programa ödeme yapmaya hazır değilseniz, <a href="/ucretsiz-otel-programi">ücretsiz otel programı ve Excel</a> rehberinde ücretsiz seçenekleri karşılaştırdık.</p>
 ''',
         'faq': [
-            ('AXON PMS ne kadar?', 'Ayda 79 $. Misafir asistanıyla birlikte Suite paketi ayda 129 $. Kurulum bir kez 100 $. Fiyatlara KDV dahil değildir.'),
+            ('AXON PMS ne kadar?', 'Ayda 79 $. Misafir asistanıyla birlikte Suite paketi ayda 129 $. Kurulum bir kez 100 $. Birden fazla tesis için Kurumsal paket ayda 350 $. Fiyatlara KDV dahil değildir.'),
             ('Kurulum ücretine neler dahil?', 'Odaların ve fiyatların sisteme girilmesi, mevcut gelecek rezervasyonların aktarılması, test ve ekip eğitimi.'),
-            ('Oda sayısına göre fiyat değişiyor mu?', 'AXON PMS ve Suite paketleri tek bir küçük tesis için sabit aylık ücretlidir. Birden fazla tesis için kısa bir görüşmeden sonra yazılı teklif hazırlıyoruz.'),
+            ('Oda sayısına göre fiyat değişiyor mu?', 'Hayır, paketlerin aylık ücreti sabittir. AXON PMS ve Suite tek bir küçük tesis içindir; birden fazla tesis için Kurumsal paket ayda 350 $.'),
             ('Fiyatlar neden dolar cinsinden?', 'AXON PMS\'i farklı ülkelerdeki tesislere aynı fiyatla sunuyoruz. Fiyatlar ABD doları cinsindendir ve KDV dahil değildir.'),
-            ('Booking ve Expedia bağlantısı fiyata dahil mi?', 'Otomatik bağlantı henüz canlı değil. Kanallar onaylayıp test ettikten sonra Kurumsal teklifte yer alır.'),
+            ('Booking ve Expedia bağlantısı fiyata dahil mi?', 'Kurumsal pakette yer alır, ancak otomatik bağlantı henüz canlı değil. Kanallar onaylayıp biz test ettikten sonra açılır.'),
         ],
     },
 ]
