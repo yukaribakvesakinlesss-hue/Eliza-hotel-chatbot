@@ -1,6 +1,10 @@
 # Veritabanı yedekleme ve geri yükleme
 
-## Mevcut durum (9 Kasım 2026'da kontrol edildi)
+## Güncel durum (20 Aralık 2026)
+
+Supabase organizasyonu "HOTEL AI ASSISTANT" artık **Pro** planda (kullanıcının panel ekran görüntüsüyle doğrulandı). Pro planda günlük otomatik yedek alınır ve 7 gün saklanır. `axon-pms` projesi eu-central-1 (Frankfurt) bölgesinde. PMS sunucu fonksiyonları da `fra1` (Frankfurt) bölgesinde çalışıyor (`pms/vercel.json`). Ek güvenlik için B yoluyla haftalık kendi yedeğimizi almak önerisi geçerli.
+
+## Eski durum (9 Kasım 2026'da kontrol edildi)
 
 Supabase organizasyonu "HOTEL AI ASSISTANT" **Free** planda. Supabase Free planda otomatik yedek almaz.
 Kaynak: https://supabase.com/docs/guides/platform/backups. Bugün canlı veritabanında **hiçbir yedek yok**.
