@@ -87,8 +87,8 @@ Oda sayısına göre kademe yok; tek fiyat listesi, üç paket (sunumda tek sayf
 
 | Paket | İçerik | Kurulum (bir kez) | Lisans | Bakım ve destek | Aylık toplam |
 |---|---|---|---|---|---|
-| Başlangıç | PMS: rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar (asistan yok) | 100 $ | 49 $ | 20 $ | **69 $** |
-| **AXON PMS Otel Yönetim Paketi** (önerilen) | PMS'in tamamı + kişisel WhatsApp asistanı (7/24, misafirin dilinde) + e-posta otomatik cevap + tek gelen kutusu + CRM | 100 $ | 99 $ | 20 $ | **119 $** |
+| Başlangıç | PMS: rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar (asistan yok) | 100 $ | 59 $ | 20 $ | **79 $** |
+| **AXON PMS Otel Yönetim Paketi** (önerilen) | PMS'in tamamı + kişisel WhatsApp asistanı (7/24, misafirin dilinde) + e-posta otomatik cevap + tek gelen kutusu + CRM | 100 $ | 109 $ | 20 $ | **129 $** |
 | Premium | Otel Yönetim Paketi + Booking.com/Expedia otomatik kanal (Channex) | 100 $ | 169 $ | 20 $ | **189 $** |
 
 **Ek paket · Reklam (her pakete eklenebilir):** 30 $/ay yönetim + 100 $ kurulum; reklam bütçesi (Google/Meta) otelden.

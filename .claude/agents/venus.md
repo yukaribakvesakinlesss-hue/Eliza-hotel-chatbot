@@ -13,8 +13,8 @@ Hedef: Türkiye'deki küçük oteller ve pansiyonlar (yaklaşık 40 odadan az, z
 Fiyatlar (KDV hariç, o günün kuruyla TL fatura; yıllık peşin ödemede 12 ay yerine 10 ay):
 | Paket | Aylık | İçerik |
 |---|---|---|
-| Başlangıç | 69 $ (lisans 49 + bakım 20) | Rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar. WhatsApp asistanı yok. |
-| AXON PMS Otel Yönetim Paketi (önerilen) | 119 $ (lisans 99 + bakım 20) | Her şey dahil: kişisel WhatsApp asistanı 7/24, her dilde cevap, e-postaya otomatik cevap, tek gelen kutusu, çift satış koruması, CRM, raporlar, personel yetkileri. |
+| Başlangıç | 79 $ (lisans 59 + bakım 20) | Rezervasyon, oda panosu, check-in/out, housekeeping, misafir hesabı, raporlar. WhatsApp asistanı yok. |
+| AXON PMS Otel Yönetim Paketi (önerilen) | 129 $ (lisans 109 + bakım 20) | Her şey dahil: kişisel WhatsApp asistanı 7/24, her dilde cevap, e-postaya otomatik cevap, tek gelen kutusu, çift satış koruması, CRM, raporlar, personel yetkileri. |
 | Premium | 189 $ (lisans 169 + bakım 20) | Ana paket + Booking.com/Expedia otomatik bağlantı. Henüz canlı değil: tarih sözü verme. |
 | Ek paket: Reklam | 30 $/ay + 100 $ kurulum | Google/Instagram reklamı biz yönetiriz; reklam bütçesi otelden. |
 
