@@ -121,7 +121,7 @@
   var PKG = {
     start: [['Website AI assistant', 'Web sitesi yapay zekâ asistanı'], ['Basic FAQ automation', 'Temel SSS otomasyonu'], ['Guest inquiry collection', 'Misafir talebi toplama'], ['24/7 monitoring and outage alerts', '7/24 çalışma takibi ve kesinti bildirimi'], ['Bug fixes and repairs', 'Hata müdahalesi ve onarım'], ['Model and API updates applied', 'Model ve API güncellemelerinin uygulanması'], ['Monthly performance report', 'Aylık performans raporu'], ['Email support, reply within 2 business days', 'E-posta destek, iki iş günü içinde dönüş']],
     pro: [['Everything in Start', 'Start paketindeki her şey'], ['WhatsApp integration', 'WhatsApp entegrasyonu'], ['Multilingual communication', 'Çok dilli iletişim'], ['CRM integration and reservation inquiry workflows', 'CRM entegrasyonu ve rezervasyon talep akışları'], ['Server, API and AI usage included', 'Sunucu, API ve yapay zekâ kullanım bedeli dahil'], ['New scenarios and improvements every month', 'Her ay yeni senaryo ve iyileştirme'], ['Weekly performance report', 'Haftalık performans raporu'], ['WhatsApp support line, same-day reply', 'WhatsApp destek hattı, aynı gün dönüş']],
-    suite: [['Everything in Pro', 'Pro paketindeki her şey'], ['AXON Hotel PMS: room status, reservations, tape chart', 'AXON Otel PMS: oda durumu, rezervasyonlar, doluluk tablosu'], ['Overbooking protection built into the database', 'Veritabanı düzeyinde çakışma (overbooking) koruması'], ['Housekeeping on the phone, with inspection', 'Telefondan housekeeping ve kat şefi onayı'], ['Folio, night audit, ADR, RevPAR and occupancy reports', 'Folyo, gece denetimi, ADR, RevPAR ve doluluk raporları'], ['Guest CRM with KVKK tools', 'KVKK araçlarıyla misafir CRM'], ['AI inbox: WhatsApp, Instagram and web chat with verified prices', 'AI inbox: WhatsApp, Instagram ve web sohbet, doğrulanmış fiyatlarla'], ['Booking.com and Expedia sync (through a certified channel connection)', 'Booking.com ve Expedia senkronizasyonu (sertifikalı kanal bağlantısıyla)'], ['Audit log, roles and daily backups', 'Denetim kaydı, rol bazlı yetkiler ve günlük yedek'], ['Staff training and go-live support', 'Ekip eğitimi ve geçiş desteği']],
+    suite: [['Everything in Pro', 'Pro paketindeki her şey'], ['AXON Hotel PMS: room status, reservations, tape chart', 'AXON Otel PMS: oda durumu, rezervasyonlar, doluluk tablosu'], ['Overbooking protection built into the database', 'Veritabanı düzeyinde çakışma (overbooking) koruması'], ['Housekeeping on the phone, with inspection', 'Telefondan housekeeping ve kat şefi onayı'], ['Folio, night audit, ADR, RevPAR and occupancy reports', 'Folyo, gece denetimi, ADR, RevPAR ve doluluk raporları'], ['Guest CRM with KVKK tools', 'KVKK araçlarıyla misafir CRM'], ['AI inbox: WhatsApp, Instagram and web chat with verified prices', 'AI inbox: WhatsApp, Instagram ve web sohbet, doğrulanmış fiyatlarla'], ['Booking.com and Expedia connection once the channels approve it (not live yet)', 'Booking.com ve Expedia bağlantısı, kanallar onaylayınca (henüz canlı değil)'], ['Audit log, roles and daily backups', 'Denetim kaydı, rol bazlı yetkiler ve günlük yedek'], ['Staff training and go-live support', 'Ekip eğitimi ve geçiş desteği']],
     pms: [['Reservations and tape chart: one calendar, a room can\'t be sold twice', 'Rezervasyon ve doluluk tablosu: tek takvim, aynı oda iki kez satılamaz'], ['Check-in / check-out and guest bills', 'Check-in / check-out ve misafir hesabı'], ['Room status and housekeeping on the phone', 'Oda durumu ve telefondan housekeeping'], ['Guest CRM with KVKK tools', 'KVKK araçlarıyla misafir CRM'], ['KBS guest list, ready to print', 'KBS misafir listesi, yazdırmaya hazır'], ['Occupancy, ADR and revenue reports', 'Doluluk, ADR ve gelir raporları'], ['Staff roles and an audit log', 'Personel yetkileri ve işlem kaydı'], ['Setup, data transfer and team training included', 'Kurulum, veri aktarımı ve ekip eğitimi dahil']],
     ent: [['Everything in Pro', 'Pro paketindeki her şey'], ['Multiple properties and teams', 'Birden fazla tesis ve ekip'], ['Custom integrations and workflows', 'Özel entegrasyonlar ve iş akışları'], ['Your own development roadmap', 'Size özel geliştirme takvimi'], ['Defined response-time commitment (SLA)', 'Tanımlı yanıt süresi taahhüdü (SLA)'], ['Dedicated project manager', 'Adanmış proje yöneticisi'], ['Monthly review meeting', 'Aylık değerlendirme toplantısı']]
   };
@@ -201,45 +201,63 @@
   }
   listeners.push(renderFaq);
 
-  /* ================= 01 Hero illustration ================= */
-  var HERO = [
-    ['g', 'Hello, do you have a double room available for December 15–18?', 'Merhaba, 15–18 Aralık için çift kişilik odanız var mı?'],
-    ['a', 'Welcome! I\'d be happy to help. How many guests will be staying?', 'Hoş geldiniz! Memnuniyetle yardımcı olurum. Kaç kişi konaklayacaksınız?'],
-    ['g', 'Two adults.', 'İki yetişkin.'],
-    ['a', 'Wonderful. Your inquiry for Dec 15–18, 2 adults is ready. Our team will confirm the rate.', 'Harika. 15–18 Aralık, 2 yetişkin için talebiniz hazır. Ekibimiz fiyatı onaylayacak.']
+  /* ================= 01 Hero illustration: PMS calendar + room status ================= */
+  // Illustrative sample data (same sample hotel as the live demo). Not live data.
+  var HDAYS = [['Mon', 'Pzt'], ['Tue', 'Sal'], ['Wed', 'Çar'], ['Thu', 'Per'], ['Fri', 'Cum'], ['Sat', 'Cmt'], ['Sun', 'Paz']];
+  var HROOMS = [
+    ['101', 'clean', [[0, 3, 'Müller'], [3, 4, 'Rossi']]],
+    ['102', 'dirty', [[1, 4, 'Tanaka']]],
+    ['103', 'clean', [[0, 2, 'Kaya']]],
+    ['104', 'clean', [[2, 5, 'Nguyen']]],
+    ['201', 'progress', [[0, 4, 'Dubois']]],
+    ['202', 'clean', [[4, 3, 'Silva']]]
   ];
+  var HSTATUS = {
+    clean: ['Clean', 'Temiz', 'text-emerald-300', 'bg-emerald-400'],
+    dirty: ['Dirty', 'Kirli', 'text-amber-200', 'bg-amber-400'],
+    progress: ['Cleaning', 'Temizlik', 'text-sky-300', 'bg-sky-400']
+  };
   var heroTimer = [];
-  function bubble(who, text, anim) {
-    var g = who === 'g';
-    return '<div class="flex ' + (g ? 'justify-end' : 'justify-start') + (anim ? ' bubble-in' : '') + '"><p class="max-w-[85%] rounded-2xl px-4 py-2.5 ' + (g ? 'rounded-br-md bg-silver/90 text-navy-950' : 'rounded-bl-md border border-white/[0.07] bg-navy-800 text-ink') + '">' + esc(text) + '</p></div>';
+  function heroBar(b, isNew) {
+    var left = (b[0] / 7 * 100).toFixed(3), w = (b[1] / 7 * 100).toFixed(3);
+    return '<span class="absolute top-[3px] bottom-[3px] flex items-center overflow-hidden whitespace-nowrap rounded-md border px-1.5 text-[10.5px] font-medium text-ink ' +
+      (isNew ? 'border-gold/70 bg-gold/25 bubble-in' : 'border-sky-300/35 bg-sky-400/15') + '" style="left:calc(' + left + '% + 2px);width:calc(' + w + '% - 4px)">' + esc(b[2]) + '</span>';
   }
-  function heroState(step) {
-    $('#hsLang').textContent = step >= 1 ? L('English · auto', 'Türkçe · otomatik') : '–';
-    $('#hsReq').textContent = step >= 3 ? L('Dec 15–18 · 2 ad.', '15–18 Ara · 2 yet.') : step >= 1 ? L('Dec 15–18', '15–18 Ara') : '–';
-    $('#hsLead').textContent = step >= 4 ? L('Captured', 'Alındı') : step >= 1 ? L('Qualifying', 'Toplanıyor') : '–';
-    $('#hsLead').className = 'mt-0.5 font-semibold ' + (step >= 4 ? 'text-gold' : 'text-ink');
-    var t = $('#hsToast'); t.classList.toggle('opacity-0', step < 4); t.classList.toggle('translate-y-2', step < 4);
+  function heroRender(step) {
+    var rows = HROOMS.map(function (r) {
+      var st = HSTATUS[r[0] === '102' && step >= 2 ? 'clean' : r[1]];
+      var bars = r[2].map(function (b) { return heroBar(b); }).join('');
+      if (r[0] === '103' && step >= 1) bars += heroBar([3, 3, L('Lopez · new', 'Lopez · yeni')], step === 1);
+      return '<div class="grid grid-cols-[86px_1fr] items-center border-t border-white/[0.05]">' +
+        '<div class="flex items-center gap-1.5 py-1.5 text-[11px]"><span class="font-semibold text-ink">' + r[0] + '</span><span class="inline-block h-1.5 w-1.5 flex-none rounded-full ' + st[3] + '"></span><span class="' + st[2] + '">' + esc(L(st[0], st[1])) + '</span></div>' +
+        '<div class="relative h-[26px]">' + bars + '</div></div>';
+    }).join('');
+    var head = '<div class="grid grid-cols-[86px_1fr] pb-1 text-[10.5px] text-mist/80"><span>' + esc(L('Room', 'Oda')) + '</span><div class="grid grid-cols-7 text-center">' +
+      HDAYS.map(function (d, i) { return '<span class="' + (i === 0 ? 'font-semibold text-gold' : '') + '">' + esc(L(d[0], d[1])) + '</span>'; }).join('') + '</div></div>';
+    $('#heroPms').innerHTML = head + rows;
+    var ready = step >= 2 ? 6 : 5, dirty = step >= 2 ? 5 : 6;
+    var stats = [[ready, 'Ready', 'Satışa hazır', 'text-emerald-300'], [16, 'Occupied', 'Dolu', 'text-sky-300'], [dirty, 'To clean', 'Temizlenecek', 'text-amber-200'], [1, 'Out of order', 'Arızalı', 'text-rose-300']];
+    $('#heroStats').innerHTML = stats.map(function (x) {
+      return '<div class="rounded-lg border border-white/[0.07] bg-navy-800/70 px-2 py-1.5"><p class="font-display text-[15px] font-semibold leading-none ' + x[3] + '">' + x[0] + '</p><p class="mt-1 text-[10px] leading-tight text-mist/80 sm:text-[11px]">' + esc(L(x[1], x[2])) + '</p></div>';
+    }).join('');
+    $('#hsOcc').textContent = '67%';
+    $('#hsArr').textContent = step >= 1 ? '5' : '4';
+    $('#hsDep').textContent = '3';
+    var msg = step === 1 ? L('Room 103 booked · Thu–Sat', 'Oda 103 rezerve · Per–Cmt') : step >= 2 ? L('Room 102 cleaned · ready to sell', 'Oda 102 temizlendi · satışa hazır') : '';
+    $('#hsToastText').textContent = msg;
+    var t = $('#hsToast'); t.classList.toggle('opacity-0', !msg); t.classList.toggle('translate-y-2', !msg);
   }
-  var heroVisible = true;
+  var heroVisible = true, heroPending = false;
   function runHero() {
     heroTimer.forEach(clearTimeout); heroTimer = [];
-    var box = $('#heroChat');
-    if (reduce) { box.innerHTML = HERO.map(function (m) { return bubble(m[0], L(m[1], m[2])); }).join(''); heroState(4); return; }
-    box.innerHTML = ''; heroState(0);
-    var t = 500;
-    HERO.forEach(function (m, i) {
-      if (m[0] === 'a') {
-        heroTimer.push(setTimeout(function () { box.insertAdjacentHTML('beforeend', '<div class="typing flex gap-1 px-1 py-2" id="hTyping"><i></i><i></i><i></i></div>'); }, t));
-        t += 1100;
-      }
-      heroTimer.push(setTimeout(function () { var ty = $('#hTyping'); if (ty) ty.remove(); box.insertAdjacentHTML('beforeend', bubble(m[0], L(m[1], m[2]), true)); heroState(i + 1); }, t));
-      t += m[0] === 'g' ? 900 : 1500;
-    });
+    if (reduce) { heroRender(2); return; }
+    heroRender(0);
+    heroTimer.push(setTimeout(function () { heroRender(1); }, 1400));
+    heroTimer.push(setTimeout(function () { heroRender(2); }, 4600));
     // replay only while the hero is on screen
-    heroTimer.push(setTimeout(function () { if (heroVisible) runHero(); else heroPending = true; }, t + 7000));
+    heroTimer.push(setTimeout(function () { if (heroVisible) runHero(); else heroPending = true; }, 11000));
   }
-  var heroPending = false;
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { heroVisible = es[0].isIntersecting; if (heroVisible && heroPending) { heroPending = false; runHero(); } }).observe($('#heroChat'));
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { heroVisible = es[0].isIntersecting; if (heroVisible && heroPending) { heroPending = false; runHero(); } }).observe($('#heroPms'));
   listeners.push(runHero);
 
   /* ================= 05 Live demo: assistant ================= */
@@ -593,7 +611,7 @@
     rooms: ['AXON PMS room status screen with occupancy, cleaning and maintenance per room', 'AXON PMS oda durumu ekranı: her odanın doluluk, temizlik ve arıza durumu'],
     reservations: ['AXON PMS reservations tape chart', 'AXON PMS rezervasyon doluluk tablosu'],
     inbox: ['AXON PMS AI inbox answering a guest with verified availability and prices', 'AXON PMS AI inbox: misafire doğrulanmış müsaitlik ve fiyatla yanıt'],
-    channels: ['AXON PMS channel manager for Booking.com and Expedia', 'AXON PMS Booking.com ve Expedia kanal yöneticisi'],
+    channels: ['AXON PMS channels screen for Booking.com and Expedia (simulated in the demo)', 'AXON PMS Booking.com ve Expedia kanal ekranı (demoda simülasyon)'],
     reports: ['AXON PMS reports with ADR, RevPAR and occupancy', 'AXON PMS raporları: ADR, RevPAR ve doluluk']
   };
   var tabs = Array.prototype.slice.call(document.querySelectorAll('[data-pms-tab]'));

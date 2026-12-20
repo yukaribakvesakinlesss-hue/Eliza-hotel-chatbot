@@ -82,6 +82,7 @@ html.light .text-rose-300 { color: #E11D48; }
 html.light .text-emerald-300, html.light .text-emerald-200 { color: #047857; }
 html.light .text-emerald-400 { color: #059669; }
 html.light .text-amber-200 { color: #B45309; } html.light .border-amber-300\/30 { border-color: rgba(180,83,9,.35); }
+html.light .text-sky-300 { color: #0369A1; } html.light .border-sky-300\/35 { border-color: rgba(3,105,161,.35); }
 html.light .text-sky-200 { color: #0369A1; } html.light .border-sky-300\/30 { border-color: rgba(3,105,161,.3); }
 html.light .text-violet-200 { color: #6D28D9; } html.light .border-violet-300\/30 { border-color: rgba(109,40,217,.3); }
 html.light .sys-tab { color: #475569; }

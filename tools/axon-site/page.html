@@ -87,7 +87,7 @@
       </ul>
     </div>
 
-    <!-- 3D synapse stage + floating assistant card -->
+    <!-- 3D synapse stage + floating PMS panel card -->
     <div class="relative -mx-5 sm:mx-0">
       <div id="stage" class="relative h-[330px] sm:h-[440px] lg:-mr-28 lg:h-[680px] xl:-mr-40" aria-hidden="true">
         <svg id="stageStill" class="absolute inset-0 h-full w-full transition-opacity duration-700" viewBox="0 0 1200 700" fill="none">
@@ -99,23 +99,24 @@
         <canvas id="axon3d" class="absolute inset-0 h-full w-full opacity-0 transition-opacity duration-700 [mask-image:radial-gradient(ellipse_at_center,#000_52%,transparent_76%)]"></canvas>
       </div>
 
-      <div class="relative z-10 mx-5 -mt-14 sm:mx-auto sm:max-w-[420px] lg:absolute lg:bottom-2 lg:-left-4 lg:mx-0 lg:mt-0 lg:w-[350px]" aria-label="Illustration of the AXON hotel assistant interface" data-tr-aria="AXON otel asistanı arayüz görseli" role="img">
+      <div class="relative z-10 mx-5 -mt-14 sm:mx-auto sm:max-w-[480px] lg:absolute lg:bottom-2 lg:-left-6 lg:mx-0 lg:mt-0 lg:w-[460px]" aria-label="Illustration of the AXON PMS reservation calendar and room status panel" data-tr-aria="AXON PMS rezervasyon takvimi ve oda durumu paneli görseli" role="img">
         <div class="card overflow-hidden border-white/10 bg-navy-900/85 shadow-[0_40px_120px_-30px_rgba(0,0,0,0.9)] backdrop-blur-md">
           <div class="flex items-center gap-3 border-b border-white/[0.07] px-4 py-3">
             <span class="grid h-8 w-8 place-items-center rounded-full bg-navy-700 ring-1 ring-gold/50"><svg class="h-4 w-4" viewBox="0 0 32 32" aria-hidden="true"><path d="M15.4 16H26" stroke="#C3C9D2" stroke-width="2.6" stroke-dasharray="3 1.4"/><circle cx="12.5" cy="16" r="3.4" fill="#C3C9D2"/><path d="M26 16l3-2.6M26 16l3 2.6" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/></svg></span>
-            <div class="min-w-0 flex-1"><p class="text-[13.5px] font-semibold text-ink" data-tr="Misafir Asistanı">Guest Assistant</p><p class="text-[11.5px] text-mist"><span class="mr-1 inline-block h-1.5 w-1.5 rounded-full bg-emerald-400 align-middle"></span><span data-tr="Çevrim içi · gece 02:14">Online · 02:14 at night</span></p></div>
+            <div class="min-w-0 flex-1"><p class="text-[13.5px] font-semibold text-ink">AXON PMS · Aurelia Boutique</p><p class="text-[11.5px] text-mist"><span class="mr-1 inline-block h-1.5 w-1.5 rounded-full bg-emerald-400 align-middle"></span><span data-tr="Rezervasyon takvimi · bu hafta">Reservation calendar · this week</span></p></div>
             <span class="tag border-gold/40 text-gold" data-tr="Örnek">Illustrative</span>
           </div>
-          <div class="grid min-h-[196px] content-start gap-2.5 px-4 py-4 text-[13px] leading-relaxed" id="heroChat"></div>
-          <div class="grid grid-cols-[1fr_1.35fr_1fr] gap-px border-t border-white/[0.07] bg-white/[0.05] text-[11px]">
-            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Dil">Language</p><p class="mt-0.5 font-semibold text-ink" id="hsLang">–</p></div>
-            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Talep">Request</p><p class="mt-0.5 font-semibold text-ink" id="hsReq">–</p></div>
-            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Durum">Lead</p><p class="mt-0.5 font-semibold text-ink" id="hsLead">–</p></div>
+          <div class="grid grid-cols-4 gap-1.5 px-4 pt-3 text-[11px]" id="heroStats"></div>
+          <div class="px-4 pb-3 pt-3" id="heroPms"></div>
+          <div class="grid grid-cols-3 gap-px border-t border-white/[0.07] bg-white/[0.05] text-[11px]">
+            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Bugün doluluk">Occupancy today</p><p class="mt-0.5 font-semibold text-ink" id="hsOcc">–</p></div>
+            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Girişler">Arrivals</p><p class="mt-0.5 font-semibold text-ink" id="hsArr">–</p></div>
+            <div class="bg-navy-900 px-3 py-2.5"><p class="text-mist/80" data-tr="Çıkışlar">Departures</p><p class="mt-0.5 font-semibold text-ink" id="hsDep">–</p></div>
           </div>
         </div>
         <div id="hsToast" class="absolute -top-4 right-3 flex translate-y-2 items-center gap-2 rounded-xl border border-gold/40 bg-navy-800 px-3 py-2 text-[12px] font-medium text-ink opacity-0 shadow-xl transition duration-500">
           <svg class="h-4 w-4 text-gold" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-8 8a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L8 12.6l7.3-7.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/></svg>
-          <span data-tr="Talep resepsiyona iletildi">Inquiry sent to front desk</span>
+          <span id="hsToastText">–</span>
         </div>
       </div>
     </div>
@@ -623,7 +624,7 @@
           <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true"></span><div><p class="text-[15px] font-semibold text-ink" data-tr="Folyo, gece denetimi ve raporlar">Folio, night audit &amp; reports</p><p class="mt-1 text-[14px] leading-relaxed" data-tr="Konaklama, vergi, ekstra ve ödemeler; dönem bazında ADR, RevPAR, doluluk ve OTA komisyonu.">Room charges, taxes, extras and payments; ADR, RevPAR, occupancy and OTA commission per period.</p></div></li>
           <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true"></span><div><p class="text-[15px] font-semibold text-ink" data-tr="KVKK araçlarıyla misafir CRM">Guest CRM with KVKK tools</p><p class="mt-1 text-[14px] leading-relaxed" data-tr="Konaklama geçmişi, harcama, VIP, tercihler; erişim kaydı, veri dökümü ve anonimleştirme.">Stay history, spend, VIP, preferences; access log, data export and anonymisation.</p></div></li>
           <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true"></span><div><p class="text-[15px] font-semibold text-ink" data-tr="Doğrulanmış fiyatlı AI inbox">AI inbox with verified prices</p><p class="mt-1 text-[14px] leading-relaxed" data-tr="WhatsApp, Instagram ve web sohbet tek panelde. Müsaitlik ve fiyat odalarınızdan gelir, asla tahmin edilmez.">WhatsApp, Instagram and web chat in one panel. Availability and prices come from your rooms, never guessed.</p></div></li>
-          <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true"></span><div><p class="text-[15px] font-semibold text-ink" data-tr="Kanal yöneticisi ve denetim kaydı">Channel manager &amp; audit log</p><p class="mt-1 text-[14px] leading-relaxed" data-tr="Booking.com ve Expedia için kanal yöneticisi ve aşırı rezervasyon alarmı. Canlı bağlantı, kanalın iş ortağı erişimiyle kurulur. Her değişiklik silinemez biçimde kaydedilir.">Channel manager for Booking.com and Expedia with overbooking alarms. The live connection is set up with the channel's partner access. Every change is logged and cannot be deleted.</p></div></li>
+          <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true"></span><div><p class="text-[15px] font-semibold text-ink" data-tr="Kanal rezervasyonları ve denetim kaydı">Channel bookings &amp; audit log</p><p class="mt-1 text-[14px] leading-relaxed" data-tr="Booking.com ve Expedia rezervasyonları aynı takvimde; dolu odaya ikinci rezervasyon girilemez. Otomatik Booking.com ve Expedia bağlantısı henüz canlı değil: kanalların iş ortağı onayı gerekir; onay gelip test edilince otelinize kurulur. O zamana kadar bu rezervasyonlar aynı takvime elle girilir. Her değişiklik silinemez biçimde kaydedilir.">Booking.com and Expedia bookings in the same calendar; a taken room can't be booked twice. The automatic Booking.com and Expedia connection is not live yet: it needs each channel's partner approval, and we switch it on for your hotel only once it is approved and tested. Until then, those bookings go into the same calendar by hand. Every change is logged and cannot be deleted.</p></div></li>
         </ul>
         <div class="card border-gold/20 bg-gradient-to-b from-navy-800 to-navy-900 p-6">
           <p class="font-display text-[17px] font-semibold text-ink" data-tr="Kendiniz deneyin">Try It Yourself</p>
