@@ -371,6 +371,10 @@
     if (/^(hi|hello|hey|merhaba|selam|hallo|guten tag|hola|bonjour|bonsoir)\b/.test(s.trim())) return say('greet');
     return say('fallback');
   }
+  function bubble(who, text, anim) {
+    var g = who === 'g';
+    return '<div class="flex ' + (g ? 'justify-end' : 'justify-start') + (anim ? ' bubble-in' : '') + '"><p class="max-w-[85%] rounded-2xl px-4 py-2.5 ' + (g ? 'rounded-br-md bg-silver/90 text-navy-950' : 'rounded-bl-md border border-white/[0.07] bg-navy-800 text-ink') + '">' + esc(text) + '</p></div>';
+  }
   function addMsg(who, text) {
     var log = $('#chatLog');
     log.insertAdjacentHTML('beforeend', bubble(who === 'user' ? 'g' : 'a', text, true));
