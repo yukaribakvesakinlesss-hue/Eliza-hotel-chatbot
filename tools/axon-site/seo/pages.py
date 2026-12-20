@@ -47,7 +47,7 @@ PAGES = [
 </table>
 
 <h2>AXON PMS ile bir pansiyonda bir gün</h2>
-<p>Sabah telefonu açtığınızda günün gelen ve ayrılan misafirlerini görürsünüz. Booking'den gece gelen rezervasyon takvimde yerini almıştır. Temizlik ekibi boşalan odayı "hazır" olarak işaretler; siz yeni gelen misafiri o odaya yerleştirirsiniz. Akşam KBS için gereken misafir listesi hazırdır. Misafir çıkarken hesabı zaten oluşmuştur.</p>
+<p>Sabah telefonu açtığınızda günün gelen ve ayrılan misafirlerini görürsünüz. Telefonla, WhatsApp'tan ve Booking'den gelen rezervasyonlar aynı takvimdedir. Temizlik ekibi boşalan odayı "hazır" olarak işaretler; siz yeni gelen misafiri o odaya yerleştirirsiniz. Akşam KBS için gereken misafir listesi hazırdır. Misafir çıkarken hesabı zaten oluşmuştur.</p>
 ''',
         'faq': [
             ('Pansiyon programı için bilgisayar gerekir mi?', 'Hayır. AXON PMS tarayıcıdan çalışır; telefon, tablet ya da bilgisayardan açabilirsiniz. Bir şey yüklemeniz gerekmez.'),
@@ -132,10 +132,10 @@ PAGES = [
 <p>WhatsApp küçük oteller için en hızlı satış kanalıdır, ama sohbetler arasında kaybolan talepler de en çok burada olur. Talep geldiğinde tarih, kişi sayısı, oda tipi ve iletişim bilgisi alınıp hemen takvime işlenmelidir. AXON'un misafir asistanı WhatsApp ve e-postaya misafirin dilinde cevap verir ve bu bilgileri toplar; ekibinize fiyat vermeye ve onaylamaya hazır bir talep ulaşır.</p>
 
 <h2>AXON PMS ile tek takvim</h2>
-<p>AXON PMS'te telefon, WhatsApp, e-posta ve Booking rezervasyonları aynı takvimde görünür. Bir oda satıldığında o tarihler doludur; aynı oda ikinci kez satılamaz. Takvimi telefondan da açabilirsiniz.</p>
+<p>AXON PMS'te telefon, WhatsApp, e-posta ve Booking rezervasyonları aynı takvimde tutulur. Bir oda satıldığında o tarihler doludur; aynı oda ikinci kez satılamaz. Takvimi telefondan da açabilirsiniz.</p>
 ''',
         'faq': [
-            ('Booking rezervasyonları takvime nasıl geliyor?', 'Kurulum sırasında Booking hesabınızı AXON PMS ile birlikte bağlarız; gelen rezervasyonlar takvimde görünür. Kurulum adımlarını demo görüşmesinde sizin hesabınıza göre anlatıyoruz.'),
+            ('Booking rezervasyonları takvime nasıl geliyor?', 'Booking\'den gelen rezervasyonu aynı takvime kaydedersiniz; o oda o tarihlerde artık dolu görünür ve ikinci kez satılamaz. Booking ile otomatik bağlantı için Booking\'in iş ortağı erişimi gerekir; demo görüşmesinde sizin durumunuza göre konuşuruz.'),
             ('Telefonla gelen rezervasyonu kim giriyor?', 'Telefonu açan kişi rezervasyonu birkaç alanla takvime girer: tarih, oda, misafir adı ve telefon.'),
             ('Excel dosyamdaki rezervasyonlar ne olacak?', 'Kurulum sırasında gelecek tarihli rezervasyonlarınızı sisteme birlikte aktarırız.'),
         ],
@@ -169,11 +169,11 @@ PAGES = [
 <p>Önce sonradan gelen rezervasyonu tespit edin ve misafiri hemen arayın. Size yakın, aynı seviyede bir tesiste konaklama ayarlamak ve farkı karşılamak çoğu zaman en az zararlı yoldur. Misafire durumu dürüstçe anlatmak, kötü yorum riskini azaltır.</p>
 
 <h2>Otel programı nasıl korur?</h2>
-<p>AXON PMS'te bir oda belirli tarihler için satıldığında o tarihler doludur ve aynı odaya ikinci rezervasyon girilemez. Telefon, WhatsApp, e-posta ve Booking rezervasyonları aynı takvimde göründüğü için doluluğu tek ekrandan kontrol edersiniz.</p>
+<p>AXON PMS'te bir oda belirli tarihler için satıldığında o tarihler doludur ve aynı odaya ikinci rezervasyon girilemez; bu kural doğrudan veritabanında uygulanır. Telefon, WhatsApp, e-posta ve Booking rezervasyonları aynı takvimde tutulduğu için doluluğu tek ekrandan kontrol edersiniz.</p>
 ''',
         'faq': [
             ('Overbooking ile çift rezervasyon aynı şey mi?', 'Günlük kullanımda aynı anlamda kullanılır: kapasiteden fazla oda satmak. Küçük otellerde bu genellikle aynı odanın iki kez satılması şeklinde olur.'),
-            ('Booking müsaitliğini elle kapatmam gerekiyor mu?', 'Elle takip ediyorsanız evet, her satıştan sonra kapatmanız gerekir. AXON PMS kurulumunda Booking bağlantısını sizin hesabınıza göre birlikte yapıyoruz.'),
+            ('Booking müsaitliğini elle kapatmam gerekiyor mu?', 'Booking ile otomatik bağlantı yoksa evet: başka kanaldan satılan odayı Booking\'de de kapatmanız gerekir. AXON PMS, takvimde dolu olan odaya ikinci rezervasyon girilmesine izin vermez. Booking ile otomatik bağlantı için Booking\'in iş ortağı erişimi gerekir; demo görüşmesinde sizin durumunuza göre konuşuruz.'),
             ('Birden fazla çalışan rezervasyon alıyorsa ne olur?', 'Herkes aynı takvimi kullandığında, bir çalışanın sattığı oda diğerinin ekranında da dolu görünür.'),
         ],
     },
@@ -201,18 +201,18 @@ PAGES = [
 
 <h2>Düzenli bir günlük liste için öneriler</h2>
 <ol>
-<li>Misafir bilgisini check-in sırasında bir kez ve eksiksiz alın.</li>
+<li>Misafirin adını ve uyruğunu rezervasyonda ya da check-in sırasında eksiksiz kaydedin.</li>
 <li>Gelişleri ve ayrılışları aynı sistemde işaretleyin.</li>
 <li>Her akşam o günün gelen ve ayrılan listesini kontrol edin.</li>
 <li>Bildirimi yaptıktan sonra listeyi kayıt olarak saklayın.</li>
 </ol>
 
 <h2>AXON PMS ne yapar, ne yapmaz?</h2>
-<p>AXON PMS, check-in sırasında girilen misafir bilgilerinden günün gelen ve ayrılan misafir listesini hazırlar. <strong>Bildirimi KBS'ye otomatik göndermez;</strong> bildirimi KBS ekranından siz yaparsınız. Program, listeyi her gün elle toplama işini ortadan kaldırır.</p>
+<p>AXON PMS, seçtiğiniz gün için gelen ve ayrılan misafirlerin listesini oda sırasıyla hazırlar: oda, misafir adı, kişi sayısı, giriş ve çıkış tarihi, uyruk ve hangi belgenin (T.C. kimlik ya da pasaport) gerektiği. Listeyi yazdırabilirsiniz. <strong>Kimlik ve pasaport numaraları sistemde saklanmaz;</strong> resepsiyonda misafirin belgesinden alınıp KBS'ye girilir. <strong>AXON PMS bildirimi KBS'ye otomatik göndermez;</strong> bildirimi KBS ekranından siz yaparsınız. Program, listeyi her gün elle toplama işini ortadan kaldırır.</p>
 ''',
         'faq': [
             ('KBS bildirimini AXON PMS mi yapıyor?', 'Hayır. AXON PMS bildirim için gereken günlük misafir listesini hazırlar. Bildirimi KBS üzerinden işletme yapar.'),
-            ('Yabancı misafirler için de liste hazırlanıyor mu?', 'Evet. Check-in sırasında pasaport ve uyruk bilgisi girilen misafirler de günlük listede yer alır.'),
+            ('Yabancı misafirler için de liste hazırlanıyor mu?', 'Evet. Yabancı misafirler listede uyruklarıyla ve "pasaport no" işaretiyle görünür. Pasaport numarası sistemde saklanmaz; resepsiyonda pasaporttan alınıp KBS\'ye girilir.'),
             ('Bildirim süreleri nedir?', 'Süreler ve yöntem için bağlı olduğunuz emniyet müdürlüğü ya da jandarma biriminin güncel talimatını esas alın.'),
         ],
     },

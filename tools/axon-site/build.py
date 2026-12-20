@@ -11,7 +11,7 @@ import datetime, hashlib, json, os, re, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(os.path.join(H, '..', '..', 'axon'))
 SITE = 'https://axonaisystems.com'
-EMAIL = 'gulcanyesilbudak@icloud.com'
+EMAIL = 'venus@axonaisystems.com'
 PHONE = '+905540248698'
 GA4 = os.environ.get('AXON_GA4', '').strip()
 
@@ -26,8 +26,9 @@ jsonld = {
     '@graph': [
         {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'AXON Systems', 'url': SITE + '/', 'logo': SITE + '/images/favicon.svg',
          'email': EMAIL, 'telephone': PHONE, 'address': {'@type': 'PostalAddress', 'addressLocality': 'Istanbul', 'addressCountry': 'TR'},
-         'description': 'AI automation for hotels: guest communication, reservation inquiries and multilingual support.'},
+         'description': 'Hotel management system (PMS) and AI guest communication for boutique hotels and guesthouses.'},
         {'@type': 'WebSite', '@id': SITE + '/#website', 'url': SITE + '/', 'name': 'AXON Systems', 'publisher': {'@id': SITE + '/#org'}, 'inLanguage': ['en', 'tr']},
+        {'@type': 'Service', 'name': 'AXON PMS', 'provider': {'@id': SITE + '/#org'}, 'serviceType': 'Hotel property management system', 'areaServed': 'Worldwide'},
         {'@type': 'Service', 'name': 'AXON Hotel AI', 'provider': {'@id': SITE + '/#org'}, 'serviceType': 'AI guest communication for hotels', 'areaServed': 'Worldwide'}
     ]
 }
