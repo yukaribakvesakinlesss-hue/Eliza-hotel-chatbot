@@ -105,7 +105,106 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Telefon: +62 812-3663-9445
 - 20.12'de mail gönderildi; cevap yoksa ziyaret edin.
 
+## 21 Aralık eklenenler (henüz temas yok)
+
+#### Pererenan
+### Plawa Laguna Bali (B)
+- Adres: Jl. Munduk Tengah No. 55, Pererenan · Harita: https://maps.app.goo.gl/ZKiPfXHb8zHUPx4D9
+- Site: https://plawalagunabali.com/
+- Oda: 5 suit · Rezervasyon motoru: Var (kendi yapımı /book akışı)
+- E-posta (sitede): reception@plawalagunabali.com · risk: ORTA
+- Not: 2025'te açıldı
+- WhatsApp: https://wa.me/6281139609664?text=Hi%20Plawa%20Laguna%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20indoor%20lava-stone%20pool%20and%20the%209.8%20guest%20score%20after%20opening%20in%202025%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### The Corduroy Hotel (B)
+- Adres: Jl. Munduk Kedungu Gg. Dharma No.5 · Harita: https://maps.app.goo.gl/bAAJksSaaSjPD3r47
+- Site: https://thecorduroyhotel.com/
+- Oda: 9 · Rezervasyon motoru: Var (ipms247 / eZee)
+- E-posta (sitede): INFO@CORDUROY.ID · risk: YÜKSEK
+- Not: Tasarımcı Ozlem Esen (Türk ismi; Türkiye bağlantısı doğrulanmadı)
+- WhatsApp: https://wa.me/6289520567150?text=Hi%20Corduroy%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20love%20how%20the%20old%20surf%20lodge%20was%20reimagined%20into%20a%209-room%20hotel%20by%20the%20river.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Lokale Pererenan (B)
+- Adres: Pererenan (sitede açık adres yok) · Harita: https://www.google.com/maps/search/?api=1&query=Lokale%20Pererenan%2C%20Pererenan%20%28sitede%20a%C3%A7%C4%B1k%20adres%20yok%29%2C%20Bali
+- Site: https://lokalepererenan.com/
+- Oda: bilinmiyor (40 altı doğrulanmadı) · Rezervasyon motoru: Var (e1-booking)
+- E-posta (sitede): info@lokalepererenan.com · risk: ORTA
+- Not: Sitede WhatsApp'tan rezervasyonu teşvik ediyorlar
+- WhatsApp: https://wa.me/6282221878150?text=Hi%20Lokale%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20The%20swim-up%20%27Air%27%20cottages%20and%20that%20you%20welcome%20bookings%20on%20WhatsApp%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Desa Hay (C)
+- Adres: Pererenan · Harita: https://maps.app.goo.gl/hpq8RMjLxf8ANH8JA
+- Site: -
+- Oda: 6 villa (sitede doğrulanmadı) · Rezervasyon motoru: Var (Cloudbeds)
+- E-posta (sitede): reservation@desahay.com · risk: ORTA
+- Not: Sitede WhatsApp yok. Üst segment (Michelin Key 2026, SLH); düşük öncelik
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
+### La Réserve 1785 (C)
+- Adres: Jalan Munduk Kedungu No. 19, Pererenan · Harita: https://www.google.com/maps/search/?api=1&query=La%20R%C3%A9serve%201785%2C%20Jalan%20Munduk%20Kedungu%20No.%2019%2C%20Pererenan%2C%20Bali
+- Site: https://lareservebali.com/
+- Oda: 13 suit · Rezervasyon motoru: Var (book.lareservebali.com)
+- E-posta (sitede): book@lareservebali.com · risk: ORTA
+- Not: Tel: +62 812 3998 9875. SLH üyesi, üst segment; düşük öncelik
+- WhatsApp: https://wa.me/6282145531423?text=Hi%20La%20R%C3%A9serve%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Naming%20each%20of%20the%2013%20suites%20after%20one%20of%20Henriette%27s%20lovers%20is%20a%20wonderful%20story.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Canggu / Batu Bolong
+### Ganesh House Canggu (A)
+- Adres: Jl. Arjuna No.2, Canggu · Harita: https://maps.app.goo.gl/wT343paB5vTREYxD9
+- Site: https://www.ganeshhousecanggu.com/
+- Oda: bilinmiyor (küçük aile evi) · Rezervasyon motoru: Yok (rezervasyon yalnızca WhatsApp)
+- E-posta (sitede): sitede yok
+- WhatsApp: https://wa.me/6281283551018?text=Hi%20Ganesh%20House%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20saw%20that%20Ganesh%20House%20is%20Ayas%27s%20own%20family%20home%20in%20Canggu%20and%20that%20you%20promise%20a%20WhatsApp%20reply%20within%20an%20hour.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Villa Oceans (A)
+- Adres: Jalan Padang Linjong No. 30E, Canggu · Harita: https://maps.app.goo.gl/FfNueEWZKgTjtERe7
+- Site: https://www.villaoceansbali.com/
+- Oda: 3 bungalov + 1 loft · Rezervasyon motoru: Var (kendi 'book direct' sistemi, Stripe)
+- E-posta (sitede): bookings@villaoceansbali.com · risk: YÜKSEK
+- Not: WhatsApp numarası Hollanda (+31)
+- WhatsApp: https://wa.me/31610843336?text=Hi%20Auke%2C%20Ilse%20and%20Soph%C3%ADa%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Nine%20years%20in%20a%20row%20as%20Airbnb%20Superhosts%20with%20over%201%2C000%20reviews%20is%20impressive.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Bi Design House (B)
+- Adres: Jl. Padang Tawang I No.34B, Babakan · Harita: https://www.google.com/maps/search/?api=1&query=Bi%20Design%20House%2C%20Jl.%20Padang%20Tawang%20I%20No.34B%2C%20Babakan%2C%20Bali
+- Site: https://bidesignhouse.com/
+- Oda: 5 yatak odası · Rezervasyon motoru: Var (ipms247 / eZee)
+- E-posta (sitede): stay@bidesignhouse.com · risk: ORTA
+- WhatsApp: https://wa.me/6282135706620?text=Hi%20Bi%20Design%20House%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20The%20Master%20Suite%20bathtub%20looking%20over%20the%20rice%20field%20is%20a%20lovely%20detail.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Belajar Bali (B)
+- Adres: Batu Bolong (sitede açık adres yok) · Harita: https://www.google.com/maps/search/?api=1&query=Belajar%20Bali%2C%20Batu%20Bolong%20%28sitede%20a%C3%A7%C4%B1k%20adres%20yok%29%2C%20Bali
+- Site: -
+- Oda: yaklaşık 8 suit (16 kişi kapasite; oda sayısı sitede yok) · Rezervasyon motoru: Var (Smoobu)
+- E-posta (sitede): booking@belajarbali.com · risk: ORTA
+- Not: WhatsApp yalnızca QR linki: https://wa.me/qr/NK6WSIT462O7M1 (numara yazmıyor)
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
+### Theanna Villas and Spa (B)
+- Adres: Jl. Pantai Batu Bolong no. 25A, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Theanna%20Villas%20and%20Spa%2C%20Jl.%20Pantai%20Batu%20Bolong%20no.%2025A%2C%20Canggu%2C%20Bali
+- Site: https://theannavilla.com/
+- Oda: bilinmiyor · Rezervasyon motoru: Var (reserve-online.net)
+- E-posta (sitede): hello@theannavilla.com · risk: ORTA
+- Not: Bu numaranın WhatsApp olduğu sitede yazmıyor (mobil numara). Sabit: +62 361 620 5758
+- WhatsApp: https://wa.me/6281617575757?text=Hi%20Theanna%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Ketut%20Arthana%27s%20bamboo%20architecture%20at%20Theanna%20is%20beautiful.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Kalapa Boutique Resort & Yoga (B)
+- Adres: Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Kalapa+Resort+and+Yoga+Retreat+Canggu
+- Site: https://www.kalapabali.com/
+- Oda: bilinmiyor · Rezervasyon motoru: Var (Cloudbeds)
+- E-posta (sitede): info@kalapabali.com · risk: ORTA
+- WhatsApp: https://wa.me/628154704540?text=Hi%20Kalapa%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20wooden%20villas%20and%20the%20yoga%20retreat%20around%20Rasa%20Restaurant%20look%20very%20peaceful.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Echo Beach
+### Serenity Bali (Eco Guesthouse & Yoga) (A)
+- Adres: Jl. Nelayan, Banjar Canggu · Harita: https://goo.gl/maps/zVHfb3KNkTVSxqCWA
+- Site: https://www.serenitybali.com/
+- Oda: bilinmiyor · Rezervasyon motoru: Belirsiz ('Book Now' sayfası var, motor doğrulanmadı)
+- E-posta (sitede): info@serenitybali.com · risk: ORTA
+- Not: Tel: +62 361 846 9251
+- WhatsApp: https://wa.me/628113888472?text=Hi%20Serenity%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20read%20that%20Serenity%20has%20been%20family-run%20since%201999%2C%20150%20m%20from%20Nelayan%20beach%2C%20with%20its%20own%20permaculture%20path.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
 - Uma Village: ChatGPT'nin verdiği hello@umavillage.com çalışmıyor (alan adında MX yok). Doğrusu hello@umavillagebali.com.
+- Djabu Echo Beach (djabuhotels grubu), Noema Resort (JHL Collection), Shore Amora (büyük resort), Kima Surf (çok lokasyonlu), Hotel Tugu (zincir), Canggu Tiny House (tek ünite), The Bohemian (SynXis, sitede iletişim yok), Further Hotel ve Jingga Guesthouse (site açılmadı), Desa Seni (site 502 verdi, bilgiler doğrulanamadı; tekrar denenebilir). 21.12.
