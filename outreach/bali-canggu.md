@@ -203,8 +203,76 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Not: Tel: +62 361 846 9251
 - WhatsApp: https://wa.me/628113888472?text=Hi%20Serenity%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20read%20that%20Serenity%20has%20been%20family-run%20since%201999%2C%20150%20m%20from%20Nelayan%20beach%2C%20with%20its%20own%20permaculture%20path.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
 
+## 22 Aralık eklenenler (henüz temas yok)
+
+#### Pererenan
+### ELLISANI Homestay (A)
+- Adres: Jl. Munduk Kedungu No. 29, Pererenan · Harita: https://www.google.com/maps/search/?api=1&query=ELLISANI%20Homestay%2C%20Jl.%20Munduk%20Kedungu%20No.%2029%2C%20Pererenan%2C%20Bali
+- Site: https://www.ellisanibali.com/
+- Oda: bilinmiyor · Rezervasyon motoru: Yok (mailto formu)
+- E-posta (sitede): hello@ellisanibali.com · risk: ORTA
+- Not: Sitede 'daha hızlı cevap için WhatsApp' yazıyor
+- WhatsApp: https://wa.me/6281251511200?text=Hi%20ELLISANI%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20saw%20your%20homestay%20on%20Munduk%20Kedungu%20offers%20daily%2C%20weekly%20and%20monthly%20stays%2C%20five%20minutes%20from%20the%20beach.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Casa Sol by Sol Rooftop (B)
+- Adres: Jl. Pantai Pererenan No.169 · Harita: https://www.google.com/maps/search/?api=1&query=Casa%20Sol%20by%20Sol%20Rooftop%2C%20Jl.%20Pantai%20Pererenan%20No.169%2C%20Bali
+- Site: https://casasolbali.com/
+- Oda: 14 · Rezervasyon motoru: Var (Cloudbeds)
+- E-posta (sitede): reservations@casasolbali.com · risk: ORTA
+- Not: Operatör PT The Prosperitas Futurum
+- WhatsApp: https://wa.me/628216339516?text=Hi%20Casa%20Sol%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Breakfast%20on%20the%20rooftop%20with%20the%20pool%20and%20DJ%20sets%20at%20Sol%20Rooftop%20sounds%20like%20a%20great%20way%20to%20stay%20in%20Pererenan.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Surf Bali Adventures Homestay (C)
+- Adres: Jl. Pantai Mengening, Cemagi · Harita: https://www.google.com/maps/search/?api=1&query=Surf%20Bali%20Adventures%20Homestay%2C%20Jl.%20Pantai%20Mengening%2C%20Cemagi%2C%20Bali
+- Site: https://surfbaliadventure.com/?page_id=4853
+- Oda: 5 · Rezervasyon motoru: Yok
+- E-posta (sitede): Surf.baliadventure@gmail.com (DÜŞÜK; bölge dışı, site eski 2016–2018)
+- Not: Esas işi sörf okulu
+- WhatsApp: https://wa.me/6281547230007?text=Hi%20Surf%20Bali%20Adventures%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20read%20that%20your%20homestay%20guests%20are%20welcomed%20into%20a%20traditional%20Balinese%20family%20home%20and%20its%20weekly%20temple%20ceremonies.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Berawa
+### VANDE Guest House (A)
+- Adres: Jalan Pantai Berawa, Gg. Pura Beten Kepuh no.01, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=VANDE%20Guest%20House%2C%20Jalan%20Pantai%20Berawa%2C%20Gg.%20Pura%20Beten%20Kepuh%20no.01%2C%20Canggu%2C%20Bali
+- Site: https://vandeghbali.wixsite.com/vandeguesthouse
+- Oda: bilinmiyor · Rezervasyon motoru: Yok
+- E-posta (sitede): vandeghbali@gmail.com (DÜŞÜK, ama hâlâ işletmede olduğu doğrulanmadı → önce ziyaret)
+- Not: Ev sahibi Hendra; site ücretsiz Wix, eski olabilir. wa.me linki sitede yok, numara telefon olarak yazılı
+- WhatsApp: https://wa.me/6282144791069?text=Hi%20Hendra%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20saw%20VANDE%20Guest%20House%20in%20Berawa%20with%20its%20gym%2C%20pool%20and%20meditation%20space.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Matra Bali Guest House (B)
+- Adres: Jl. Pantai Berawa, Br Pelambingan No.37 · Harita: https://www.google.com/maps/search/?api=1&query=Matra%20Bali%20Guest%20House%2C%20Jl.%20Pantai%20Berawa%2C%20Br%20Pelambingan%20No.37%2C%20Bali
+- Site: -
+- Oda: bilinmiyor · Rezervasyon motoru: Yok
+- E-posta (sitede): info@matrabali.com · risk: ORTA
+- Not: Telefon: +62 8199 9095 888 (WhatsApp olduğu yazmıyor). Konuk evi + sörf kampı + co-living
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
+### White Goose Boutique Hotel (B)
+- Adres: Jalan Pantai Berawa (FINNS karşısı) · Harita: https://www.google.com/maps/search/?api=1&query=White%20Goose%20Boutique%20Hotel%2C%20Jalan%20Pantai%20Berawa%20%28FINNS%20kar%C5%9F%C4%B1s%C4%B1%29%2C%20Bali
+- Site: https://whitegoosehotel.com/
+- Oda: bilinmiyor (7 suit tipi) · Rezervasyon motoru: Var (Cloudbeds)
+- E-posta (sitede): reservation@whitegoosehotel.com · risk: ORTA
+- WhatsApp: https://wa.me/6281339382429?text=Hi%20White%20Goose%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20boutique%20hotel%20opposite%20FINNS%20with%20the%20MILANO%20Italian%20restaurant%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Tanaka Canggu Guest House (B)
+- Adres: Raya Semat, Berawa · Harita: https://www.google.com/maps/search/?api=1&query=Tanaka%20Canggu%20Guest%20House%2C%20Raya%20Semat%2C%20Berawa%2C%20Bali
+- Site: -
+- Oda: bilinmiyor · Rezervasyon motoru: Var (SiteMinder)
+- E-posta (sitede): hello@tanakacanggu.com · risk: ORTA
+- Not: Telefon: +62 823-3992-3536 (WhatsApp olduğu yazmıyor). 2023'te açıldı, scooter kiralama
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
+#### Echo Beach
+### Echo Beach Suites (C)
+- Adres: Jl. Pantai Batu Mejan, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Echo%20Beach%20Suites%2C%20Jl.%20Pantai%20Batu%20Mejan%2C%20Canggu%2C%20Bali
+- Site: https://echobeachsuites.com/
+- Oda: bilinmiyor · Rezervasyon motoru: Var (GuestPro, SiteMinder izleri)
+- E-posta (sitede): echobeachsuites@gmail.com (DÜŞÜK, ama bağımsız olduğu doğrulanmadı; lüks)
+- WhatsApp: https://wa.me/628114778484?text=Hi%20Echo%20Beach%20Suites%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20Penthouse%20with%20its%20own%20pool%20and%20sauna%2C%20400%20m%20from%20Echo%20Beach%2C%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
 - Uma Village: ChatGPT'nin verdiği hello@umavillage.com çalışmıyor (alan adında MX yok). Doğrusu hello@umavillagebali.com.
 - Djabu Echo Beach (djabuhotels grubu), Noema Resort (JHL Collection), Shore Amora (büyük resort), Kima Surf (çok lokasyonlu), Hotel Tugu (zincir), Canggu Tiny House (tek ünite), The Bohemian (SynXis, sitede iletişim yok), Further Hotel ve Jingga Guesthouse (site açılmadı), Desa Seni (site 502 verdi, bilgiler doğrulanamadı; tekrar denenebilir). 21.12.
+- The Stay Berawa (2 villa), The Daun Canggu (alan adı park), Pererenan Nengah (site çalışmıyor), Puspa/Jezica/Bima Sakti/Kencana (yalnızca Instagram/Facebook), Umalas Retreat/Ecosfera/Papillon (villa veya büyük), Pondok Yogi (YÜKSEK risk). 22.12.
