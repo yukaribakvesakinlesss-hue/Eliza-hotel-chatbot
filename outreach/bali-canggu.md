@@ -270,9 +270,63 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - E-posta (sitede): echobeachsuites@gmail.com (DÜŞÜK, ama bağımsız olduğu doğrulanmadı; lüks)
 - WhatsApp: https://wa.me/628114778484?text=Hi%20Echo%20Beach%20Suites%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20Penthouse%20with%20its%20own%20pool%20and%20sauna%2C%20400%20m%20from%20Echo%20Beach%2C%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
 
+## 23 Aralık eklenenler (henüz temas yok)
+
+#### Pererenan
+### Maylie Bali Villa & Bungalows (B)
+- Adres: Jl. Raya Tumbakbayuh, Pererenan · Harita: https://www.google.com/maps/search/?api=1&query=Maylie%20Bali%20Villa%20%26%20Bungalows%2C%20Jl.%20Raya%20Tumbakbayuh%2C%20Pererenan%2C%20Bali
+- Site: https://mayliebali.com
+- Oda: yaklaşık 7 (rehber bilgisi, doğrulanmadı) · Rezervasyon motoru: Belirsiz ('Book Now' sayfası)
+- E-posta (sitede): info@mayliebali.com · risk: YÜKSEK
+- Not: Site 9.12.2026'da güncellenmiş
+- WhatsApp: https://wa.me/6281999305811?text=Hi%20Maylie%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20riverside%20bungalows%2C%20family%20room%20and%20private-pool%20villa%20in%20Tumbak%20Bayuh%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Canggu / Batu Bolong
+### Bagas Bagus Guest House (A)
+- Adres: Jl. Pantai Batu Bolong No.39 · Harita: https://www.google.com/maps/search/?api=1&query=Bagas%20Bagus%20Guest%20House%2C%20Jl.%20Pantai%20Batu%20Bolong%20No.39%2C%20Bali
+- Site: https://bagasbagusguesthouse.com
+- Oda: 17 (8 Standard, 9 Deluxe) · Rezervasyon motoru: Yok (rezervasyon yalnızca WhatsApp)
+- E-posta (sitede): reservasi@bagasbagusguesthouse.com · risk: YÜKSEK
+- Not: Çatı terası, ortak mutfaklar; günlük/haftalık/aylık fiyat
+- WhatsApp: https://wa.me/6282144460037?text=Hi%20Bagas%20Bagus%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20saw%20that%20guests%20book%20Bagas%20Bagus%20directly%20on%20WhatsApp%2C%20with%20daily%2C%20weekly%20and%20monthly%20rates%20and%20a%20rooftop%20terrace%20on%20Batu%20Bolong.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Beyond Bungalows (A)
+- Adres: Jalan Kayu Cendana, Padang Linjong · Harita: https://www.google.com/maps/search/?api=1&query=Beyond%20Bungalows%2C%20Jalan%20Kayu%20Cendana%2C%20Padang%20Linjong%2C%20Bali
+- Site: https://beyondbungalows.com
+- Oda: 7 bungalov · Rezervasyon motoru: Belirsiz ('Book A Room' butonu)
+- E-posta (sitede): bb@beyondsuites.com · risk: ORTA
+- Not: Site Wix; e-posta farklı alan adında (qq.com sunucusu)
+- WhatsApp: https://wa.me/6282145740575?text=Hi%20Beyond%20Bungalows%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Seven%20bungalows%20around%20two%20connected%20pools%2C%20one%20minute%20from%20Batu%20Bolong%2C%20look%20lovely.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### The Sloth Bali (B)
+- Adres: Batu Bolong (adres doğrulanmadı) · Harita: https://www.google.com/maps/search/?api=1&query=The%20Sloth%20Bali%2C%20Batu%20Bolong%20%28adres%20do%C4%9Frulanmad%C4%B1%29%2C%20Bali
+- Site: https://theslothbali.com
+- Oda: bilinmiyor · Rezervasyon motoru: bilinmiyor
+- E-posta (sitede): theslothbali@gmail.com (DÜŞÜK ama sitede açıkça görünmüyor; işletmede mi belirsiz)
+- Not: Önce ziyaretle hâlâ açık mı bakılmalı
+- WhatsApp: https://wa.me/6285739229094?text=Hi%20Sloth%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20came%20across%20The%20Sloth%27s%20studio%20rooms%20with%20kitchenettes%20in%20Canggu.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in%2Fout%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+### Sunset Paradise Canggu (C)
+- Adres: Jl Pantai Batu Bolong · Harita: https://www.google.com/maps/search/?api=1&query=Sunset%20Paradise%20Canggu%2C%20Jl%20Pantai%20Batu%20Bolong%2C%20Bali
+- Site: -
+- Oda: bilinmiyor (oda + 8 yataklı yatakhane) · Rezervasyon motoru: Belirsiz
+- E-posta (sitede): reservation@sunsetparadisecanggu.com · risk: ORTA
+- Not: Telefon: +62 878-7807-5005. Kısmen hostel; bağımsızlık doğrulanmadı
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
+#### Echo Beach
+### Wiras Village (C)
+- Adres: Jalan Nelayan No. 32, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Wiras%20Village%2C%20Jalan%20Nelayan%20No.%2032%2C%20Canggu%2C%20Bali
+- Site: -
+- Oda: bilinmiyor (rehberde 15) · Rezervasyon motoru: Agoda'ya yönlendiriyor
+- E-posta (sitede): sitede yok
+- Not: Telefon: +62 812-3816-3046. Site üçüncü kişi yapımı olabilir
+- WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
 - Uma Village: ChatGPT'nin verdiği hello@umavillage.com çalışmıyor (alan adında MX yok). Doğrusu hello@umavillagebali.com.
 - Djabu Echo Beach (djabuhotels grubu), Noema Resort (JHL Collection), Shore Amora (büyük resort), Kima Surf (çok lokasyonlu), Hotel Tugu (zincir), Canggu Tiny House (tek ünite), The Bohemian (SynXis, sitede iletişim yok), Further Hotel ve Jingga Guesthouse (site açılmadı), Desa Seni (site 502 verdi, bilgiler doğrulanamadı; tekrar denenebilir). 21.12.
 - The Stay Berawa (2 villa), The Daun Canggu (alan adı park), Pererenan Nengah (site çalışmıyor), Puspa/Jezica/Bima Sakti/Kencana (yalnızca Instagram/Facebook), Umalas Retreat/Ecosfera/Papillon (villa veya büyük), Pondok Yogi (YÜKSEK risk). 22.12.
+- Casa Batu Mejan (2 villa), Swarga Suites (Marclan Collection), D'Canggu Homestay ve Bali Laksita (e-posta yalnızca Facebook'ta), Tamu Seseh (lüks villa), Widi Homestay (bölge dışı), Canggu Loft Studio (site açılmadı), Pondok Canggu, Kakol (site yok). 23.12.
