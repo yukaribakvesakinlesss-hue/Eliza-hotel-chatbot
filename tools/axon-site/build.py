@@ -69,6 +69,7 @@ import html, urllib.parse
 sys.path.insert(0, os.path.join(H, 'seo'))
 from pages import PAGES
 from pages_en import PAGES_EN
+from pages_el import PAGES_EL
 tpl = open(os.path.join(H, 'seo', 'template.html')).read()
 esc = lambda t: html.escape(t, quote=True)
 UI = {
@@ -88,6 +89,14 @@ UI = {
             t_faq='Frequently asked questions', t_rel='Related guides',
             price=('AXON PMS', '79 $ / month', 'Suite (PMS + assistant)', '129 $ / month', 'Setup', '100 $ one-time', 'Prices exclude VAT.', 'Compare packages'),
             wa='Hi AXON, I read your %s guide and would like an AXON PMS demo.'),
+ 'el': dict(lang='el', og_locale='el_GR', hub='en/guides', t_nav='Κύριο μενού', t_home_label='AXON Systems, αρχική σελίδα', t_demo_short='Δωρεάν demo',
+            t_crumbs='Διαδρομή', t_home='Αρχική', t_guide='Οδηγοί', t_aside_h='Demo 15 λεπτών με τα δικά σας δωμάτια',
+            t_aside_p='Κρατήσεις, check-in και check-out, κατάσταση δωματίων, καθαριότητα και λογαριασμοί επισκεπτών σε μία οθόνη. Εμείς κάνουμε τη ρύθμιση και εκπαιδεύουμε την ομάδα σας.',
+            t_quote="AXON AI doesn't just manage our hotel; it helps us run it smarter. From reservations to guest management and daily operations, everything feels more connected, organized, and efficient.",
+            t_demo='Ζητήστε δωρεάν demo', t_wa='Στείλτε μας στο WhatsApp', t_privacy='Απόρρητο', t_other_lang='<a href="/en/guides" class="hover:text-ink" hreflang="en">English</a>',
+            t_faq='Συχνές ερωτήσεις', t_rel='Σχετικοί οδηγοί',
+            price=('AXON PMS', '79 $ / μήνα', 'Suite (PMS + βοηθός)', '129 $ / μήνα', 'Εγκατάσταση', '100 $ εφάπαξ', 'Οι τιμές δεν περιλαμβάνουν ΦΠΑ.', 'Σύγκριση πακέτων'),
+            wa='Γεια σας AXON, διάβασα τον οδηγό %s και θα ήθελα ένα demo του AXON PMS.'),
 }
 def price_box(u):
     a, b, c, d, e, f, g, h = u['price']
@@ -95,7 +104,7 @@ def price_box(u):
     return ('    <div class="mt-6 grid gap-3 sm:grid-cols-3">' + cell % (a, b) + cell % (c, d) + cell % (e, f) + '</div>\n'
             '    <p class="mt-3 text-[13px] text-mist/80">%s <a href="/#pricing" class="text-gold hover:text-gold-soft">%s</a></p>' % (g, h))
 
-ALL = PAGES + PAGES_EN
+ALL = PAGES + PAGES_EN + PAGES_EL
 BY_SLUG = {p['slug']: p for p in ALL}
 def render(p, related_pages):
     u = UI[p.get('lang', 'tr')]
@@ -108,9 +117,14 @@ def render(p, related_pages):
                        '<ul class="mt-4 grid gap-2.5 text-[15px]">%s</ul></section>' % (u['t_rel'], rel)) if rel else ''
     url = SITE + '/' + p['slug']
     hl = ''
-    if p.get('alt'):
-        other = BY_SLUG.get(p['alt']) or {'slug': p['alt'], 'lang': 'en' if u['lang'] == 'tr' else 'tr'}
-        hl = '<link rel="alternate" hreflang="%s" href="__SITE__/%s">\n<link rel="alternate" hreflang="%s" href="__SITE__/%s">' % (u['lang'], p['slug'], other.get('lang', 'tr'), other['slug'])
+    group = [p['slug']] + (p.get('alts') or ([p['alt']] if p.get('alt') else []))
+    group += [q['slug'] for q in ALL if p['slug'] in q.get('alts', []) and q['slug'] not in group]
+    for q in ALL:
+        if q['slug'] in group:
+            group += [a for a in q.get('alts', []) if a not in group]
+    if len(group) > 1:
+        lang_of = lambda sl: (BY_SLUG.get(sl) or {'lang': 'en' if sl.startswith('en/') else 'tr'}).get('lang', 'tr')
+        hl = '\n'.join('<link rel="alternate" hreflang="%s" href="__SITE__/%s">' % (u['lang'] if sl == p['slug'] else lang_of(sl), sl) for sl in group)
     graph = [
         {'@type': 'Article', 'headline': p['h1'], 'description': p['description'], 'inLanguage': u['lang'], 'url': url, 'mainEntityOfPage': url,
          'author': {'@type': 'Organization', 'name': 'AXON Systems', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': 'AXON Systems', 'logo': {'@type': 'ImageObject', 'url': SITE + '/images/favicon.svg'}}},
@@ -146,6 +160,8 @@ for p in PAGES:
     render(p, related(p, PAGES))
 for p in PAGES_EN:
     render(p, related(p, PAGES_EN))
+for p in PAGES_EL:
+    render(p, [BY_SLUG['en/what-is-a-pms'], BY_SLUG['en/hotel-management-software']])
 
 def hub(pages, **kw):
     body = kw.pop('intro') + '<ul>' + ''.join('<li><a href="/%s">%s</a><br>%s</li>' % (p['slug'], esc(p['h1']), esc(p['description'])) for p in pages) + '</ul>'
@@ -163,7 +179,7 @@ hub(PAGES_EN, slug='en/guides', alt='rehber', lang='en', title='Guides for Small
 
 today = datetime.date.today().isoformat()
 urls = ([('/', '1.0'), ('/rehber', '0.7'), ('/en/guides', '0.6')] + [('/' + p['slug'], '0.8') for p in PAGES]
-        + [('/' + p['slug'], '0.7') for p in PAGES_EN] + [('/privacy', '0.3')])
+        + [('/' + p['slug'], '0.7') for p in PAGES_EN] + [('/' + p['slug'], '0.7') for p in PAGES_EL] + [('/privacy', '0.3')])
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sm += ''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>\n' % (SITE, u if u != '/' else '/', today, pr) for u, pr in urls)
 sm += '</urlset>\n'
