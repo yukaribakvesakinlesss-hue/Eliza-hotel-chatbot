@@ -80,7 +80,8 @@ UI = {
             t_demo='Ücretsiz demo isteyin', t_wa="WhatsApp'tan yazın", t_privacy='Gizlilik', t_other_lang='<a href="/en/guides" class="hover:text-ink" hreflang="en">English</a>',
             t_faq='Sık sorulan sorular', t_rel='İlgili rehberler',
             price=('AXON PMS', 'ayda 79 $', 'Suite (PMS + asistan)', 'ayda 129 $', 'Kurulum', 'bir kez 100 $', 'Fiyatlara KDV dahil değildir.', 'Paketleri karşılaştırın'),
-            wa='Merhaba AXON, %s sayfasını okudum. AXON PMS demosu almak istiyorum.'),
+            wa='Merhaba AXON, %s sayfasını okudum. AXON PMS demosu almak istiyorum.',
+            home_href='/', demo_href='/#contact', pms_href='/#axon-pms', pricing_href='/#pricing', extra_links=()),
  'en': dict(lang='en', og_locale='en_US', hub='en/guides', t_nav='Main menu', t_home_label='AXON Systems, home', t_demo_short='Get a free demo',
             t_crumbs='Breadcrumb', t_home='Home', t_guide='Guides', t_aside_h='A 15-minute demo with your own rooms',
             t_aside_p='Reservations, check-in and check-out, room status, housekeeping and guest bills on one screen. We do the setup and train your team.',
@@ -88,21 +89,24 @@ UI = {
             t_demo='Request a free demo', t_wa='Message us on WhatsApp', t_privacy='Privacy', t_other_lang='<a href="/rehber" class="hover:text-ink" hreflang="tr">Türkçe</a>',
             t_faq='Frequently asked questions', t_rel='Related guides',
             price=('AXON PMS', '79 $ / month', 'Suite (PMS + assistant)', '129 $ / month', 'Setup', '100 $ one-time', 'Prices exclude VAT.', 'Compare packages'),
-            wa='Hi AXON, I read your %s guide and would like an AXON PMS demo.'),
- 'el': dict(lang='el', og_locale='el_GR', hub='en/guides', t_nav='Κύριο μενού', t_home_label='AXON Systems, αρχική σελίδα', t_demo_short='Δωρεάν demo',
+            wa='Hi AXON, I read your %s guide and would like an AXON PMS demo.',
+            home_href='/', demo_href='/#contact', pms_href='/#axon-pms', pricing_href='/#pricing', extra_links=()),
+ 'el': dict(lang='el', og_locale='el_GR', hub='el', t_nav='Κύριο μενού', t_home_label='AXON Systems, αρχική σελίδα', t_demo_short='Δωρεάν demo',
             t_crumbs='Διαδρομή', t_home='Αρχική', t_guide='Οδηγοί', t_aside_h='Demo 15 λεπτών με τα δικά σας δωμάτια',
             t_aside_p='Κρατήσεις, check-in και check-out, κατάσταση δωματίων, καθαριότητα και λογαριασμοί επισκεπτών σε μία οθόνη. Εμείς κάνουμε τη ρύθμιση και εκπαιδεύουμε την ομάδα σας.',
             t_quote="AXON AI doesn't just manage our hotel; it helps us run it smarter. From reservations to guest management and daily operations, everything feels more connected, organized, and efficient.",
             t_demo='Ζητήστε δωρεάν demo', t_wa='Στείλτε μας στο WhatsApp', t_privacy='Απόρρητο', t_other_lang='<a href="/en/guides" class="hover:text-ink" hreflang="en">English</a>',
             t_faq='Συχνές ερωτήσεις', t_rel='Σχετικοί οδηγοί',
             price=('AXON PMS', '79 $ / μήνα', 'Suite (PMS + βοηθός)', '129 $ / μήνα', 'Εγκατάσταση', '100 $ εφάπαξ', 'Οι τιμές δεν περιλαμβάνουν ΦΠΑ.', 'Σύγκριση πακέτων'),
-            wa='Γεια σας AXON, διάβασα τον οδηγό %s και θα ήθελα ένα demo του AXON PMS.'),
+            wa='Γεια σας AXON, διάβασα τη σελίδα «%s» και θα ήθελα ένα demo του AXON PMS.',
+            home_href='/el', demo_href='/el/demo', pms_href='/el/pms-xenodocheiou', pricing_href='/el/times',
+            extra_links=(('/el/pms-xenodocheiou', 'AXON PMS'), ('/el/times', 'Τιμές'), ('/el/demo', 'Demo'))),
 }
 def price_box(u):
     a, b, c, d, e, f, g, h = u['price']
     cell = '<div class="rounded-xl border border-white/[0.08] px-4 py-3"><p class="text-[12.5px] text-mist/80">%s</p><p class="mt-1 font-display text-[17px] font-semibold text-ink">%s</p></div>'
     return ('    <div class="mt-6 grid gap-3 sm:grid-cols-3">' + cell % (a, b) + cell % (c, d) + cell % (e, f) + '</div>\n'
-            '    <p class="mt-3 text-[13px] text-mist/80">%s <a href="/#pricing" class="text-gold hover:text-gold-soft">%s</a></p>' % (g, h))
+            '    <p class="mt-3 text-[13px] text-mist/80">%s <a href="%s" class="text-gold hover:text-gold-soft">%s</a></p>' % (g, u['pricing_href'], h))
 
 ALL = PAGES + PAGES_EN + PAGES_EL
 BY_SLUG = {p['slug']: p for p in ALL}
@@ -125,13 +129,18 @@ def render(p, related_pages):
     if len(group) > 1:
         lang_of = lambda sl: (BY_SLUG.get(sl) or {'lang': 'en' if sl.startswith('en/') else 'tr'}).get('lang', 'tr')
         hl = '\n'.join('<link rel="alternate" hreflang="%s" href="__SITE__/%s">' % (u['lang'] if sl == p['slug'] else lang_of(sl), sl) for sl in group)
+    home_url = SITE + u['home_href'].rstrip('/') + ('/' if u['home_href'] == '/' else '')
+    hub_url = SITE + '/' + u['hub']
+    crumb_items = [(u['t_home'], home_url)] + ([(u['t_guide'], hub_url)] if hub_url != home_url and p['slug'] != u['hub'] else [])
+    crumb_items = [c for c in crumb_items if c[1] != url] + [(p['eyebrow'], url)]
+    sep = ' <span aria-hidden="true">/</span> '
+    crumbs = ''.join('<a href="%s" class="hover:text-ink">%s</a>%s' % (it[len(SITE):] or '/', esc(n), sep) for n, it in crumb_items[:-1])
+    footer_links = ''.join('<a href="%s" class="hover:text-ink">%s</a>' % (h, esc(t)) for h, t in u['extra_links']) or '<a href="/%s" class="hover:text-ink">%s</a>' % (u['hub'], u['t_guide'])
     graph = [
         {'@type': 'Article', 'headline': p['h1'], 'description': p['description'], 'inLanguage': u['lang'], 'url': url, 'mainEntityOfPage': url,
          'author': {'@type': 'Organization', 'name': 'AXON Systems', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': 'AXON Systems', 'logo': {'@type': 'ImageObject', 'url': SITE + '/images/favicon.svg'}}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
-            {'@type': 'ListItem', 'position': 1, 'name': u['t_home'], 'item': SITE + '/'},
-            {'@type': 'ListItem', 'position': 2, 'name': u['t_guide'], 'item': SITE + '/' + u['hub']},
-            {'@type': 'ListItem', 'position': 3, 'name': p['eyebrow'], 'item': url}]}]
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': it} for i, (n, it) in enumerate(crumb_items)]}]
     if faq:
         graph.append({'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})
     if p.get('offers'):
@@ -139,15 +148,15 @@ def render(p, related_pages):
                       'offers': [{'@type': 'Offer', 'name': n, 'price': pr, 'priceCurrency': 'USD'} for n, pr in (('AXON PMS', '79'), ('Suite', '129'), ('Enterprise', '350'))]})
     wa = urllib.parse.quote(u['wa'] % p['eyebrow'])
     out = tpl
-    for k in ('lang', 'og_locale', 'hub', 't_nav', 't_home_label', 't_demo_short', 't_crumbs', 't_home', 't_guide', 't_aside_h', 't_aside_p', 't_quote', 't_demo', 't_wa', 't_privacy', 't_other_lang'):
+    for k in ('home_href', 'demo_href', 'pms_href', 'lang', 'og_locale', 'hub', 't_nav', 't_home_label', 't_demo_short', 't_crumbs', 't_home', 't_guide', 't_aside_h', 't_aside_p', 't_quote', 't_demo', 't_wa', 't_privacy', 't_other_lang'):
         out = out.replace('{%s}' % k, u[k])
-    out = (out.replace('{hreflang}', hl).replace('{price_box}', price_box(u)).replace('{title}', esc(p['title'])).replace('{description}', esc(p['description'])).replace('{slug}', p['slug'])
+    out = (out.replace('{crumbs}', crumbs).replace('{footer_links}', footer_links).replace('{hreflang}', hl).replace('{price_box}', price_box(u)).replace('{title}', esc(p['title'])).replace('{description}', esc(p['description'])).replace('{slug}', p['slug'])
               .replace('{eyebrow}', esc(p['eyebrow'])).replace('{h1}', esc(p['h1'])).replace('{lead}', esc(p['lead']))
               .replace('{body}', p['body']).replace('{faq_section}', faq_section).replace('{related_section}', related_section)
               .replace('{wa}', wa).replace('{jsonld}', json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/')))
     out = fill(out)
     assert '—' not in out and '__' not in out and '{' + 'body}' not in out, p['slug']
-    assert not re.search(r'\{(t_|price_box|hreflang|lang|hub)', out), p['slug']
+    assert not re.search(r'\{(t_|price_box|hreflang|lang|hub|crumbs|footer_links|home_href|demo_href|pms_href)', out), p['slug']
     path = os.path.join(OUT, p['slug'] + '.html')
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, 'w').write(out)
@@ -161,7 +170,7 @@ for p in PAGES:
 for p in PAGES_EN:
     render(p, related(p, PAGES_EN))
 for p in PAGES_EL:
-    render(p, [BY_SLUG['en/what-is-a-pms'], BY_SLUG['en/hotel-management-software']])
+    render(p, related(p, PAGES_EL))
 
 def hub(pages, **kw):
     body = kw.pop('intro') + '<ul>' + ''.join('<li><a href="/%s">%s</a><br>%s</li>' % (p['slug'], esc(p['h1']), esc(p['description'])) for p in pages) + '</ul>'

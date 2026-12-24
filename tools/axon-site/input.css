@@ -133,6 +133,9 @@ html.light .hero-glow { opacity: .5; }
   .prose-axon th, .prose-axon td { @apply border-b border-white/[0.08] px-3 py-2.5 text-left align-top; }
   .prose-axon th { @apply font-semibold text-ink; }
   .prose-axon td:first-child { @apply font-medium text-ink; }
+  .prose-axon figure { @apply mt-7; }
+  .prose-axon figure img { @apply h-auto w-full rounded-xl border border-white/[0.08]; }
+  .prose-axon figcaption { @apply mt-2.5 text-[13.5px] text-mist/80; }
   .faq-i { @apply rounded-2xl border border-white/[0.07] bg-navy-800/70 px-5 py-4; }
   .faq-i summary { @apply cursor-pointer list-none font-semibold text-ink; }
   .faq-i summary::-webkit-details-marker { display: none; }

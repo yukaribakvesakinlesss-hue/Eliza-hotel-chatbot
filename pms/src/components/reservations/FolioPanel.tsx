@@ -1,4 +1,5 @@
 'use client';
+import { folioLineLabel } from '@/lib/finance/line-label';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import type { Folio, FolioTransaction, ReservationWithGuest } from '@/types/database';
 import { getBrowserClient } from '@/lib/supabase/client';
@@ -161,7 +162,7 @@ export function FolioPanel({ lang, demo, canEdit, reservation, today, currency }
                 <tr key={l.id} className="border-b border-silver/[0.06]">
                   <td className="whitespace-nowrap px-3 py-1.5 text-mist">{formatDate(l.service_date, lang)}</td>
                   <td className={`px-2 py-1.5 ${isChild ? 'pl-6 text-mist' : 'text-ink'} ${isReversed ? 'line-through opacity-60' : ''}`}>
-                    {l.description}
+                    {folioLineLabel(l, lang)}
                     {!isChild && <span className="ml-1 text-[10.5px] text-mist">· {TYPE_LABEL[lang][l.txn_type]}{l.payment_method ? ` · ${METHODS[lang][l.payment_method]}` : ''}</span>}
                   </td>
                   <td className={`whitespace-nowrap px-2 py-1.5 text-right tabular-nums ${toCents(l.amount) < 0 ? 'text-emerald-400' : 'text-ink'}`}>{money(l.amount)}</td>
