@@ -1062,13 +1062,15 @@
 <script src="assets/systems.js?v=b727de6b" defer></script>
 <script src="assets/personal.js?v=8c0911a7" defer></script>
 <script>
-/* The 3D hero is heavy: show the still illustration first and load the scene only after the page is ready (desktop) or on the first touch/scroll (phones). */
+/* The 3D hero is heavy: show the still illustration first and load the scene only after the page is ready (desktop), or on phones at the first touch/scroll or a few seconds after load. */
 (function () {
-  var src = 'assets/synapse.js?v=5e7b8c87', done = false;
+  var src = 'assets/synapse.js?v=84e6650f', done = false;
   function go() { if (done) return; done = true; var s = document.createElement('script'); s.type = 'module'; s.src = src; document.body.appendChild(s); }
   var phone = matchMedia('(max-width: 767px), (pointer: coarse)').matches;
   if (phone) {
     ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }); });
+    var later = function () { setTimeout(go, 3500); };
+    if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
   } else {
     var idle = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1) })(go, { timeout: 2500 }); };
     if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });

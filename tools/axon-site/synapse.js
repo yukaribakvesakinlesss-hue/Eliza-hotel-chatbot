@@ -7,7 +7,8 @@ const canvas = document.getElementById('axon3d');
 const still = document.getElementById('stageStill');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mobile = matchMedia('(max-width: 767px), (pointer: coarse)').matches;
-const lowEnd = (navigator.hardwareConcurrency || 8) <= 2;
+// iPhone Safari always reports 2 cores (privacy), so only treat 1-core or <=1 GB devices as too weak for the 3D scene.
+const lowEnd = (navigator.hardwareConcurrency || 8) < 2 || (navigator.deviceMemory || 8) <= 1;
 
 function start() {
   let renderer;
