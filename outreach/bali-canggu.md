@@ -323,6 +323,15 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Not: Telefon: +62 812-3816-3046. Site üçüncü kişi yapımı olabilir
 - WhatsApp: hazır link yok (numara sitede yazmıyor) → yüz yüze ziyaret
 
+#### Kerobokan (24.12)
+### Frelin Villas (K)
+- Adres: Kerobokan, Canggu ile Seminyak arası · Harita: https://www.google.com/maps/search/?api=1&query=Frelin%20Villas%20Kerobokan%20Bali
+- Site: https://frelinvillas.com
+- Oda: 4 özel havuzlu villa · Rezervasyon motoru: VAR (SiteMinder, book-directonline)
+- E-posta (sitede): frelinvillas@gmail.com · risk: DÜŞÜK (motor olduğu için mail atılmadı)
+- Not: her villanın kendi havuzu, bahçesi ve mutfağı var. Zaten bir motor kullanıyorlar; PMS + asistan açısıyla yüz yüze konuşulabilir.
+- WhatsApp: numara sitede doğrulanmadı → yüz yüze ziyaret
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
@@ -330,3 +339,4 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Djabu Echo Beach (djabuhotels grubu), Noema Resort (JHL Collection), Shore Amora (büyük resort), Kima Surf (çok lokasyonlu), Hotel Tugu (zincir), Canggu Tiny House (tek ünite), The Bohemian (SynXis, sitede iletişim yok), Further Hotel ve Jingga Guesthouse (site açılmadı), Desa Seni (site 502 verdi, bilgiler doğrulanamadı; tekrar denenebilir). 21.12.
 - The Stay Berawa (2 villa), The Daun Canggu (alan adı park), Pererenan Nengah (site çalışmıyor), Puspa/Jezica/Bima Sakti/Kencana (yalnızca Instagram/Facebook), Umalas Retreat/Ecosfera/Papillon (villa veya büyük), Pondok Yogi (YÜKSEK risk). 22.12.
 - Casa Batu Mejan (2 villa), Swarga Suites (Marclan Collection), D'Canggu Homestay ve Bali Laksita (e-posta yalnızca Facebook'ta), Tamu Seseh (lüks villa), Widi Homestay (bölge dışı), Canggu Loft Studio (site açılmadı), Pondok Canggu, Kakol (site yok). 23.12.
+- Antana (GuestPro), Jati Homestay (ReserveOnline), Joglo Organik ve Green Lander (Hotel Link motoru), Uluwatu Desa (Bookandlink sitesi), Kubu Wana (kendi sitesi doğrulanamadı). 24.12.
