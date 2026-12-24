@@ -8,7 +8,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "db:test": "CROSSCHECK_OUT=${TMPDIR:-/tmp}/axon-crosscheck.json bash supabase/tests/run.sh && PMS_CROSSCHECK_FILE=${TMPDIR:-/tmp}/axon-crosscheck.json PMS_ASSISTANT_PARITY_FILE=${TMPDIR:-/tmp}/axon-crosscheck-assistant.json vitest run tests/db-crosscheck.test.ts tests/assistant-parity.test.ts"
+    "db:test": "CROSSCHECK_OUT=${TMPDIR:-/tmp}/axon-crosscheck.json bash supabase/tests/run.sh && PMS_CROSSCHECK_FILE=${TMPDIR:-/tmp}/axon-crosscheck.json PMS_ASSISTANT_PARITY_FILE=${TMPDIR:-/tmp}/axon-crosscheck-assistant.json vitest run tests/db-crosscheck.test.ts tests/assistant-parity.test.ts",
+    "sinav": "vitest run --config exam/vitest.config.ts",
+    "sinav:taban": "SINAV_TABAN=yaz vitest run --config exam/vitest.config.ts"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.7",

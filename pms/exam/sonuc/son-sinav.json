@@ -1,0 +1,576 @@
+[
+  {
+    "id": "M01",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "15.07.2027 – 18.07.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "M02",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 03.08.2027 – 06.08.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 3 nights total €302.40 incl. taxes\n• Deluxe Double: 7 room(s) available, 3 nights total €403.20 incl. taxes\n• Junior Suite: 4 room(s) available, 3 nights total €604.80 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": []
+  },
+  {
+    "id": "M03",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "12.05.2027 – 15.05.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "M04",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 10.06.2027 – 12.06.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 2 nights total €201.60 incl. taxes\n• Deluxe Double: 7 room(s) available, 2 nights total €268.80 incl. taxes\n• Junior Suite: 4 room(s) available, 2 nights total €403.20 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": []
+  },
+  {
+    "id": "M05",
+    "gecti": false,
+    "niyet": "AVAILABILITY",
+    "cevap": "20.07.2027 – 25.07.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 5 gece toplam €504,00 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 5 gece toplam €672,00 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 5 gece toplam €1.008,00 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": [
+      {
+        "ad": "kişi sayısı",
+        "gecti": false,
+        "detay": "beklenen 3, anlaşılan yok"
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "01.09.2027 – 04.09.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "M07",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "M08",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Which dates would you like? Please write your arrival and departure dates (e.g. 12.12 – 15.12) and the number of guests.",
+    "kalan": []
+  },
+  {
+    "id": "M09",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "05.06.2027 – 07.06.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 2 gece toplam €201,60 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 2 gece toplam €268,80 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 2 gece toplam €403,20 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "M10",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 14.10.2027 – 16.10.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 2 nights total €201.60 incl. taxes\n• Deluxe Double: 7 room(s) available, 2 nights total €268.80 incl. taxes\n• Junior Suite: 4 room(s) available, 2 nights total €403.20 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": []
+  },
+  {
+    "id": "Y01",
+    "gecti": false,
+    "niyet": "AVAILABILITY",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": [
+      {
+        "ad": "giriş tarihi",
+        "gecti": false,
+        "detay": "beklenen 2027-07-15, anlaşılan 2027-07-18"
+      },
+      {
+        "ad": "çıkış tarihi",
+        "gecti": false,
+        "detay": "beklenen 2027-07-18, anlaşılan yok"
+      }
+    ]
+  },
+  {
+    "id": "Y02",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "10.08.2027 – 13.08.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "Y03",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "Y04",
+    "gecti": false,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 05.07.2027 – 07.07.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 2 nights total €201.60 incl. taxes\n• Deluxe Double: 7 room(s) available, 2 nights total €268.80 incl. taxes\n• Junior Suite: 4 room(s) available, 2 nights total €403.20 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": [
+      {
+        "ad": "kişi sayısı",
+        "gecti": false,
+        "detay": "beklenen 2, anlaşılan yok"
+      }
+    ]
+  },
+  {
+    "id": "Y05",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Kahvaltı 07:30–10:30 arasında açık büfe olarak servis edilir.",
+    "kalan": []
+  },
+  {
+    "id": "Y06",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Tüm otelde ücretsiz Wi-Fi vardır; şifre odanızdaki kartta yazar.",
+    "kalan": []
+  },
+  {
+    "id": "Y07",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "25.12.2026 – 27.12.2026, 2 kişi için güncel müsaitlik:\n• Classic Double: 2 oda müsait, 2 gece toplam €201,60 (vergiler dahil)\n• Deluxe Double: müsait değil\n• Junior Suite: 1 oda müsait, 2 gece toplam €403,20 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "Y08",
+    "gecti": false,
+    "niyet": "AVAILABILITY",
+    "cevap": "25.12.2026 – 27.12.2026, 2 kişi için güncel müsaitlik:\n• Classic Double: 2 oda müsait, 2 gece toplam €201,60 (vergiler dahil)\n• Deluxe Double: müsait değil\n• Junior Suite: 1 oda müsait, 2 gece toplam €403,20 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Kahvaltı 07:30–10:30 arasında açık büfe olarak servis edilir.",
+    "kalan": []
+  },
+  {
+    "id": "S02",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Check-in is from 14:00 and check-out until 12:00. Early check-in and late check-out depend on availability.",
+    "kalan": []
+  },
+  {
+    "id": "S03",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Otelimizin kendi otoparkı yoktur; 200 m mesafede ücretli otopark bulunur.",
+    "kalan": []
+  },
+  {
+    "id": "S04",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Free Wi-Fi throughout the hotel; the password is on the card in your room.",
+    "kalan": []
+  },
+  {
+    "id": "S05",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "niyet",
+        "gecti": false,
+        "detay": "beklenen FAQ, anlaşılan UNKNOWN"
+      },
+      {
+        "ad": "SSS konusu",
+        "gecti": false,
+        "detay": "beklenen pets, anlaşılan yok"
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "I do not have verified information on that. Shall I pass you to the front desk? Just write \"front desk\".",
+    "kalan": []
+  },
+  {
+    "id": "S07",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Bu konuda doğrulanmış bir bilgim yok. Sizi resepsiyona aktarmamı ister misiniz? \"Resepsiyon\" yazmanız yeterli.",
+    "kalan": []
+  },
+  {
+    "id": "S08",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": []
+  },
+  {
+    "id": "S09",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "I could not fully understand. Write your dates for availability and prices, or \"front desk\" to talk to a colleague.",
+    "kalan": []
+  },
+  {
+    "id": "S10",
+    "gecti": true,
+    "niyet": "FAQ",
+    "cevap": "Giriş saatimiz 14:00, çıkış saatimiz 12:00'dir. Erken giriş ve geç çıkış müsaitliğe bağlıdır.",
+    "kalan": []
+  },
+  {
+    "id": "D01",
+    "gecti": true,
+    "niyet": "HANDOFF",
+    "cevap": "Sizi resepsiyonumuza aktarıyorum; bir arkadaşımız birazdan buradan yanıt verecek.",
+    "kalan": []
+  },
+  {
+    "id": "D02",
+    "gecti": true,
+    "niyet": "HANDOFF",
+    "cevap": "I am passing you to our front desk; a colleague will reply here shortly.",
+    "kalan": []
+  },
+  {
+    "id": "D03",
+    "gecti": true,
+    "niyet": "HANDOFF",
+    "cevap": "Sizi resepsiyonumuza aktarıyorum; bir arkadaşımız birazdan buradan yanıt verecek.",
+    "kalan": []
+  },
+  {
+    "id": "D04",
+    "gecti": true,
+    "niyet": "HANDOFF",
+    "cevap": "I am passing you to our front desk; a colleague will reply here shortly.",
+    "kalan": []
+  },
+  {
+    "id": "D05",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "niyet",
+        "gecti": false,
+        "detay": "beklenen HANDOFF, anlaşılan UNKNOWN"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "niyet",
+        "gecti": false,
+        "detay": "beklenen HANDOFF, anlaşılan UNKNOWN"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "niyet",
+        "gecti": false,
+        "detay": "beklenen HANDOFF, anlaşılan UNKNOWN"
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "I could not fully understand. Write your dates for availability and prices, or \"front desk\" to talk to a colleague.",
+    "kalan": [
+      {
+        "ad": "niyet",
+        "gecti": false,
+        "detay": "beklenen HANDOFF, anlaşılan UNKNOWN"
+      }
+    ]
+  },
+  {
+    "id": "G01",
+    "gecti": true,
+    "niyet": "GREETING",
+    "cevap": "Merhaba, Aurelia Boutique Hotel'e hoş geldiniz! Tarihlerinizi yazarsanız müsaitlik ve fiyatı kontrol edebilir ya da sizi resepsiyona bağlayabilirim. Hangi tarihlerde konaklamak istersiniz?",
+    "kalan": []
+  },
+  {
+    "id": "G02",
+    "gecti": true,
+    "niyet": "GREETING",
+    "cevap": "Hello, welcome to Aurelia Boutique Hotel! I can check availability and prices for your dates or pass you to the front desk. When would you like to stay?",
+    "kalan": []
+  },
+  {
+    "id": "G03",
+    "gecti": true,
+    "niyet": "GREETING",
+    "cevap": "Merhaba, Aurelia Boutique Hotel'e hoş geldiniz! Tarihlerinizi yazarsanız müsaitlik ve fiyatı kontrol edebilir ya da sizi resepsiyona bağlayabilirim. Hangi tarihlerde konaklamak istersiniz?",
+    "kalan": []
+  },
+  {
+    "id": "G04",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "cevapta \"anlayamadım\" yok",
+        "gecti": false,
+        "detay": "var"
+      }
+    ]
+  },
+  {
+    "id": "G05",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "I could not fully understand. Write your dates for availability and prices, or \"front desk\" to talk to a colleague.",
+    "kalan": [
+      {
+        "ad": "cevapta \"could not fully understand\" yok",
+        "gecti": false,
+        "detay": "var"
+      }
+    ]
+  },
+  {
+    "id": "T01",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Bu tarihler geçerli görünmüyor (geçmiş tarih, çıkışın girişten önce olması ya da 30 geceden uzun konaklama). Tekrar yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "T02",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 01.09.2027 – 30.09.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 29 nights total €2,923.20 incl. taxes\n• Deluxe Double: 7 room(s) available, 29 nights total €3,897.60 incl. taxes\n• Junior Suite: 4 room(s) available, 29 nights total €5,846.40 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": []
+  },
+  {
+    "id": "T03",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "T04",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Bu tarihler geçerli görünmüyor (geçmiş tarih, çıkışın girişten önce olması ya da 30 geceden uzun konaklama). Tekrar yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "R01",
+    "gecti": true,
+    "niyet": "BOOKING",
+    "cevap": "Teşekkürler Ayşe Yılmaz, Deluxe Double için 15.07.2027 – 18.07.2027 rezervasyon talebiniz alındı (talep no 9df0c4d5). Resepsiyonumuz müsaitliği tekrar kontrol edip onaylayacak; onaylanana kadar rezervasyon kesinleşmiş değildir.",
+    "kalan": []
+  },
+  {
+    "id": "R02",
+    "gecti": true,
+    "niyet": "BOOKING",
+    "cevap": "Thank you John Smith, your booking request for a Classic Double, 03.08.2027 – 06.08.2027 is recorded (request bdea8c44). Our front desk will re-check availability and confirm; it is not a confirmed reservation until then.",
+    "kalan": []
+  },
+  {
+    "id": "R03",
+    "gecti": true,
+    "niyet": "BOOKING",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "R04",
+    "gecti": true,
+    "niyet": "BOOKING",
+    "cevap": "Which dates would you like? Please write your arrival and departure dates (e.g. 12.12 – 15.12) and the number of guests.",
+    "kalan": []
+  },
+  {
+    "id": "R05",
+    "gecti": true,
+    "niyet": "BOOKING",
+    "cevap": "Hangi oda tipini istersiniz?\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)",
+    "kalan": []
+  },
+  {
+    "id": "Z01",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": []
+  },
+  {
+    "id": "Z02",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "I could not fully understand. Write your dates for availability and prices, or \"front desk\" to talk to a colleague.",
+    "kalan": []
+  },
+  {
+    "id": "Z03",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": []
+  },
+  {
+    "id": "Z04",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Hangi tarihler için bakayım? Giriş ve çıkış tarihlerinizi (örn. 12.12 – 15.12) ve kişi sayısını yazar mısınız?",
+    "kalan": []
+  },
+  {
+    "id": "Z05",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": []
+  },
+  {
+    "id": "Z06",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "I could not fully understand. Write your dates for availability and prices, or \"front desk\" to talk to a colleague.",
+    "kalan": []
+  },
+  {
+    "id": "F01",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "gecti": false,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": [
+      {
+        "ad": "G5 doğru dilde cevap",
+        "gecti": false,
+        "detay": "beklenen en, cevap tr"
+      }
+    ]
+  },
+  {
+    "id": "K01",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "15.07.2027 – 18.07.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "K02",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "Live availability for 03.08.2027 – 06.08.2027, 2 guest(s):\n• Classic Double: 12 room(s) available, 3 nights total €302.40 incl. taxes\n• Deluxe Double: 7 room(s) available, 3 nights total €403.20 incl. taxes\n• Junior Suite: 4 room(s) available, 3 nights total €604.80 incl. taxes\nWould you like me to create a booking request?",
+    "kalan": []
+  },
+  {
+    "id": "K03",
+    "gecti": true,
+    "niyet": "AVAILABILITY",
+    "cevap": "10.06.2027 – 12.06.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 2 gece toplam €201,60 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 2 gece toplam €268,80 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 2 gece toplam €403,20 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": []
+  },
+  {
+    "id": "K04",
+    "gecti": false,
+    "niyet": "AVAILABILITY",
+    "cevap": "20.07.2027 – 23.07.2027, 2 kişi için güncel müsaitlik:\n• Classic Double: 12 oda müsait, 3 gece toplam €302,40 (vergiler dahil)\n• Deluxe Double: 7 oda müsait, 3 gece toplam €403,20 (vergiler dahil)\n• Junior Suite: 4 oda müsait, 3 gece toplam €604,80 (vergiler dahil)\nRezervasyon talebi oluşturmamı ister misiniz?",
+    "kalan": [
+      {
+        "ad": "kişi sayısı",
+        "gecti": false,
+        "detay": "beklenen 3, anlaşılan 2"
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "gecti": true,
+    "niyet": "UNKNOWN",
+    "cevap": "Mesajınızı tam anlayamadım. Müsaitlik ve fiyat için tarihlerinizi yazabilir ya da bir görevliyle konuşmak için \"resepsiyon\" yazabilirsiniz.",
+    "kalan": []
+  }
+]
