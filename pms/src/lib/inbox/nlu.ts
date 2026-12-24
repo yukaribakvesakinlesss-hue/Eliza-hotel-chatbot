@@ -34,16 +34,19 @@ const FAQ_TOPICS: [string, RegExp][] = [
   ['wifi', /(wi-?fi|internet|kablosuz)/],
   ['parking', /(otopark|park yeri|park edebil|araba|parking|car park|\bpark\b)/],
   ['transfer', /(transfer|havaliman|airport|shuttle)/],
-  ['pets', /(evcil|k[öo]pek|kedi|\bpets?\b|\bdogs?\b|\bcats?\b)/],
+  ['pets', /(evcil|k[öo]pe[kğg]|kedi|\bpets?\b|\bdogs?\b|\bcats?\b)/],
   ['cancellation', /(iptal (politika|ko[sş]ul)|[üu]cretsiz iptal|cancell?ation)/]
 ];
-const HANDOFF = /(resepsiyon|yetkili|temsilci|insanla|canl[ıi] destek|operat[öo]r|[şs]ikayet|m[üu]d[üu]r|front ?desk|reception|human|agent|real person|complain|manager)/;
+const HANDOFF = /(rezervasyon(um|umu|u)? (iptal|de[ğg]i[sş])|iptal etmek|de[ğg]i[sş]tirmek istiyorum|[çc]al[ıi][sş]m[ıi]yor|ar[ıi]za|bozuk|\bacil\b|fatura|iade|cancel my|change my (booking|reservation|dates)|not working|broken|refund|invoice|\bbill\b|urgent|resepsiyon|yetkili|temsilci|insanla|canl[ıi] destek|operat[öo]r|[şs]ikayet|m[üu]d[üu]r|front ?desk|reception|human|agent|real person|complain|manager)/;
 const BOOKING = /(rezervasyon (yap|olu[sş]tur|iste|talep)|rezerve et|ay[ıi]rt|yer ay[ıi]r|talep olu[sş]tur|\bbook\b|booking request|make a reservation|reserve)/;
 const AVAILABILITY = /(m[üu]sait|bo[sş] oda|yer var|oda var m|fiyat|[üu]cret|ka[çc] para|ne kadar|gecelik|availab|vacan|\bprice|\brates?\b|how much|\bcost)/;
 const GREETING = /^(merhaba|selam|iyi g[üu]nler|g[üu]nayd[ıi]n|iyi ak[sş]amlar|hello|hi\b|hey\b|good (morning|afternoon|evening))/;
 const AFFIRMATIVE = /^(evet|olur|tamam|isterim|l[üu]tfen|yes|yeah|sure|ok(ay)?|please)\b/;
 const TR_HINT = /[çğıöşüÇĞİÖŞÜ]|\b(ve|bir|için|mi|mı|var|oda|kişi|gece|merhaba|lütfen|tarih|istiyorum|rezervasyon)\b/i;
-const EN_HINT = /\b(the|is|are|for|room|night|nights|people|guests|please|available|price|book|hello|hi|want|where|what|when|can|could|my|your|you|have|does|do|with)\b/i;
+const EN_HINT = /\b(the|is|are|for|rooms?|night|nights|people|ppl|guests|please|available|availability|any|thanks?|thank you|u|price|book|hello|hi|want|where|what|when|can|could|my|your|you|have|does|do|with)\b/i;
+
+/** Neither Turkish nor English (German, French, Russian, Greek...): the assistant answers in English, the closest language it speaks. */
+const OTHER_LANG = /[\u0370-\u03ff\u0400-\u04ff\u0600-\u06ff]|\b(hallo|guten|haben|zimmer|bonjour|avez|chambre|ciao|camera|hola|habitaci[oó]n|hej|hallo)\b/i;
 
 const pad = (n: number) => String(n).padStart(2, '0');
 const iso = (y: number, m: number, d: number) => `${y}-${pad(m)}-${pad(d)}`;
@@ -77,7 +80,7 @@ export function extractDates(text: string, today: string): { check_in?: string; 
   const found: string[] = [];
   const monthNames = Object.keys(MONTHS).sort((a, b) => b.length - a.length).join('|');
   // "12-15 kasım", "12 - 15 aralık 2026", "12 ile 15 kasım"
-  const rangeSameMonth = new RegExp(`(\\d{1,2})\\s*(?:-|–|ile|to|and|ve)\\s*(\\d{1,2})\\s*(${monthNames})\\b(?:\\s*(\\d{4}))?`).exec(t);
+  const rangeSameMonth = new RegExp(`(\\d{1,2})(?:\\s*(?:-|–|ile|to|and|ve)\\s*|\\s+)(\\d{1,2})\\s*(${monthNames})\\b(?:\\s*(\\d{4}))?`).exec(t);
   if (rangeSameMonth) {
     const m = MONTHS[rangeSameMonth[3]!]!;
     const y = rangeSameMonth[4] ? Number(rangeSameMonth[4]) : undefined;
@@ -119,8 +122,9 @@ export function extractDates(text: string, today: string): { check_in?: string; 
 }
 
 function extractAdults(t: string): number | undefined {
-  const m = /(\d{1,2})\s*(ki[sş]i|yeti[sş]kin|adults?|people|persons|guests|pax)\b/.exec(t);
-  if (m) return Number(m[1]);
+  const m = /(\d{1,2})\s*(ki[sş]i(?:lik)?|yeti[sş]kin|adults?|people|ppl|persons|guests|pax)\b/.exec(t);
+  const kids = /(\d{1,2})\s*([çc]ocuk|child(?:ren)?|kids?)\b/.exec(t);
+  if (m) return Number(m[1]) + (kids ? Number(kids[1]) : 0);
   const w = /(bir|iki|üç|uc|dört|dort|beş|bes|alt[ıi]|one|two|three|four|five|six)\s*(ki[sş]i|yeti[sş]kin|adults?|people|persons|guests)\b/.exec(t);
   if (w) return NUMBER_WORDS[w[1]!.replace('ı', 'ı')] ?? NUMBER_WORDS[w[1]!];
   if (/\b(e[sş]imle|iki ki[sş]ilik|for two|couple)\b/.test(t)) return 2;
@@ -144,7 +148,7 @@ function extractRoomType(t: string, roomTypes: RoomTypeHint[]): string | undefin
 export function parseGuestMessage(text: string, today: string, opts: { roomTypes?: RoomTypeHint[]; lastAssistantType?: string | null } = {}): Parsed {
   const raw = text.trim().slice(0, 2000);
   const t = raw.toLocaleLowerCase('tr-TR');
-  const lang: 'tr' | 'en' = TR_HINT.test(raw) ? 'tr' : EN_HINT.test(raw) ? 'en' : 'tr';
+  const lang: 'tr' | 'en' = TR_HINT.test(raw) && !OTHER_LANG.test(raw) ? 'tr' : EN_HINT.test(raw) || OTHER_LANG.test(raw) ? 'en' : 'tr';
   const slots: Slots = { ...extractDates(raw, today) };
   const adults = extractAdults(t);
   if (adults && adults >= 1 && adults <= 10) slots.adults = adults;
