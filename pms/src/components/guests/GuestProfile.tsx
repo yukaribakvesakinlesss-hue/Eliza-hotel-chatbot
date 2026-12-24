@@ -7,6 +7,10 @@ import { formatMoney, toCents } from '@/lib/finance/metrics';
 import { formatDate } from '@/lib/reservations/dates';
 import { RES_STATUS_LABELS } from '@/lib/i18n/reservations';
 import { GuestsHeader } from './GuestsHeader';
+import { usePreferences } from '@/components/Preferences';
+import { GUESTS_T } from '@/lib/i18n/guests';
+
+type Tx = (typeof GUESTS_T)['tr'];
 
 export type ProfileData = {
   guest: Guest;
@@ -16,24 +20,20 @@ export type ProfileData = {
   conversations: { id: string; channel: string; status: string; last_message_at: string; preview: string | null; is_demo: boolean }[];
   requests: { id: string; status: string; check_in: string; check_out: string; created_at: string }[];
 };
-const CAT: Record<string, { label: string; tone: string }> = {
-  PREFERENCE: { label: 'Tercih', tone: 'tone-blue' },
-  SPECIAL_REQUEST: { label: 'Özel istek', tone: 'tone-violet' },
-  ALERT: { label: 'Uyarı', tone: 'tone-rose' }
-};
+const CAT_TONE: Record<string, string> = { PREFERENCE: 'tone-blue', SPECIAL_REQUEST: 'tone-violet', ALERT: 'tone-rose' };
 
-async function call(id: string, body: Record<string, unknown>) {
+async function call(id: string, body: Record<string, unknown>, t: Tx) {
   try {
     const res = await fetch(`/api/guests/${id}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), cache: 'no-store' });
     const json = (await res.json().catch(() => null)) as Record<string, unknown> & { error?: { message?: string } } | null;
-    return res.ok ? { ok: true as const, data: json } : { ok: false as const, message: json?.error?.message ?? 'İşlem tamamlanamadı.' };
+    return res.ok ? { ok: true as const, data: json } : { ok: false as const, message: json?.error?.message ?? t.failed };
   } catch {
-    return { ok: false as const, message: 'Sunucuya ulaşılamadı; işlem kaydedilmedi.' };
+    return { ok: false as const, message: t.offline };
   }
 }
 
 /** Sales demo: the same actions applied to local state only (nothing leaves the browser). */
-function demoApply(d: ProfileData, body: Record<string, unknown>): { ok: true; data: ProfileData; payload?: unknown } | { ok: false; message: string } {
+function demoApply(d: ProfileData, body: Record<string, unknown>, t: Tx): { ok: true; data: ProfileData; payload?: unknown } | { ok: false; message: string } {
   const now = new Date().toISOString();
   const g = d.guest;
   switch (body.action) {
@@ -48,7 +48,7 @@ function demoApply(d: ProfileData, body: Record<string, unknown>): { ok: true; d
     }
     case 'note': {
       const body2 = String(body.body ?? '').trim();
-      if (!body2) return { ok: false, message: 'Not boş olamaz.' };
+      if (!body2) return { ok: false, message: t.emptyNote };
       return { ok: true, data: { ...d, notes: [{ id: Date.now(), organization_id: g.organization_id, guest_id: g.id, category: body.category as GuestNote['category'], body: body2.slice(0, 500), created_by: null, created_at: now, archived_at: null }, ...d.notes] } };
     }
     case 'archive_note':
@@ -56,16 +56,18 @@ function demoApply(d: ProfileData, body: Record<string, unknown>): { ok: true; d
     case 'export':
       return { ok: true, data: d, payload: { exported_at: now, demo: true, guest: g, stays: d.stays, notes: d.notes } };
     case 'anonymize':
-      if (body.confirm !== 'ANONİMLEŞTİR') return { ok: false, message: 'Onay için ANONİMLEŞTİR yazın.' };
-      if (d.stats.upcoming > 0 || d.stats.in_house > 0) return { ok: false, message: 'Aktif veya gelecek rezervasyonu olan misafir anonimleştirilemez.' };
-      return { ok: true, data: { ...d, notes: [], guest: { ...g, full_name: 'Anonim misafir', email: null, phone: null, phone_normalized: null, nationality: null, language: null, vip_note: null, marketing_consent: false, anonymized_at: now } } };
+      if (body.confirm !== 'ANONİMLEŞTİR') return { ok: false, message: t.typeConfirm };
+      if (d.stats.upcoming > 0 || d.stats.in_house > 0) return { ok: false, message: t.activeStay };
+      return { ok: true, data: { ...d, notes: [], guest: { ...g, full_name: t.anonGuest, email: null, phone: null, phone_normalized: null, nationality: null, language: null, vip_note: null, marketing_consent: false, anonymized_at: now } } };
     default:
-      return { ok: false, message: 'Bu işlem demoda kapalı.' };
+      return { ok: false, message: t.demoClosed };
   }
 }
 
 export function GuestProfile({ role, propertyCode, data: initial, demo = false }: { role: MemberRole; propertyCode: string; data: ProfileData; demo?: boolean }) {
   const router = useRouter();
+  const { lang } = usePreferences();
+  const t = GUESTS_T[lang];
   const [data, setData] = useState(initial);
   useEffect(() => setData(initial), [initial]);
   const g = data.guest;
@@ -74,18 +76,18 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
   const [busy, setBusy] = useState(false);
   const [edit, setEdit] = useState(false);
   const [confirmText, setConfirmText] = useState('');
-  const money = (v: number | string) => formatMoney(toCents(v), data.stats.currency ?? 'EUR', 'tr');
+  const money = (v: number | string) => formatMoney(toCents(v), data.stats.currency ?? 'EUR', lang);
   const anonymized = Boolean(g.anonymized_at);
 
   const run = async (body: Record<string, unknown>, done: string) => {
     if (demo) {
-      const r = demoApply(data, body);
+      const r = demoApply(data, body, t);
       if (r.ok) setData(r.data);
-      setFlash(r.ok ? { ok: true, text: `${done} (demo: yalnızca bu tarayıcıda)` } : { ok: false, text: r.message });
+      setFlash(r.ok ? { ok: true, text: `${done} ${t.demoOnly}` } : { ok: false, text: r.message });
       return r.ok ? { ok: true as const, data: null } : { ok: false as const, message: r.message };
     }
     setBusy(true);
-    const r = await call(g.id, body);
+    const r = await call(g.id, body, t);
     setBusy(false);
     setFlash(r.ok ? { ok: true, text: done } : { ok: false, text: r.message });
     if (r.ok) router.refresh();
@@ -103,12 +105,12 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
       changes.vip_level = Number(f.get('vip_level') ?? 0);
       changes.vip_note = String(f.get('vip_note') ?? '');
     }
-    const r = await run({ action: 'update', changes }, 'Profil kaydedildi');
+    const r = await run({ action: 'update', changes }, t.profileSaved);
     if (r.ok) setEdit(false);
   };
 
   const exportData = async () => {
-    const r = demo ? (() => { const x = demoApply(data, { action: 'export' }); return x.ok ? { ok: true as const, data: x.payload } : { ok: false as const, message: x.message }; })() : await call(g.id, { action: 'export' });
+    const r = demo ? (() => { const x = demoApply(data, { action: 'export' }, t); return x.ok ? { ok: true as const, data: x.payload } : { ok: false as const, message: x.message }; })() : await call(g.id, { action: 'export' }, t);
     if (!r.ok) return setFlash({ ok: false, text: r.message });
     const blob = new Blob([JSON.stringify(r.data, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
@@ -116,66 +118,66 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
     a.download = `kvkk-${g.id}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
-    setFlash({ ok: true, text: 'KVKK veri dökümü indirildi (kayıt altına alındı)' });
+    setFlash({ ok: true, text: t.exported });
   };
 
   return (
     <div className="mx-auto max-w-5xl px-3 pb-16 pt-5 sm:px-6">
-      <GuestsHeader role={role} propertyCode={propertyCode} title="Misafir profili" />
-      <Link href="/guests" className="mb-3 inline-block text-[13px] text-gold">← Misafirler</Link>
-      {demo && <p className="tone tone-amber mb-3 rounded-xl px-4 py-2.5 text-[13px]">Demo: kurgusal misafir. Konaklama ve harcama örnek otelin verisinden hesaplanır; değişiklikler yalnızca bu tarayıcıda kalır.</p>}
+      <GuestsHeader role={role} propertyCode={propertyCode} kind="profile" />
+      <Link href="/guests" className="mb-3 inline-block text-[13px] text-gold">{t.back}</Link>
+      {demo && <p className="tone tone-amber mb-3 rounded-xl px-4 py-2.5 text-[13px]">{t.demoNotice}</p>}
 
       <section className="card mb-4 p-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <h2 className="font-display text-[1.5rem] font-semibold text-ink">{g.full_name}</h2>
-            <p className="text-[13px] text-mist">{[g.email, g.phone, g.nationality, g.language?.toUpperCase()].filter(Boolean).join(' · ') || 'İletişim bilgisi yok'}</p>
+            <p className="text-[13px] text-mist">{[g.email, g.phone, g.nationality, g.language?.toUpperCase()].filter(Boolean).join(' · ') || t.noContact}</p>
             <div className="mt-2 flex flex-wrap gap-1.5 text-[12px] font-semibold">
               {g.vip_level > 0 && <span className="tone tone-amber rounded-full px-2.5 py-0.5">{'★'.repeat(g.vip_level)} VIP{g.vip_note ? ` · ${g.vip_note}` : ''}</span>}
-              <span className={`tone ${g.marketing_consent ? 'tone-green' : 'tone-slate'} rounded-full px-2.5 py-0.5`}>{g.marketing_consent ? 'Pazarlama izni var' : 'Pazarlama izni yok'}</span>
-              <span className={`tone ${g.kvkk_notice_at ? 'tone-green' : 'tone-amber'} rounded-full px-2.5 py-0.5`}>{g.kvkk_notice_at ? `KVKK aydınlatma ${new Date(g.kvkk_notice_at).toLocaleDateString('tr-TR')}` : 'KVKK aydınlatma kaydı yok'}</span>
-              {anonymized && <span className="tone tone-slate rounded-full px-2.5 py-0.5">Anonimleştirildi {new Date(g.anonymized_at!).toLocaleDateString('tr-TR')}</span>}
+              <span className={`tone ${g.marketing_consent ? 'tone-green' : 'tone-slate'} rounded-full px-2.5 py-0.5`}>{g.marketing_consent ? t.consentYes : t.consentNo}</span>
+              <span className={`tone ${g.kvkk_notice_at ? 'tone-green' : 'tone-amber'} rounded-full px-2.5 py-0.5`}>{g.kvkk_notice_at ? `${t.noticeAt} ${new Date(g.kvkk_notice_at).toLocaleDateString(t.locale)}` : t.noticeNone}</span>
+              {anonymized && <span className="tone tone-slate rounded-full px-2.5 py-0.5">{t.anonymizedAt} {new Date(g.anonymized_at!).toLocaleDateString(t.locale)}</span>}
             </div>
           </div>
-          {!anonymized && <button type="button" className="btn-line min-h-[44px]" onClick={() => setEdit((v) => !v)}>{edit ? 'Vazgeç' : 'Düzenle'}</button>}
+          {!anonymized && <button type="button" className="btn-line min-h-[44px]" onClick={() => setEdit((v) => !v)}>{edit ? t.cancel : t.edit}</button>}
         </div>
         {edit && (
           <form onSubmit={saveProfile} className="mt-4 grid gap-2 sm:grid-cols-2">
-            <input name="full_name" defaultValue={g.full_name} className="field min-h-[44px]" placeholder="Ad soyad" />
-            <input name="email" defaultValue={g.email ?? ''} className="field min-h-[44px]" placeholder="E-posta" />
-            <input name="phone" defaultValue={g.phone ?? ''} className="field min-h-[44px]" placeholder="Telefon" />
-            <input name="nationality" defaultValue={g.nationality ?? ''} className="field min-h-[44px]" placeholder="Uyruk" />
-            <input name="language" defaultValue={g.language ?? ''} className="field min-h-[44px]" placeholder="Dil (tr, en …)" />
+            <input name="full_name" defaultValue={g.full_name} className="field min-h-[44px]" placeholder={t.phName} />
+            <input name="email" defaultValue={g.email ?? ''} className="field min-h-[44px]" placeholder={t.phEmail} />
+            <input name="phone" defaultValue={g.phone ?? ''} className="field min-h-[44px]" placeholder={t.phPhone} />
+            <input name="nationality" defaultValue={g.nationality ?? ''} className="field min-h-[44px]" placeholder={t.phNationality} />
+            <input name="language" defaultValue={g.language ?? ''} className="field min-h-[44px]" placeholder={t.phLanguage} />
             {manager && (
               <>
                 <select name="vip_level" defaultValue={g.vip_level} className="field min-h-[44px]">
-                  <option value={0}>VIP değil</option><option value={1}>★ VIP</option><option value={2}>★★ VIP</option><option value={3}>★★★ VIP</option>
+                  <option value={0}>{t.notVip}</option><option value={1}>★ VIP</option><option value={2}>★★ VIP</option><option value={3}>★★★ VIP</option>
                 </select>
-                <input name="vip_note" defaultValue={g.vip_note ?? ''} className="field min-h-[44px] sm:col-span-2" placeholder="VIP notu" />
+                <input name="vip_note" defaultValue={g.vip_note ?? ''} className="field min-h-[44px] sm:col-span-2" placeholder={t.phVipNote} />
               </>
             )}
-            <button type="submit" disabled={busy} className="btn-gold min-h-[48px] sm:col-span-2">Kaydet</button>
+            <button type="submit" disabled={busy} className="btn-gold min-h-[48px] sm:col-span-2">{t.save}</button>
           </form>
         )}
       </section>
 
       <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <Stat label="Konaklama" value={String(data.stats.stays)} sub={`${data.stats.nights} gece`} />
-        <Stat label="Toplam harcama" value={money(data.stats.total_spend)} sub="vergi dahil, folyodan" />
-        <Stat label="Yaklaşan" value={String(data.stats.upcoming + data.stats.in_house)} sub={data.stats.in_house ? 'şu an otelde' : ''} />
-        <Stat label="İptal / gelmedi" value={`${data.stats.cancellations} / ${data.stats.no_shows}`} sub={data.stats.last_stay ? `son konaklama ${formatDate(data.stats.last_stay)}` : ''} />
+        <Stat label={t.stays} value={String(data.stats.stays)} sub={`${data.stats.nights} ${t.nights}`} />
+        <Stat label={t.spend} value={money(data.stats.total_spend)} sub={t.spendSub} />
+        <Stat label={t.upcoming} value={String(data.stats.upcoming + data.stats.in_house)} sub={data.stats.in_house ? t.inHouse : ''} />
+        <Stat label={t.cancelNoShow} value={`${data.stats.cancellations} / ${data.stats.no_shows}`} sub={data.stats.last_stay ? `${t.lastStay} ${formatDate(data.stats.last_stay)}` : ''} />
       </div>
 
       <div className="grid gap-4 lg:grid-cols-2">
         <section className="card p-4">
-          <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">Tercihler ve özel istekler</h3>
+          <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">{t.notesTitle}</h3>
           <ul className="mb-3 space-y-1.5">
-            {data.notes.length === 0 && <li className="text-[13px] text-mist">Not yok.</li>}
+            {data.notes.length === 0 && <li className="text-[13px] text-mist">{t.noNotes}</li>}
             {data.notes.map((n) => (
               <li key={n.id} className="flex items-start gap-2 text-[13.5px]">
-                <span className={`tone ${CAT[n.category]?.tone} rounded px-1.5 text-[11px] font-semibold`}>{CAT[n.category]?.label}</span>
+                <span className={`tone ${CAT_TONE[n.category]} rounded px-1.5 text-[11px] font-semibold`}>{t.cat[n.category]}</span>
                 <span className="flex-1 text-ink">{n.body}</span>
-                {!anonymized && <button type="button" disabled={busy} className="text-[12px] text-mist hover:text-rose-400" onClick={() => run({ action: 'archive_note', noteId: n.id }, 'Not kaldırıldı')}>Kaldır</button>}
+                {!anonymized && <button type="button" disabled={busy} className="text-[12px] text-mist hover:text-rose-400" onClick={() => run({ action: 'archive_note', noteId: n.id }, t.noteRemoved)}>{t.remove}</button>}
               </li>
             ))}
           </ul>
@@ -184,25 +186,25 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
               e.preventDefault();
               const form = e.currentTarget;
               const f = new FormData(form);
-              const r = await run({ action: 'note', category: f.get('category'), body: f.get('body') }, 'Not eklendi');
+              const r = await run({ action: 'note', category: f.get('category'), body: f.get('body') }, t.noteAdded);
               if (r.ok) form.reset();
             }}>
               <select name="category" className="field min-h-[44px] w-auto">
-                <option value="PREFERENCE">Tercih</option><option value="SPECIAL_REQUEST">Özel istek</option><option value="ALERT">Uyarı</option>
+                <option value="PREFERENCE">{t.cat.PREFERENCE}</option><option value="SPECIAL_REQUEST">{t.cat.SPECIAL_REQUEST}</option><option value="ALERT">{t.cat.ALERT}</option>
               </select>
-              <input name="body" required maxLength={500} className="field min-h-[44px] flex-1" placeholder="Örn. yüksek kat, glutensiz kahvaltı" />
-              <button type="submit" disabled={busy} className="btn-gold min-h-[44px]">Ekle</button>
+              <input name="body" required maxLength={500} className="field min-h-[44px] flex-1" placeholder={t.phNote} />
+              <button type="submit" disabled={busy} className="btn-gold min-h-[44px]">{t.add}</button>
             </form>
           )}
         </section>
 
         <section className="card p-4">
-          <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">İletişim geçmişi</h3>
+          <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">{t.contactTitle}</h3>
           <ul className="space-y-2 text-[13px]">
-            {data.conversations.length === 0 && <li className="text-mist">Mesaj geçmişi yok.</li>}
+            {data.conversations.length === 0 && <li className="text-mist">{t.noMessages}</li>}
             {data.conversations.map((c) => (
               <li key={c.id} className="rounded-lg border border-silver/10 px-3 py-2">
-                <p className="font-semibold text-ink">{c.channel}{c.is_demo ? ' · DEMO' : ''} · {new Date(c.last_message_at).toLocaleString('tr-TR', { dateStyle: 'short', timeStyle: 'short' })}</p>
+                <p className="font-semibold text-ink">{c.channel}{c.is_demo ? ' · DEMO' : ''} · {new Date(c.last_message_at).toLocaleString(t.locale, { dateStyle: 'short', timeStyle: 'short' })}</p>
                 <p className="truncate text-mist">{c.preview}</p>
               </li>
             ))}
@@ -211,19 +213,19 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
       </div>
 
       <section className="card mt-4 p-4">
-        <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">Konaklama geçmişi</h3>
+        <h3 className="mb-2 font-display text-[15px] font-semibold text-ink">{t.staysTitle}</h3>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[520px] text-left text-[13px]">
-            <thead><tr className="text-[11px] uppercase tracking-wider text-mist"><th className="py-1.5">Rez.</th><th>Tarih</th><th>Oda</th><th>Kanal</th><th>Durum</th><th className="text-right">Harcama</th></tr></thead>
+            <thead><tr className="text-[11px] uppercase tracking-wider text-mist"><th className="py-1.5">{t.thRes}</th><th>{t.thDate}</th><th>{t.thRoom}</th><th>{t.thChannel}</th><th>{t.thStatus}</th><th className="text-right">{t.thSpend}</th></tr></thead>
             <tbody>
-              {data.stays.length === 0 && <tr><td colSpan={6} className="py-2 text-mist">Konaklama yok.</td></tr>}
+              {data.stays.length === 0 && <tr><td colSpan={6} className="py-2 text-mist">{t.noStays}</td></tr>}
               {data.stays.map((s) => (
                 <tr key={s.id} className="border-t border-silver/[0.06]">
                   <td className="py-1.5 text-ink">{s.code}</td>
                   <td className="text-ink">{formatDate(s.check_in)} – {formatDate(s.check_out)}</td>
                   <td className="text-ink">{s.room}</td>
                   <td className="text-mist">{s.channel}</td>
-                  <td className="text-ink">{RES_STATUS_LABELS.tr[s.status] ?? s.status}</td>
+                  <td className="text-ink">{RES_STATUS_LABELS[lang][s.status] ?? s.status}</td>
                   <td className="text-right tabular-nums text-ink">{money(s.spend)}</td>
                 </tr>
               ))}
@@ -233,25 +235,25 @@ export function GuestProfile({ role, propertyCode, data: initial, demo = false }
       </section>
 
       <section className="card mt-4 p-4">
-        <h3 className="mb-1 font-display text-[15px] font-semibold text-ink">KVKK</h3>
-        <p className="mb-3 text-[12.5px] text-mist">Misafir verisini yalnızca sahip, müdür ve resepsiyon görür; profil görüntüleme, değişiklik, dışa aktarma ve anonimleştirme kayıt altına alınır. Saklama süresi işletme ayarıdır (varsayılan 36 ay). Hukuki uygunluk için KVKK danışmanınızın onayı gerekir.</p>
+        <h3 className="mb-1 font-display text-[15px] font-semibold text-ink">{t.privacyTitle}</h3>
+        <p className="mb-3 text-[12.5px] text-mist">{t.privacyText}</p>
         {!anonymized && (
           <div className="flex flex-wrap gap-2">
-            {!g.kvkk_notice_at && <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={() => run({ action: 'update', changes: { kvkk_notice: true } }, 'Aydınlatma metni verildi olarak işaretlendi')}>Aydınlatma metni verildi</button>}
-            <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={() => run({ action: 'update', changes: { marketing_consent: !g.marketing_consent } }, g.marketing_consent ? 'Pazarlama izni geri alındı' : 'Pazarlama izni kaydedildi')}>
-              {g.marketing_consent ? 'Pazarlama iznini geri al' : 'Pazarlama izni kaydet'}
+            {!g.kvkk_notice_at && <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={() => run({ action: 'update', changes: { kvkk_notice: true } }, t.noticeMarked)}>{t.noticeGiven}</button>}
+            <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={() => run({ action: 'update', changes: { marketing_consent: !g.marketing_consent } }, g.marketing_consent ? t.consentRevoked : t.consentSaved)}>
+              {g.marketing_consent ? t.revokeConsent : t.saveConsent}
             </button>
-            {manager && <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={exportData}>Veri dökümünü indir (JSON)</button>}
+            {manager && <button type="button" disabled={busy} className="btn-line min-h-[44px]" onClick={exportData}>{t.download}</button>}
           </div>
         )}
         {manager && !anonymized && (
           <div className="mt-4 rounded-xl border border-rose-400/30 p-3">
-            <p className="text-[13px] font-semibold text-rose-400">Anonimleştir (silme talebi)</p>
-            <p className="mb-2 text-[12px] text-mist">Ad, iletişim bilgileri, notlar ve misafir mesajları kalıcı olarak silinir; rezervasyonlar ve muhasebe kayıtları yasal saklama için anonim olarak kalır. Geri alınamaz.</p>
+            <p className="text-[13px] font-semibold text-rose-400">{t.anonTitle}</p>
+            <p className="mb-2 text-[12px] text-mist">{t.anonText}</p>
             <div className="flex flex-wrap gap-2">
-              <input value={confirmText} onChange={(e) => setConfirmText(e.target.value)} className="field min-h-[44px] flex-1" placeholder='Onay için "ANONİMLEŞTİR" yazın' />
+              <input value={confirmText} onChange={(e) => setConfirmText(e.target.value)} className="field min-h-[44px] flex-1" placeholder={t.phConfirm} />
               <button type="button" disabled={busy || confirmText !== 'ANONİMLEŞTİR'} className="btn-line min-h-[44px] border-rose-400/50 text-rose-400"
-                onClick={() => run({ action: 'anonymize', confirm: confirmText }, 'Misafir anonimleştirildi')}>Anonimleştir</button>
+                onClick={() => run({ action: 'anonymize', confirm: confirmText }, t.anonymized)}>{t.anonymize}</button>
             </div>
           </div>
         )}

@@ -1,9 +1,12 @@
 'use client';
 import type { MemberRole } from '@/types/database';
 import { AppNav } from '@/components/AppNav';
-import { PreferenceToggles } from '@/components/Preferences';
+import { PreferenceToggles, usePreferences } from '@/components/Preferences';
+import { GUESTS_T } from '@/lib/i18n/guests';
 
-export function GuestsHeader({ role, propertyCode, title = 'Misafirler' }: { role: MemberRole; propertyCode: string; title?: string }) {
+export function GuestsHeader({ role, propertyCode, kind = 'list', title: custom }: { role: MemberRole; propertyCode: string; kind?: 'list' | 'profile'; title?: string }) {
+  const { lang } = usePreferences();
+  const title = custom ?? (kind === 'profile' ? GUESTS_T[lang].profileTitle : GUESTS_T[lang].title);
   return (
     <>
       <header className="mb-4 flex flex-wrap items-end justify-between gap-3">
