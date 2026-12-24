@@ -29,6 +29,8 @@
 <script>try{if(!sessionStorage.getItem('axonFirst')){var q=new URLSearchParams(location.search),r='';try{var u=new URL(document.referrer);if(u.host!==location.host)r=u.host}catch(e){}sessionStorage.setItem('axonFirst',JSON.stringify({p:location.pathname,r:r,s:q.get('utm_source')||'',m:q.get('utm_medium')||'',c:q.get('utm_campaign')||''}))}}catch(e){}</script>
 <link rel="stylesheet" href="assets/site.css?v=__VER__">
 <script type="application/ld+json">__JSONLD__</script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="bg-navy-950 font-sans text-mist antialiased selection:bg-gold/30 selection:text-ink">
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-gold focus:px-4 focus:py-2 focus:text-navy-950" data-tr="İçeriğe geç">Skip to content</a>
@@ -1059,6 +1061,19 @@
 <script src="assets/app.js?v=__JSVER__" defer></script>
 <script src="assets/systems.js?v=__SYSVER__" defer></script>
 <script src="assets/personal.js?v=__PAVER__" defer></script>
-<script type="module" src="assets/synapse.js?v=__SYNVER__"></script>
+<script>
+/* The 3D hero is heavy: show the still illustration first and load the scene only after the page is ready (desktop) or on the first touch/scroll (phones). */
+(function () {
+  var src = 'assets/synapse.js?v=__SYNVER__', done = false;
+  function go() { if (done) return; done = true; var s = document.createElement('script'); s.type = 'module'; s.src = src; document.body.appendChild(s); }
+  var phone = matchMedia('(max-width: 767px), (pointer: coarse)').matches;
+  if (phone) {
+    ['pointerdown', 'touchstart', 'scroll', 'keydown'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }); });
+  } else {
+    var idle = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1) })(go, { timeout: 2500 }); };
+    if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });
+  }
+})();
+</script>
 </body>
 </html>
