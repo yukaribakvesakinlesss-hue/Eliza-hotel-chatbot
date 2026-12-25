@@ -332,6 +332,17 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Not: her villanın kendi havuzu, bahçesi ve mutfağı var. Zaten bir motor kullanıyorlar; PMS + asistan açısıyla yüz yüze konuşulabilir.
 - WhatsApp: numara sitede doğrulanmadı → yüz yüze ziyaret
 
+## 25 Aralık eklenenler (henüz temas yok)
+
+#### Canggu
+### Padi Villa Canggu (B)
+- Adres: Jl Uma Desa, Canggu · Harita: https://www.google.com/maps/search/?api=1&query=Padi%20Villa%20Canggu%2C%20Jl%20Uma%20Desa%2C%20Canggu%2C%20Bali
+- Site: https://www.padivillacanggu.com
+- Oda: bilinmiyor (Villa Garden View, Suite Garden View, Deluxe Balcony; yeni villalar yapım aşamasında) · Rezervasyon motoru: VAR (GuestPro)
+- E-posta (sitede): book.padivillascanggu@gmail.com · risk: DÜŞÜK (motor olduğu için mail adayı yapılmadı)
+- Not: Telefon +62 818-0543-1654. Sitede Padi Restaurant & Bar, havuz ve spor salonu var. Footer'da griyasanthivilla.com bağlantısı var: aynı sahibe ait başka bir tesis olabilir, ziyarette sorulmalı.
+- WhatsApp: https://wa.me/6281805431654?text=Hi%20Padi%20Villa%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20villas%20and%20suites%20looking%20over%20the%20rice%20fields%20on%20Jl%20Uma%20Desa%2C%20with%20the%20Padi%20restaurant%20on%20site%2C%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
@@ -340,3 +351,4 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - The Stay Berawa (2 villa), The Daun Canggu (alan adı park), Pererenan Nengah (site çalışmıyor), Puspa/Jezica/Bima Sakti/Kencana (yalnızca Instagram/Facebook), Umalas Retreat/Ecosfera/Papillon (villa veya büyük), Pondok Yogi (YÜKSEK risk). 22.12.
 - Casa Batu Mejan (2 villa), Swarga Suites (Marclan Collection), D'Canggu Homestay ve Bali Laksita (e-posta yalnızca Facebook'ta), Tamu Seseh (lüks villa), Widi Homestay (bölge dışı), Canggu Loft Studio (site açılmadı), Pondok Canggu, Kakol (site yok). 23.12.
 - Antana (GuestPro), Jati Homestay (ReserveOnline), Joglo Organik ve Green Lander (Hotel Link motoru), Uluwatu Desa (Bookandlink sitesi), Kubu Wana (kendi sitesi doğrulanamadı). 24.12.
+- Magia de Uma (GS Collection grubu, SynXis motoru), Gangga Homestay Pererenan (site bir otel işletme şirketine, Gangga Experience'a yönleniyor), Caroline Guest House (alan adı başka bir işe ait), Sari Homestay (Yogyakarta, bölge dışı). 25.12.
