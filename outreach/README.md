@@ -15,7 +15,17 @@ Email texts: `templates.md`.
 7. Lower priority if the site already has a chatbot or live chat; a plain WhatsApp link is a good sign
    (messages wait for a person).
 
-## Rules
+## Greece targeting (from 26 Dec 2026)
+- Who: boutique hotels of 15–50 rooms, apart hotels, villa rental companies (multi-property → Kurumsal),
+  places with a small or no 24h reception, hotels taking bookings over WhatsApp, hotels with many foreign guests.
+- 50–100 rooms only once our Booking.com/Expedia connection is live; until then skip them.
+- A booking engine on the site is NOT a reason to skip a Greek hotel. Pitch: "alongside your current system:
+  a 24/7 WhatsApp assistant in every language and one inbox". Never claim we replace their channel manager.
+- Multilingual: the WhatsApp assistant answers guests in any language; the PMS screens are Turkish/English
+  only. Never promise a Greek panel.
+- Hotel-domain addresses (info@hotel.gr) stay MEDIUM/HIGH: no email. Prepare a WhatsApp or phone draft instead
+  (sent only when the user says "gönder").
+
 - **Before any email (draft or send) run** `python3 outreach/tools/mail_kontrol.py <address>`.
   Only LOW (DÜŞÜK) addresses get an email. MEDIUM/HIGH → WhatsApp or phone instead, never email.
   In practice only the hotel's Gmail/Hotmail/Yahoo/Yandex address is LOW. Any address on the hotel's

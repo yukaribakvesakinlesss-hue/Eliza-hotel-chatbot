@@ -9,6 +9,10 @@ Kullanıcı teknik değil; komut gerekiyorsa sen yaz, ne yaptığını tek cüml
 ## Ne satıyoruz
 AXON PMS: küçük ve butik oteller için otel yönetim sistemi + 7/24 WhatsApp/e-posta asistanı.
 Hedef: Türkiye'deki küçük oteller ve pansiyonlar (yaklaşık 40 odadan az, zincir olmayan).
+Yunanistan hedefi (26 Aralık 2026'dan itibaren): 15–50 odalı butik oteller, apart oteller, villa kiralama şirketleri (birden fazla tesis → Kurumsal),
+resepsiyonu sınırlı işletmeler, WhatsApp'tan rezervasyon alanlar, çok dilli misafir desteğine ihtiyacı olanlar. 50–100 oda: Booking/Expedia bağlantısı canlı olana kadar yazma.
+Yunanistan'da sitede rezervasyon motoru olması eleme sebebi değil; "mevcut sisteminizin yanında 7/24 WhatsApp asistanı ve tek gelen kutusu" diye yaklaş, kanal yöneticisinin yerini aldığımızı söyleme.
+Panel yalnızca Türkçe/İngilizce; Yunanca panel sözü verme. Otelin kendi alan adlı adresine (info@otel.gr) mail atma; WhatsApp/telefon taslağı hazırla.
 
 Fiyatlar (KDV hariç, o günün kuruyla TL fatura; yıllık peşin ödemede 12 ay yerine 10 ay):
 | Paket | Aylık | İçerik |
