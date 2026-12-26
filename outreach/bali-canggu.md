@@ -343,6 +343,44 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Not: Telefon +62 818-0543-1654. Sitede Padi Restaurant & Bar, havuz ve spor salonu var. Footer'da griyasanthivilla.com bağlantısı var: aynı sahibe ait başka bir tesis olabilir, ziyarette sorulmalı.
 - WhatsApp: https://wa.me/6281805431654?text=Hi%20Padi%20Villa%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20Your%20villas%20and%20suites%20looking%20over%20the%20rice%20fields%20on%20Jl%20Uma%20Desa%2C%20with%20the%20Padi%20restaurant%20on%20site%2C%20caught%20my%20eye.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
 
+## 26 Aralık eklenenler (henüz temas yok)
+
+#### Pererenan
+### Ohana Retreat Bali (A)
+- Adres: Pererenan (sokak adresi sitede yok) · Harita: https://www.google.com/maps/search/?api=1&query=Ohana%20Retreat%20Bali%2C%20Pererenan%2C%20Bali
+- Site: https://www.ohanaretreatbali.com
+- Oda: 8 (sitede "Just 8 rooms", en fazla 24 misafir) · Rezervasyon motoru: Yok (iletişim formu + WhatsApp)
+- E-posta (sitede): sitede yok
+- Not: Çatı katında gün batımı manzaralı bar; uzun süreli kiralama da yapıyor. Sitedeki sohbet balonu WhatsApp'a yönlendiriyor (bot değil).
+- WhatsApp: https://wa.me/6282247976327?text=Hi%20Ohana%20Retreat%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20came%20across%20Ohana%20Retreat%20in%20Pererenan%2C%20just%208%20rooms%20with%20a%20rooftop%20bar%20for%20the%20sunset.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Seminyak
+### Uma Karan (B)
+- Adres: Jalan Bidadari III/8, Seminyak · Harita: https://www.google.com/maps/search/?api=1&query=Uma%20Karan%2C%20Jalan%20Bidadari%20III/8%2C%20Seminyak%2C%20Bali
+- Site: https://umakaran.com
+- Oda: 10 (30 m², 15 m havuz) · Rezervasyon motoru: VAR (TheBookingButton / SiteMinder)
+- E-posta (sitede): reservation.umakaran@gmail.com · risk: DÜŞÜK (motor olduğu için mail adayı yapılmadı)
+- Not: Telefon +62 819-9707-7788 (WhatsApp olduğu sitede yazmıyor). Zaten bir motor kullanıyorlar; PMS + asistan açısıyla yüz yüze konuşulabilir.
+- WhatsApp: https://wa.me/6281997077788?text=Hi%20Uma%20Karan%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20came%20across%20Uma%20Karan%20in%20Seminyak%2C%20ten%20rooms%20opening%20onto%20a%2015-metre%20pool%20and%20garden.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Ubud (bölge dışı yedek)
+### Four Elements Villas (C)
+- Adres: Jl. Katik Lantang, Singakerta, Ubud · Harita: https://www.google.com/maps/search/?api=1&query=Four%20Elements%20Villas%2C%20Jl.%20Katik%20Lantang%2C%20Singakerta%2C%20Ubud%2C%20Bali
+- Site: https://fourelementsvillas.com
+- Oda: 4 villa (her birinde sonsuzluk havuzu; 1-2 yatak odalı) · Rezervasyon motoru: Yok (WhatsApp)
+- E-posta (sitede): stay@fourelementsvillas.com · risk: ORTA
+- Not: Canggu'ya uzak (yaklaşık 1 saat); Ubud'a gidilirse uğranabilir.
+- WhatsApp: https://wa.me/6282259681056?text=Hi%20Four%20Elements%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20came%20across%20Four%20Elements%20Villas%20in%20Singakerta%2C%20four%20villas%20each%20with%20its%20own%20infinity%20pool.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
+#### Uluwatu (bölge dışı yedek)
+### Toraja Bambu Boutique Villas (C)
+- Adres: Jalan Umpeng Sari No.2, Uluwatu · Harita: https://www.google.com/maps/search/?api=1&query=Toraja%20Bambu%20Boutique%20Villas%2C%20Jalan%20Umpeng%20Sari%20No.2%2C%20Uluwatu%2C%20Bali
+- Site: https://torajabambu.com
+- Oda: villa sayısı sitede net değil (en az 6 villa listeleniyor) · Rezervasyon motoru: Yok ("Book Now" WhatsApp'a gidiyor)
+- E-posta (sitede): sitede yok
+- Not: Padang Padang plajına 1 km. Canggu'ya uzak.
+- WhatsApp: https://wa.me/6281139610191?text=Hi%20Toraja%20Bambu%20team%2C%20I%27m%20G%C3%BClcan%20from%20AXON%20Systems.%20I%20came%20across%20Toraja%20Bambu%20in%20Uluwatu%2C%20boutique%20villas%20one%20kilometre%20from%20Padang%20Padang.%20We%20build%20AXON%20PMS%2C%20a%20simple%20hotel%20management%20system%20for%20small%20hotels%3A%20one%20calendar%20so%20a%20room%20can%27t%20be%20sold%20twice%2C%20check-in/out%2C%20room%20status%20and%20housekeeping%20on%20one%20screen%2C%20and%20instant%20WhatsApp%20replies%20in%20the%20guest%27s%20language.%20I%27m%20based%20in%20Canggu%20until%2014%20January%20and%20could%20drop%20by%20to%20show%20it%20on%20your%20own%20rooms.%20If%20you%27re%20not%20interested%2C%20just%20reply%20%22no%22%20and%20I%20won%27t%20write%20again.
+
 ## Elenenler
 - Siroco Uluwatu: bir otel grubuna bağlı (Agmakina Group), sitede e-posta yok.
 - Putu's Paradise (Ubud): kendi sitesi yok; Ubud Ku ile aynı sokakta, Ubud'a gidilirse uğranabilir.
@@ -352,3 +390,4 @@ Mail yalnızca güvenli (DÜŞÜK) adreslere: Sun Homestay ve Ubud Ku (20.12'de 
 - Casa Batu Mejan (2 villa), Swarga Suites (Marclan Collection), D'Canggu Homestay ve Bali Laksita (e-posta yalnızca Facebook'ta), Tamu Seseh (lüks villa), Widi Homestay (bölge dışı), Canggu Loft Studio (site açılmadı), Pondok Canggu, Kakol (site yok). 23.12.
 - Antana (GuestPro), Jati Homestay (ReserveOnline), Joglo Organik ve Green Lander (Hotel Link motoru), Uluwatu Desa (Bookandlink sitesi), Kubu Wana (kendi sitesi doğrulanamadı). 24.12.
 - Magia de Uma (GS Collection grubu, SynXis motoru), Gangga Homestay Pererenan (site bir otel işletme şirketine, Gangga Experience'a yönleniyor), Caroline Guest House (alan adı başka bir işe ait), Sari Homestay (Yogyakarta, bölge dışı). 25.12.
+- House of Winds Umalas (Hospitable motoru, 4 villa), Villa Bulan Bali (Jimbaran, booknpay motoru), Sardja Uluwatu (SiteMinder), Domisili Villa Canggu (ReserveOnline motoru, Fays Hospitality yönetiminde), Anora Living (Ketewel/Sanur, bölge dışı, Booking'e yönlendiriyor), Brekele Berawa Beach House ve The Clifton Canggu (site açılmadı), Cozy Umalas (alan adı park), Leo Homestay (weebly sitesi, içerik doğrulanamadı). 26.12.
