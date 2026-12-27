@@ -17,6 +17,7 @@
  */
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import type { AriItem, OtaChannel } from '@/types/database';
+import { HotelRunnerAdapter, hotelRunnerConfigured } from './hotelrunner';
 
 type Env = Record<string, string | undefined>;
 export type PushResult = { id: number; result: 'SENT' | 'DEMO' | 'RETRY' | 'REJECTED'; error?: string; available?: number; rate?: number | null; closed?: boolean };
@@ -149,8 +150,14 @@ export class ExpediaAdapter implements OtaAdapter {
   }
 }
 
+/**
+ * Direct partner credentials win; otherwise, when the hotel uses HotelRunner as its channel manager,
+ * availability and rates go through HotelRunner (see hotelrunner.ts).
+ */
 export function otaAdapterFor(channel: OtaChannel, env: Env = process.env, fetcher: typeof fetch = fetch): OtaAdapter {
-  return channel === 'BOOKING' ? new BookingComAdapter(env, fetcher) : new ExpediaAdapter(env, fetcher);
+  const direct = channel === 'BOOKING' ? new BookingComAdapter(env, fetcher) : new ExpediaAdapter(env, fetcher);
+  if (direct.live || !hotelRunnerConfigured(env)) return direct;
+  return new HotelRunnerAdapter(channel, env, fetcher);
 }
 
 // ---------------------------------------------------------------------

@@ -5,7 +5,8 @@
  */
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { AriItem, Database, OtaChannel } from '@/types/database';
-import { otaAdapterFor, type PushResult } from './adapters';
+import { otaAdapterFor, otaWebhookTarget, type PushResult } from './adapters';
+import { confirmHotelRunnerDelivery, fetchHotelRunnerReservations, hotelRunnerConfigured, mapHotelRunnerReservation } from './hotelrunner';
 import { adapterFor, webhookTarget } from '@/lib/inbox/adapters';
 import { log } from '@/lib/log';
 
@@ -16,7 +17,42 @@ const BATCH = 100;
 export type SyncSummary = {
   retried: number; retriedOk: number; claimed: number;
   sent: number; demo: number; retry: number; rejected: number; errors: string[];
+  /** HotelRunner: reservations pulled / stored / left at HotelRunner (unknown channel or invalid) */
+  pulled?: number; pulledStored?: number; pulledSkipped?: number;
 };
+
+/**
+ * Pulls undelivered reservations from HotelRunner, stores each through the same checked database entry point as the
+ * webhook (ota_ingest_event: idempotent by event id), and confirms delivery only after the database stored it.
+ * A reservation from a channel AXON does not know stays undelivered at HotelRunner and is reported.
+ */
+export async function pullHotelRunner(supabase: Client, s: SyncSummary, env: Env = process.env, fetcher: typeof fetch = fetch) {
+  const target = otaWebhookTarget(env);
+  if (!hotelRunnerConfigured(env) || !target || !env.OTA_SYNC_SECRET) return;
+  const got = await fetchHotelRunnerReservations(env, fetcher);
+  if (!got.ok) { s.errors.push(got.error); return; }
+  s.pulled = got.list.length; s.pulledStored = 0; s.pulledSkipped = 0;
+  for (const raw of got.list) {
+    const r = mapHotelRunnerReservation(raw);
+    if (!r.event || !r.channel) {
+      s.pulledSkipped++;
+      if (r.error && s.errors.length < 5 && !s.errors.includes(r.error)) s.errors.push(`HotelRunner: ${r.error}`);
+      continue;
+    }
+    const { data, error } = await supabase.rpc('ota_ingest_event', {
+      p_org_slug: target.orgSlug, p_property_code: target.propertyCode, p_channel: r.channel, p_secret: env.OTA_SYNC_SECRET,
+      p_event: r.event as unknown as Record<string, unknown>
+    });
+    if (error || !data) {
+      s.pulledSkipped++;
+      log('error', 'hotelrunner_ingest_failed', { messageUid: r.messageUid, code: error?.message.split(':')[0] });
+      continue;
+    }
+    // stored (processed or queued for staff attention in AXON): HotelRunner may stop re-delivering it
+    if (await confirmHotelRunnerDelivery(env, r.messageUid, data.reservation_id, fetcher)) s.pulledStored++;
+    else s.errors.push('HotelRunner: delivery confirmation failed (will be pulled again; ingest is idempotent)');
+  }
+}
 
 export async function runChannelSync(supabase: Client, propertyId: string, secret: string | null, env: Env = process.env,
   fetcher: typeof fetch = fetch): Promise<SyncSummary> {
@@ -59,6 +95,7 @@ export async function runChannelSync(supabase: Client, propertyId: string, secre
       if (saved.error) throw new Error(saved.error.message);
     }
   }
+  await pullHotelRunner(supabase, s, env, fetcher);
   if (s.retry || s.rejected) log('warn', 'ota_push_problems', { propertyId, retry: s.retry, rejected: s.rejected, errors: s.errors });
   return s;
 }

@@ -78,3 +78,27 @@ export function buildKbsList(date: string, stays: KbsStay[], guests: KbsGuest[],
     departures: stays.filter((s) => s.check_out === date && LEAVING.includes(s.status)).map(row).sort(byRoom)
   };
 }
+
+/** A cell that a spreadsheet would run as a formula (=, +, -, @, tab, CR) is prefixed with an apostrophe. */
+const cell = (v: string | number) => {
+  let s = String(v ?? '');
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+  return /[";\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+};
+
+/**
+ * The day's list as a CSV file (Excel, Turkish locale: ";" separated, UTF-8 with BOM), one line per guest name.
+ * Empty "Kimlik / pasaport no" column is filled at the desk from the document; nothing is stored here.
+ */
+export function kbsCsv(list: KbsList): string {
+  const head = ['İşlem', 'Tarih', 'Oda', 'Rezervasyon', 'Ad soyad', 'Uyruk', 'Belge', 'Kimlik / pasaport no', 'Kişi', 'Giriş', 'Çıkış'];
+  const lines = [head.map(cell).join(';')];
+  const add = (kind: string, r: KbsRow) => {
+    const names = r.names.length ? r.names : ['(isim girilmemiş)'];
+    const doc = r.citizen === true ? 'T.C. kimlik' : r.citizen === false ? 'Pasaport' : 'Uyruk sorulacak';
+    for (const n of names) lines.push([kind, list.date, r.room, r.code, n, r.nationality ?? '', doc, '', r.people, r.checkIn, r.checkOut].map(cell).join(';'));
+  };
+  for (const r of list.arrivals) add('Giriş', r);
+  for (const r of list.departures) add('Çıkış', r);
+  return `\uFEFF${lines.join('\r\n')}\r\n`;
+}

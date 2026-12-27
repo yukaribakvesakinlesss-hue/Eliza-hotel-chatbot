@@ -1,6 +1,6 @@
 'use client';
 import type { MemberRole } from '@/types/database';
-import type { KbsList, KbsRow } from '@/lib/kbs/list';
+import { kbsCsv, type KbsList, type KbsRow } from '@/lib/kbs/list';
 import { formatDate } from '@/lib/reservations/dates';
 import { GuestsHeader } from '@/components/guests/GuestsHeader';
 import { usePreferences } from '@/components/Preferences';
@@ -13,7 +13,7 @@ const T = {
     room: 'Oda', guest: 'Misafir', doc: 'Uyruk / belge', people: 'Kişi', checkIn: 'Giriş', checkOut: 'Çıkış', state: 'Durum', noName: 'İsim girilmemiş',
     title: 'KBS listesi', demo: 'Demo: kurgusal misafirler (örnek otel).',
     intro: "Kimlik Bildirim Sistemi'ne girilecek günlük misafir listesi. Gelenleri ve ayrılanları oda sırasıyla gösterir. Kimlik ve pasaport numaraları bu sistemde saklanmaz; resepsiyonda misafirin belgesinden alınıp KBS'ye girilir.",
-    date: 'Tarih', show: 'Göster', print: 'Yazdır',
+    date: 'Tarih', show: 'Göster', print: 'Yazdır', csv: 'Excel (CSV) indir',
     arrivals: 'Bugün gelenler', arrivalsHint: 'Giriş bildirimi yapılacak misafirler.', noArrivals: 'Bu tarihte giriş yok.',
     departures: 'Bugün ayrılanlar', departuresHint: 'Çıkış bildirimi yapılacak misafirler.', noDepartures: 'Bu tarihte çıkış yok.'
   },
@@ -23,7 +23,7 @@ const T = {
     room: 'Room', guest: 'Guest', doc: 'Nationality / document', people: 'Guests', checkIn: 'Check-in', checkOut: 'Check-out', state: 'Status', noName: 'No name entered',
     title: 'KBS list', demo: 'Demo: fictional guests (sample hotel).',
     intro: "Daily guest list for the Turkish police guest registration system (KBS). Shows arrivals and departures in room order. ID and passport numbers are not stored in this system; reception takes them from the guest's document and enters them in KBS.",
-    date: 'Date', show: 'Show', print: 'Print',
+    date: 'Date', show: 'Show', print: 'Print', csv: 'Download CSV',
     arrivals: 'Arrivals today', arrivalsHint: 'Guests whose arrival must be reported.', noArrivals: 'No arrivals on this date.',
     departures: 'Departures today', departuresHint: 'Guests whose departure must be reported.', noDepartures: 'No departures on this date.'
   }
@@ -95,6 +95,14 @@ export function KbsView({ role, propertyCode, list, demo }: { role: MemberRole; 
         <input id="kbs-date" type="date" name="d" defaultValue={list.date} className="field min-h-[44px] w-auto" />
         <button className="btn-line min-h-[44px]" type="submit">{t.show}</button>
         <button className="btn-gold min-h-[44px]" type="button" onClick={() => window.print()}>{t.print}</button>
+        <button className="btn-line min-h-[44px]" type="button" onClick={() => {
+          const url = URL.createObjectURL(new Blob([kbsCsv(list)], { type: 'text/csv;charset=utf-8' }));
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `kbs-${propertyCode}-${list.date}.csv`;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        }}>{t.csv}</button>
       </form>
       <Table t={t} title={t.arrivals} hint={t.arrivalsHint} rows={list.arrivals} empty={t.noArrivals} />
       <Table t={t} title={t.departures} hint={t.departuresHint} rows={list.departures} empty={t.noDepartures} />

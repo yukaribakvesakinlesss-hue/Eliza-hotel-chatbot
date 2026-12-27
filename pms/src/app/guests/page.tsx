@@ -3,6 +3,7 @@ import { demoProperty, demoRole } from '@/lib/demo/data';
 import { demoGuests } from '@/lib/demo/crm';
 import { todayIn } from '@/lib/reservations/dates';
 import { GuestList } from '@/components/guests/GuestList';
+import { SmsPanel } from '@/components/guests/SmsPanel';
 import { isHousekeepingRole } from '@/lib/rooms/rules';
 import { getPropertyContext } from '@/lib/supabase/context';
 import { getServerClient } from '@/lib/supabase/server';
@@ -34,5 +35,10 @@ export default async function GuestsPage({ searchParams }: { searchParams: Promi
   if (vipOnly) query = query.gt('vip_level', 0);
   const { data: guests, error } = await query;
   if (error) throw new Error(error.message);
-  return <GuestList role={ctx.role} propertyCode={ctx.property.code} q={q} vipOnly={vipOnly} guests={guests ?? []} />;
+  return (
+    <>
+      <GuestList role={ctx.role} propertyCode={ctx.property.code} q={q} vipOnly={vipOnly} guests={guests ?? []} />
+      {(ctx.role === 'owner' || ctx.role === 'manager') && <div className="px-3 pb-16 sm:px-6"><SmsPanel propertyId={ctx.property.id} demo={false} /></div>}
+    </>
+  );
 }
