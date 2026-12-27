@@ -5,6 +5,11 @@
  * and compare; keep this file in sync with every migration.
  */
 
+import type {
+  AccountingOverview, CashMovement, CashRegister, CashRegisterBalance, ExchangeRate, FolioPaymentMethod, Invoice, InvoiceFolioTxn,
+  InvoiceLine, LedgerAccount, LedgerAccountBalance, LedgerEntry, PropertyInvoiceSettings, StaffProfile, StockItem, StockLevel, StockMovement
+} from './accounting';
+
 export const OCCUPANCY_STATUSES = ['VACANT', 'RESERVED', 'OCCUPIED'] as const;
 export const HOUSEKEEPING_STATUSES = ['CLEAN', 'DIRTY', 'IN_PROGRESS', 'INSPECTION_REQUIRED'] as const;
 export const MAINTENANCE_STATUSES = ['OPERATIONAL', 'OUT_OF_ORDER'] as const;
@@ -59,7 +64,7 @@ export type Property = {
   require_inspection: boolean;
   created_at: string;
   updated_at: string;
-}
+} & PropertyInvoiceSettings;
 
 export type AppUser = {
   id: string;
@@ -151,6 +156,8 @@ export type Reservation = {
   /** commission rate snapshotted from the channel at booking time (0..1) */
   commission_rate: number;
   is_complimentary: boolean;
+  payment_responsibility: 'GUEST' | 'AGENCY' | 'COMPANY' | 'CHANNEL';
+  billing_account_id: string | null;
   /** the channel's own reservation number (OTA bookings) */
   external_ref?: string | null;
   created_at: string;
@@ -217,10 +224,15 @@ export type FolioTransaction = {
   tax_rate: number | null;
   parent_id: number | null;
   reverses_id: number | null;
-  payment_method: PaymentMethod | null;
+  payment_method: FolioPaymentMethod | null;
   idempotency_key: string | null;
   created_by: string | null;
   created_at: string;
+  cash_register_id: string | null;
+  ledger_account_id: string | null;
+  orig_currency: string | null;
+  orig_amount: number | null;
+  fx_rate: number | null;
 };
 
 export type ReservationGuest = {
@@ -429,9 +441,76 @@ export type Database = {
       ota_outbox: Table<OtaOutboxRow>;
       ota_inbound_events: Table<OtaInboundEvent>;
       audit_log: Table<AuditEntry & { organization_id: string | null; actor_id: string | null }>;
+      cash_registers: Table<CashRegister>;
+      exchange_rates: Table<ExchangeRate>;
+      ledger_accounts: Table<LedgerAccount>;
+      ledger_entries: Table<LedgerEntry>;
+      cash_movements: Table<CashMovement>;
+      invoices: Table<Invoice>;
+      invoice_lines: Table<InvoiceLine>;
+      invoice_folio_txns: Table<InvoiceFolioTxn>;
+      staff_profiles: Table<StaffProfile>;
+      stock_items: Table<StockItem>;
+      stock_movements: Table<StockMovement>;
     };
-    Views: Record<string, never>;
+    Views: {
+      ledger_account_balances: { Row: LedgerAccountBalance; Relationships: [] };
+      cash_register_balances: { Row: CashRegisterBalance; Relationships: [] };
+      stock_levels: { Row: StockLevel; Relationships: [] };
+    };
     Functions: {
+      set_exchange_rates: { Args: { p_property_id: string; p_rate_date: string; p_rates: Record<string, number>; p_source?: string }; Returns: number };
+      upsert_ledger_account: { Args: { p_property_id: string; p_data: Record<string, unknown>; p_account_id?: string | null }; Returns: LedgerAccount };
+      post_folio_payment: {
+        Args: {
+          p_reservation_id: string; p_type: 'PAYMENT' | 'REFUND'; p_amount: number; p_method: FolioPaymentMethod; p_currency?: string | null;
+          p_register_id?: string | null; p_account_id?: string | null; p_description?: string | null; p_service_date?: string | null;
+          p_pay_all?: boolean; p_idempotency_key?: string | null;
+        };
+        Returns: number;
+      };
+      set_reservation_billing: { Args: { p_reservation_id: string; p_responsibility: string; p_account_id?: string | null }; Returns: Reservation };
+      post_account_cash: {
+        Args: { p_account_id: string; p_direction: 'IN' | 'OUT'; p_amount: number; p_register_id: string; p_entry_date?: string | null;
+          p_description?: string | null; p_currency?: string | null; p_idempotency_key?: string | null };
+        Returns: number;
+      };
+      post_account_adjustment: { Args: { p_account_id: string; p_amount: number; p_kind?: string; p_entry_date?: string | null; p_description?: string | null }; Returns: number };
+      reverse_ledger_entry: { Args: { p_entry_id: number; p_reason?: string | null }; Returns: number };
+      post_cash_movement: {
+        Args: { p_register_id: string; p_kind: string; p_amount: number; p_description: string; p_movement_date?: string | null;
+          p_target_register_id?: string | null; p_idempotency_key?: string | null };
+        Returns: number;
+      };
+      reverse_cash_movement: { Args: { p_movement_id: number; p_reason?: string | null }; Returns: number };
+      upsert_cash_register: {
+        Args: { p_property_id: string; p_name: string; p_kind: string; p_currency?: string | null; p_iban?: string | null; p_is_active?: boolean; p_register_id?: string | null };
+        Returns: CashRegister;
+      };
+      create_folio_invoice: { Args: { p_reservation_id: string; p_buyer?: Record<string, unknown>; p_doc_type?: string | null; p_account_id?: string | null }; Returns: Invoice };
+      create_batch_invoice: { Args: { p_account_id: string; p_reservation_ids: string[]; p_doc_type?: string | null; p_transfer_balances?: boolean }; Returns: Invoice };
+      create_manual_invoice: { Args: { p_property_id: string; p_header: Record<string, unknown>; p_lines: Record<string, unknown>[] }; Returns: Invoice };
+      issue_invoice: { Args: { p_invoice_id: string }; Returns: Invoice };
+      delete_invoice_draft: { Args: { p_invoice_id: string }; Returns: undefined };
+      cancel_invoice: { Args: { p_invoice_id: string; p_reason: string }; Returns: Invoice };
+      invoice_provider_result: { Args: { p_invoice_id: string; p_status: string; p_message?: string | null; p_provider_number?: string | null }; Returns: Invoice };
+      post_expense: {
+        Args: { p_register_id: string; p_account_code: string; p_amount: number; p_description: string; p_vat_rate?: number; p_expense_date?: string | null; p_idempotency_key?: string | null };
+        Returns: number;
+      };
+      upsert_staff: { Args: { p_property_id: string; p_data: Record<string, unknown>; p_account_id?: string | null }; Returns: StaffProfile };
+      post_payroll: { Args: { p_account_id: string; p_period: string; p_amount?: number | null; p_description?: string | null }; Returns: number };
+      pay_staff: {
+        Args: { p_account_id: string; p_amount: number; p_register_id: string; p_kind?: string; p_pay_date?: string | null; p_description?: string | null; p_idempotency_key?: string | null };
+        Returns: number;
+      };
+      upsert_stock_item: { Args: { p_property_id: string; p_data: Record<string, unknown>; p_item_id?: string | null }; Returns: StockItem };
+      post_stock_movement: {
+        Args: { p_item_id: string; p_kind: string; p_quantity: number; p_note?: string | null; p_unit_cost?: number | null; p_movement_date?: string | null };
+        Returns: number | null;
+      };
+      post_folio_item: { Args: { p_reservation_id: string; p_item_id: string; p_quantity?: number; p_idempotency_key?: string | null }; Returns: number };
+      accounting_overview: { Args: { p_property_id: string; p_from: string; p_to: string }; Returns: AccountingOverview };
       set_room_status: {
         Args: { p_room_id: string; p_dimension: StatusDimension; p_value: string; p_note?: string | null };
         Returns: Room;

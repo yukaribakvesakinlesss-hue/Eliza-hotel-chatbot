@@ -58,9 +58,9 @@ describe('screens per role', () => {
     expect(hrefs('hk_supervisor')).toEqual(['/housekeeping']);
     expect(isHousekeepingRole('hk_supervisor')).toBe(true);
   });
-  it('front desk sees rooms, reservations, inbox, guests and housekeeping; managers also reports', () => {
-    expect(hrefs('front_desk')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping']);
-    expect(hrefs('manager')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping', '/reports', '/audit']);
+  it('front desk sees rooms, reservations, inbox, guests, housekeeping and accounting; managers also reports', () => {
+    expect(hrefs('front_desk')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping', '/accounting']);
+    expect(hrefs('manager')).toEqual(['/rooms', '/reservations', '/inbox', '/guests', '/kbs', '/channels', '/housekeeping', '/accounting', '/reports', '/audit']);
   });
 });
 

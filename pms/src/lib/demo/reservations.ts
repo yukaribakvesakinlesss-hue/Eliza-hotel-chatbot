@@ -66,7 +66,8 @@ export function demoFinance(today: string): DemoFinance {
     const t: FolioTransaction = {
       id: txId++, organization_id: r.organization_id, property_id: r.property_id, folio_id: `folio-${r.id}`, reservation_id: r.id,
       txn_type: type, account_code: account, description: desc, service_date: date, amount: round2(amount), tax_code: null, tax_rate: null,
-      parent_id: null, reverses_id: null, payment_method: null, idempotency_key: null, created_by: null, created_at: `${date}T12:00:00.000Z`, ...extra
+      parent_id: null, reverses_id: null, payment_method: null, idempotency_key: null, created_by: null, created_at: `${date}T12:00:00.000Z`,
+      cash_register_id: null, ledger_account_id: null, orig_currency: null, orig_amount: null, fx_rate: null, ...extra
     };
     transactions.push(t);
     return t;
@@ -106,6 +107,8 @@ export function demoFinance(today: string): DemoFinance {
         property_id: demoProperty.id,
         room_id: room.id,
         code: `R${String(n).padStart(6, '0')}`,
+        payment_responsibility: 'GUEST',
+        billing_account_id: null,
         status,
         check_in: checkIn,
         check_out: checkOut,

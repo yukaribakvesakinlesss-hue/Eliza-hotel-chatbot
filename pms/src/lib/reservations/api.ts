@@ -178,6 +178,13 @@ const STATUS_BY_CODE: Record<string, number> = {
   IDEMPOTENCY_IN_PROGRESS: 409,
   RES_ROOM_OCCUPIED: 409,
   FOLIO_NOT_FOUND: 404,
+  ACC_NOT_FOUND: 404,
+  INV_NOT_FOUND: 404,
+  STOCK_NOT_FOUND: 404,
+  CASH_NOT_FOUND: 404,
+  INV_DUPLICATE: 409,
+  INV_ALREADY_INVOICED: 409,
+  PAYROLL_EXISTS: 409,
   FOLIO_TXN_NOT_FOUND: 404,
   FOLIO_CLOSED: 409,
   FOLIO_ALREADY_REVERSED: 409,
@@ -204,7 +211,7 @@ const STATUS_BY_CODE: Record<string, number> = {
 export function mapDbError(err: { message?: string | null; code?: string | null } | null | undefined): ApiError {
   const msg = err?.message ?? '';
   const m = /^([A-Z_]+):\s*(.+)$/s.exec(msg);
-  if (m && m[1] && m[2] && (m[1].startsWith('RES_') || m[1].startsWith('FOLIO_') || m[1].startsWith('HK_') || m[1].startsWith('RULE_') || m[1].startsWith('INBOX_') || m[1].startsWith('GUEST_') || m[1].startsWith('OTA_') || m[1].startsWith('AUDIT_') || m[1].startsWith('IDEMPOTENCY_') || m[1] === 'FORBIDDEN' || m[1] === 'AUTH_REQUIRED')) {
+  if (m && m[1] && m[2] && (m[1].startsWith('RES_') || m[1].startsWith('FOLIO_') || m[1].startsWith('HK_') || m[1].startsWith('RULE_') || m[1].startsWith('INBOX_') || m[1].startsWith('GUEST_') || m[1].startsWith('OTA_') || m[1].startsWith('AUDIT_') || m[1].startsWith('IDEMPOTENCY_') || /^(ACC|CASH|FX|INV|EXP|PAYROLL|STOCK|STAFF|REPORT|LEDGER)_/.test(m[1]) || m[1] === 'FORBIDDEN' || m[1] === 'AUTH_REQUIRED')) {
     return { status: STATUS_BY_CODE[m[1]] ?? 422, code: m[1], message: m[2].trim() };
   }
   // the EXCLUDE constraint fired without the friendly pre-check (should not happen, but never show raw SQL)
@@ -218,7 +225,9 @@ export type FolioAction =
   | { action: 'post_charges' }
   | { action: 'post'; type: 'EXTRA' | 'DISCOUNT' | 'PAYMENT' | 'REFUND'; amount: number; description: string | null; accountCode: string | null; taxRate: number | null; paymentMethod: string | null; idempotencyKey: string }
   | { action: 'reverse'; transactionId: number; reason: string | null }
-  | { action: 'close' };
+  | { action: 'close' }
+  | { action: 'pay'; type: 'PAYMENT' | 'REFUND'; amount: number; method: string; currency: string | null; registerId: string | null; accountId: string | null; payAll: boolean; description: string | null; idempotencyKey: string }
+  | { action: 'sell_item'; itemId: string; quantity: number; idempotencyKey: string };
 
 const MONEY = (v: unknown) => typeof v === 'number' && Number.isFinite(v) && v > 0 && v <= 1_000_000 && Math.abs(Math.round(v * 100) - v * 100) < 1e-6;
 
@@ -249,6 +258,30 @@ export function parseFolioAction(body: unknown): Parsed<FolioAction> {
         ok: true,
         value: { action: 'post', type, amount: b.amount as number, description: str(b.description, 200), accountCode: account as string | null, taxRate: taxRate as number | null, paymentMethod: method as string | null, idempotencyKey: b.idempotencyKey }
       };
+    }
+    case 'pay': {
+      const type = b.type === 'REFUND' ? 'REFUND' : b.type === 'PAYMENT' ? 'PAYMENT' : null;
+      if (!type) return bad('Hareket türü geçersiz.', 'FOLIO_BAD_TYPE');
+      const method = typeof b.method === 'string' ? b.method : '';
+      if (!['CASH', 'CARD', 'TRANSFER', 'CITY_LEDGER', 'MAIL_ORDER', 'OTA', 'OTHER'].includes(method)) return bad('Ödeme tipi seçilmeli.', 'FOLIO_BAD_METHOD');
+      const payAll = b.payAll === true;
+      const amount = payAll ? 0 : b.amount;
+      if (!payAll && (typeof amount !== 'number' || !Number.isFinite(amount) || amount <= 0 || amount > 10_000_000 || Math.abs(Math.round(amount * 100) - amount * 100) > 1e-6))
+        return bad('Tutar 0\'dan büyük ve en fazla 2 ondalık olmalı.', 'FOLIO_INVALID_AMOUNT');
+      if (typeof b.idempotencyKey !== 'string' || !IDEMPOTENCY_KEY.test(b.idempotencyKey)) return bad('İşlem anahtarı eksik.', 'IDEMPOTENCY_KEY_INVALID');
+      const currency = b.currency === undefined || b.currency === null || b.currency === '' ? null : b.currency;
+      if (currency !== null && (typeof currency !== 'string' || !/^[A-Z]{3}$/.test(currency))) return bad('Para birimi geçersiz.', 'FX_BAD_INPUT');
+      const uuidOrNull = (v: unknown) => (v === undefined || v === null || v === '' ? null : typeof v === 'string' && UUID.test(v) ? v : undefined);
+      const registerId = uuidOrNull(b.registerId);
+      const accountId = uuidOrNull(b.accountId);
+      if (registerId === undefined || accountId === undefined) return bad('Kasa veya cari seçimi geçersiz.');
+      return { ok: true, value: { action: 'pay', type, amount: amount as number, method, currency: currency as string | null, registerId, accountId, payAll, description: str(b.description, 200), idempotencyKey: b.idempotencyKey } };
+    }
+    case 'sell_item': {
+      if (typeof b.itemId !== 'string' || !UUID.test(b.itemId)) return bad('Ürün seçilmeli.', 'STOCK_NOT_FOUND');
+      if (typeof b.quantity !== 'number' || !Number.isInteger(b.quantity) || b.quantity < 1 || b.quantity > 1000) return bad('Adet 1 ile 1000 arasında olmalı.', 'STOCK_BAD_QTY');
+      if (typeof b.idempotencyKey !== 'string' || !IDEMPOTENCY_KEY.test(b.idempotencyKey)) return bad('İşlem anahtarı eksik.', 'IDEMPOTENCY_KEY_INVALID');
+      return { ok: true, value: { action: 'sell_item', itemId: b.itemId, quantity: b.quantity, idempotencyKey: b.idempotencyKey } };
     }
     default:
       return bad('Bilinmeyen folyo işlemi.');

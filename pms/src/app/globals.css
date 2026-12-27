@@ -45,3 +45,16 @@
   html.light .tone-rose   { color: #BE123C; }
   .status-select option { color: initial; background: initial; }
 }
+
+/* printable documents (folio, receipt, invoice preview): always black on white, chrome hidden on paper */
+.print-sheet { background: #fff; color: #111; }
+.print-sheet table { border-collapse: collapse; width: 100%; }
+.print-sheet th, .print-sheet td { border-bottom: 1px solid #ddd; padding: 4px 6px; text-align: left; font-size: 12px; }
+.print-sheet th { background: #f4f4f4; font-weight: 600; }
+.print-sheet .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff !important; }
+  .print-sheet { box-shadow: none !important; margin: 0 !important; padding: 0 !important; }
+  @page { size: A4; margin: 14mm; }
+}
