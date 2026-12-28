@@ -81,11 +81,11 @@ PAGES_EN = [
         'lang': 'en',
         'alt': 'pms-nedir',
         'related': ['en/hotel-management-software', 'en/prevent-double-bookings'],
-        'title': 'What Is a Hotel PMS? A Plain-English Guide for Small Hotels | AXON PMS',
-        'description': 'What a hotel property management system (PMS) is, what it does every day, how it differs from a channel manager and a booking engine, and when a small hotel needs one.',
+        'title': 'What Is a Hotel PMS System? A Plain-English Guide for Small Hotels | AXON PMS',
+        'description': 'What a hotel PMS system (property management system) is, its six daily jobs, how it differs from a channel manager and a booking engine, and how a small hotel should choose one.',
         'eyebrow': 'What is a PMS',
-        'h1': 'What is a hotel PMS? A plain-English guide',
-        'lead': 'PMS stands for property management system. It is the software that runs the daily work of a hotel: who is arriving, which room is free, which room needs cleaning and how much each guest owes. This guide explains it without jargon.',
+        'h1': 'What is a hotel PMS system? A plain-English guide',
+        'lead': 'PMS stands for property management system. A hotel PMS system is the software that runs the daily work of a hotel: who is arriving, which room is free, which room needs cleaning and how much each guest owes. This guide explains it without jargon.',
         'body': '''
 <h2>The short answer</h2>
 <p>A PMS replaces the notebook, the spreadsheet and the stream of messages that tell you what is happening in your property. Everything that used to live in several places is on one screen, and everyone on the team looks at the same information.</p>
@@ -117,6 +117,19 @@ PAGES_EN = [
 <h2>When does a small hotel need a PMS?</h2>
 <p>When bookings come from more than one channel, when more than one person takes bookings, or when you have sold a room twice. Below that, a careful notebook can work. Above it, the time a PMS saves usually pays for it within the first weeks.</p>
 
+<h2>How to choose a hotel PMS system</h2>
+<p>Most PMS systems are built for large hotels with a front office team. For a small hotel, guesthouse or villa, check these points before you sign up:</p>
+<ol>
+<li><strong>It works on a phone.</strong> In a small property, the front desk is usually in your pocket.</li>
+<li><strong>One calendar for every channel.</strong> Phone, WhatsApp, email, Booking.com and walk-in bookings all land in the same place. See <a href="/en/prevent-double-bookings">how to prevent double bookings</a>.</li>
+<li><strong>Room status your cleaning team can update.</strong> Front desk staff can check the PMS to see if a room is ready, without calling anyone.</li>
+<li><strong>Guest bills during the stay.</strong> Extras such as breakfast or transfers are added when they happen, not remembered at checkout.</li>
+<li><strong>Honest channel connections.</strong> Ask whether the Booking.com or Expedia connection is live and certified today, or only planned.</li>
+<li><strong>Setup and training included.</strong> Someone should configure your rooms and prices with you and move your existing bookings.</li>
+<li><strong>A clear full price.</strong> Monthly fee, setup, support and tax, in writing.</li>
+</ol>
+<p>For a longer checklist and price comparison, read <a href="/en/hotel-management-software">how to choose hotel management software for a small property</a>.</p>
+
 <h2>Where AXON PMS fits</h2>
 <p>AXON PMS is a cloud PMS made for small hotels, guesthouses and villas. It covers the six daily jobs above, works on a phone, and we do the setup and training. It costs 79 $ a month, or 129 $ with the AI guest assistant, plus a one-time setup of 100 $ (excl. VAT). See <a href="/en/hotel-management-software">how to choose hotel software for a small property</a>.</p>
 ''',
@@ -125,6 +138,7 @@ PAGES_EN = [
             ('Is a PMS the same as a channel manager?', 'No. A PMS runs your property. A channel manager connects your availability to online travel agencies. Some products do both.'),
             ('Can a guesthouse with five rooms use a PMS?', 'Yes. A simple PMS is useful as soon as bookings come from more than one place or more than one person takes them.'),
             ('Do I need special hardware?', 'Not for a cloud PMS such as AXON PMS. A phone, tablet or computer with a browser is enough.'),
+            ('What is the best PMS system for a small hotel?', 'The one your team will actually use every day: it works on a phone, keeps every booking in one calendar, lets housekeeping update room status and has a clear full price. Ask for a demo with your own rooms before you decide.'),
         ],
     },
     {
